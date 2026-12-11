@@ -62,7 +62,7 @@ ga verify . --only env
 ga arena . --policies agents/informed.mjs --n 3 --split heldout
 ```
 
-현재 자동 결과: `ga validate` 8/8, 규칙 33/33, 한글 10/10, 저장 11/11, 힌트 9/9, 에이전트 5/5, axe 0 violations, `i18n` PASS, `env` PASS(96 tasks), informed 3/3. 사람 검증(교사·아이·아트·요구사항)과 `groundTruth`는 아직 NOT_RUN이며 `qa/README.md`에 그대로 적었습니다.
+현재 자동 결과: `ga validate` 8/8, 규칙 33/33, 한글 10/10, 저장 11/11, 힌트 9/9, 에이전트 5/5, axe 0 violations, PWA 오프라인 PASS, `i18n` PASS, `env` PASS(96 tasks), informed 3/3. 사람 검증(교사·아이·아트·요구사항)과 `groundTruth`는 아직 NOT_RUN이며 `qa/README.md`에 그대로 적었습니다.
 
 ## 라이선스와 자산
 

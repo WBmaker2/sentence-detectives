@@ -9,8 +9,8 @@
 실제 결과: qa/README.md, qa/playtest-report.md, qa/a11y-axe.json.
 
 준비된 독립 세션:
-- 요구사항 리뷰: `qa/sessions/review-2026-12-11T05-42-14-762Z-4BPUuA/session.json`
-- 아트 리뷰: `qa/sessions/art-review-2026-12-11T05-42-20-642Z-WeKbNG/session.json`
+- 요구사항 리뷰: `qa/sessions/review-2026-12-11T05-48-22-653Z-adhheI/session.json`
+- 아트 리뷰: `qa/sessions/art-review-2026-12-11T05-48-22-966Z-BNTsiY/session.json`
 
 ## 순서
 

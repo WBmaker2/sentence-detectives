@@ -33,12 +33,12 @@ ga session review . --host manual
 - evidence: 실제 화면 경로 또는 상태 스크립트 결과
 - note: 리뷰어 발언
 
-준비된 세션 티켓: `qa/sessions/review-2026-12-11T05-42-14-762Z-4BPUuA/session.json`
+준비된 세션 티켓: `qa/sessions/review-2026-12-11T05-48-22-653Z-adhheI/session.json`
 
 리뷰어가 verdict를 쓴 뒤:
 
 ```sh
-ga session review . --finish qa/sessions/review-2026-12-11T05-42-14-762Z-4BPUuA/session.json
+ga session review . --finish qa/sessions/review-2026-12-11T05-48-22-653Z-adhheI/session.json
 ```
 
 결과는 `qa/review.json`에 저장됩니다. 리뷰어 이름과 buildDigest가 없으면 통과로 보지 않습니다.

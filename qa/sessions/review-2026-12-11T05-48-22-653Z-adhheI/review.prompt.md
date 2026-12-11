@@ -9,7 +9,7 @@ Do not read game source (including game/*.js) or the builder's conversation or s
 Use the audio probes and recording spectrogram to assess loudness, silence, clipping and ceremony timing. The built-in recording is silent. The owner judges sound by listening. Leave hearing-dependent requirements pending if evidence is absent.
 Start a loopback preview with node '/Users/kimhongnyeon/.config/opencode/game-anything/node_modules/game-anything/harness/cli/ga.mjs' serve . and use its printed URL for /game/index.html.
 To drive a browser from a Node .cjs script, load the automation library with require('node:module').createRequire("/Users/kimhongnyeon/.config/opencode/game-anything/node_modules/game-anything/package.json")('playwright'). Take screenshots and look at them before each decision.
-Write the verdict to /Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives/qa/sessions/review-2026-12-11T05-42-14-762Z-4BPUuA/review.json instead of the rubric's default path.
-Include the top-level property "session": {"id":"d993c333-55fa-4750-bf2b-24d3c559fe2c","buildDigest":"sha256:f9c3ab9f5f4eccc034976b94095149272838b62701ae6870a1367434ebd10fa9"}.
+Write the verdict to /Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives/qa/sessions/review-2026-12-11T05-48-22-653Z-adhheI/review.json instead of the rubric's default path.
+Include the top-level property "session": {"id":"f1d5687e-ffda-4d53-8168-2ab62e8ad95a","buildDigest":"sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70"}.
 Set "builder" to "builder session" and "reviewer" to your own distinct session identity.
 If unable to play or complete the review, include a top-level "blocker" and record the observations you have.

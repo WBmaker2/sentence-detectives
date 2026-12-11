@@ -396,7 +396,7 @@ writeFileSync(join(OUT, 'status.json'), JSON.stringify({
   artReview: 'NOT_RUN',
   a11yManual: 'NOT_RUN',
   groundTruth: 'NOT_RUN',
-  playtest: 'FAIL (difficulty) — see qa/playtest-report.md',
+  playtest: 'FAIL (difficulty) / NOT_RUN (dominance, 20min) — see qa/playtest-report.md',
   deployment: 'DEPLOYED',
   deploymentUrl: 'https://wbmaker2.github.io/sentence-detectives/',
   note: 'Generated packets only. No human verdict is included.'

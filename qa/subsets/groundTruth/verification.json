@@ -2,15 +2,15 @@
   "version": 1,
   "game": "sentence-detectives",
   "gameVersion": "1.1.0",
-  "at": "2026-12-11T05:22:31.836Z",
+  "at": "2026-12-11T05:55:11.773Z",
   "scope": "subset",
-  "status": "FAIL",
+  "status": "NOT_RUN",
   "suites": {
     "groundTruth": {
       "status": "NOT_RUN",
       "summary": "Collect the owner’s play and transfer evidence in qa/ground-truth.json",
       "details": {
-        "informedWin": 1,
+        "informedWin": 0.9,
         "rules": [
           {
             "id": "K1",
@@ -26,7 +26,7 @@
             "statement": "In a basic Korean sentence, 을/를 marks the object — the person or thing affected by the action.",
             "winWithMisconception": 0,
             "offeredIn": 1,
-            "chosen": 1026,
+            "chosen": 1021,
             "ok": true,
             "problems": []
           },
@@ -44,7 +44,7 @@
             "statement": "The past ending -았/었- places the event before the moment of speaking; the present form places it now.",
             "winWithMisconception": 0,
             "offeredIn": 1,
-            "chosen": 1523,
+            "chosen": 244,
             "ok": true,
             "problems": []
           },
@@ -53,7 +53,7 @@
             "statement": "-지만 marks contrast between two clauses; -아서/어서 marks a cause or reason.",
             "winWithMisconception": 0,
             "offeredIn": 1,
-            "chosen": 2142,
+            "chosen": 139,
             "ok": true,
             "problems": []
           },
@@ -76,18 +76,12 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:6eac229c241141ba0e3e13b55c115dd0275c60b3f4fa60bf6224b3b8ae329677",
+  "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:b383bed53c0297a981cf3477506a788765693cd03193ca3e8848f12195cbc2de"
+    "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70"
   },
-  "changedFiles": [
-    "game/main.js",
-    "game/rules.js"
-  ],
-  "infrastructureError": "playable build changed during verification: game/main.js, game/rules.js",
-  "initialBuildDigest": "sha256:b383bed53c0297a981cf3477506a788765693cd03193ca3e8848f12195cbc2de",
   "reportFile": "qa/subsets/groundTruth/verification.json",
   "savedFullReport": null
 }

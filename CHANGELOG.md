@@ -13,6 +13,7 @@
 - Human evidence remains pending: teacher review, child playtest, independent art review, requirements review, ground-truth learning evidence and the full difficulty/dominance sweep.
 - Deployed to GitHub Pages: https://wbmaker2.github.io/sentence-detectives/ (Korean and English links in README).
 - Added the human verification kit, Korean noun-final checks, axe-core audit (0 violations), distinct chapter-2 characters, SFX variants and the `game/stage-view.js` split.
+- Prepared independent review and art-review session tickets, ran the difficulty sweep (FAIL: rho −0.66, first-beat survival 89%) and recorded it in `qa/playtest-report.md`. The dominance mono sweep did not finish within 20 minutes and is recorded as NOT_RUN (partial).
 
 ## 1.0.0 — 2026-12-11
 

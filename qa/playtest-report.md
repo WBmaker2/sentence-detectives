@@ -49,10 +49,11 @@ measured difficulty does not follow the plan (ρ = -0.66 < 0.66 for 6 beats);
 
 ## dominance
 
-상태: **실행 중**
+상태: **NOT_RUN (partial)**
 
-- 완료되면 이 절에 실제 JSON 요약을 붙입니다.
-- 완료되지 않으면 NOT_RUN과 마지막 phase/step을 적습니다.
+- `ga playtest . --json --only dominance --policy-concurrency 4`를 실행했습니다.
+- 20분이 지나도 mono sweep가 끝나지 않아 중단했습니다. partial JSON은 0 bytes로 남아 유효한 결과가 없습니다.
+- “dominant strategy 없음”이라고 주장하지 않습니다. 완료된 sweep이 없기 때문입니다.
 
 ## 해석 금지
 

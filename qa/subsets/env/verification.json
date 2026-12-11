@@ -2,7 +2,7 @@
   "version": 1,
   "game": "sentence-detectives",
   "gameVersion": "1.1.0",
-  "at": "2026-12-11T05:39:08.604Z",
+  "at": "2026-12-11T05:59:54.280Z",
   "scope": "subset",
   "status": "PASS",
   "suites": {
@@ -1469,7 +1469,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 11553
+            "elapsedMs": 10673
           },
           {
             "pass": true,
@@ -1673,7 +1673,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 18707
+            "elapsedMs": 13394
           },
           {
             "pass": true,
@@ -1877,7 +1877,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 4532
+            "elapsedMs": 5092
           },
           {
             "pass": true,
@@ -2093,7 +2093,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 5034
+            "elapsedMs": 5795
           },
           {
             "pass": true,
@@ -2309,7 +2309,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 12039
+            "elapsedMs": 13735
           },
           {
             "pass": true,
@@ -2513,7 +2513,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 10475
+            "elapsedMs": 11699
           },
           {
             "pass": true,
@@ -2717,7 +2717,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 9803
+            "elapsedMs": 11070
           },
           {
             "pass": true,
@@ -2921,7 +2921,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 14319
+            "elapsedMs": 14260
           }
         ],
         "window": {
@@ -3126,7 +3126,7 @@
           "trainEpisodes": 48,
           "heldoutEpisodesPerPolicyPerTier": 16,
           "maxSteps": 900,
-          "elapsedMs": 11553
+          "elapsedMs": 10673
         },
         "trustedPolicies": [],
         "equivalence": {
@@ -3137,11 +3137,11 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:f9c3ab9f5f4eccc034976b94095149272838b62701ae6870a1367434ebd10fa9",
+  "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:f9c3ab9f5f4eccc034976b94095149272838b62701ae6870a1367434ebd10fa9"
+    "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70"
   },
   "reportFile": "qa/subsets/env/verification.json",
   "savedFullReport": null

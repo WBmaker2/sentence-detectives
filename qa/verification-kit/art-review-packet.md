@@ -42,12 +42,12 @@
 ga session art-review . --host manual
 ```
 
-준비된 세션 티켓: `qa/sessions/art-review-2026-12-11T05-42-20-642Z-WeKbNG/session.json`
+준비된 세션 티켓: `qa/sessions/art-review-2026-12-11T05-48-22-966Z-BNTsiY/session.json`
 
 리뷰어가 verdict를 쓴 뒤:
 
 ```sh
-ga session art-review . --finish qa/sessions/art-review-2026-12-11T05-42-20-642Z-WeKbNG/session.json
+ga session art-review . --finish qa/sessions/art-review-2026-12-11T05-48-22-966Z-BNTsiY/session.json
 ```
 
 C 이하가 하나라도 있으면 출시 전 수정합니다. 결과는 `qa/art-review.json`에 저장합니다.
