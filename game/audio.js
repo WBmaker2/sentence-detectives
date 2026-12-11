@@ -90,6 +90,8 @@
       tone({ frequency: 400 + variant * 55, duration: 0.08, volume: 0.1, type: 'triangle', slide: -90 });
       noiseBurst({ duration: 0.05, frequency: 2000 + variant * 300, volume: 0.08 });
       if (variant > 0.66) tone({ frequency: 760, duration: 0.06, volume: 0.035, when: 0.03 });
+    } else if (name === 'step') {
+      noiseBurst({ duration: 0.035, frequency: 900 + variant * 180, q: 0.55, volume: 0.035, type: 'lowpass' });
     } else if (name === 'bell') {
       tone({ frequency: 1180, duration: 0.7, volume: 0.045 });
       tone({ frequency: 1760, duration: 0.6, volume: 0.03, when: 0.03 });

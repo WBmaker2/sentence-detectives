@@ -26,6 +26,9 @@ Do not open `game/index.html` with `file://`: the locale tables are fetched over
 
 | Action | Mouse / touch | Keyboard |
 |---|---|---|
+| Walk in town | On-screen direction buttons | Arrow keys / WASD |
+| Talk / interact in town | `말 걸기` / `Interact` | Enter, Space or E |
+| Open the active case or lesson from town | HUD `사건 열기` / `수첩 수업 열기`, or the dialogue action | Enter, Space or E near the active NPC/door |
 | Inspect a clue | Tap the magnifier on a scene object | Tab to the magnifier, Enter |
 | Ask a witness | Tap the `?` speech bubble | Tab, Enter |
 | Choose a sentence blank | Tap a dashed blank | Tab, Enter |
@@ -45,11 +48,12 @@ The game is turn-based. There is no timer and no text input. Normal play has no 
 
 ## Chapter flow
 
-1. Sign the shop, then cases 1–4.
-2. After case 4, the map shows a **notebook lesson** before the library at night. Finish the short 은/는 contrast lesson to unlock case 5.
-3. Case 5 is a test with no new concepts.
-4. After case 5, the map switches to **chapter 2**: cases 6–8 (newsroom, stationery front, post office).
-5. Finish case 8 for the ending.
+1. Sign the shop, then walk the chapter-1 town to cases 1–4. The active place is marked `!`; solved places keep `✓`.
+2. Talk to the neighbour at the active place, or press the HUD `사건 열기` button, to enter the case.
+3. After case 4, the town button becomes **`수첩 수업 열기`**. Finish the short 은/는 contrast lesson to unlock case 5.
+4. Case 5 is a test with no new concepts, set in the library at night.
+5. After case 5, the town switches to **chapter 2**: cases 6–8 (newsroom, stationery front, post office).
+6. Finish case 8 for the ending.
 
 ## Languages
 

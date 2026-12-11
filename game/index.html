@@ -62,6 +62,35 @@
     <main id="main" class="main">
       <section id="world" class="world" aria-label="종이 인형극 무대">
         <svg id="stage" class="stage" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="group" aria-label="종이 인형극 무대"></svg>
+        <div id="town-layer" class="town-layer" hidden>
+          <div class="town-hud">
+            <p id="town-chapter" class="town-chapter"></p>
+            <h2 id="town-objective" class="town-objective"></h2>
+            <p id="town-hint" class="town-hint"></p>
+          </div>
+          <div class="town-canvas-wrap">
+            <canvas id="town-canvas" class="town-canvas" width="320" height="180" tabindex="0" role="img" aria-label=""></canvas>
+          </div>
+          <div class="town-controls">
+            <div class="town-dpad" role="group" data-i18n-label="town.dpad">
+              <button class="town-dpad-btn up" type="button" data-town-dir="up" aria-label="위로">▲</button>
+              <button class="town-dpad-btn left" type="button" data-town-dir="left" aria-label="왼쪽">◀</button>
+              <button class="town-dpad-btn right" type="button" data-town-dir="right" aria-label="오른쪽">▶</button>
+              <button class="town-dpad-btn down" type="button" data-town-dir="down" aria-label="아래로">▼</button>
+            </div>
+            <button id="town-interact" class="town-action" type="button">말 걸기</button>
+            <button id="town-case-btn" class="town-action primary" type="button" data-ga-action="enter-case">사건 열기</button>
+          </div>
+          <div id="town-dialogue" class="town-dialogue" hidden role="dialog" aria-labelledby="town-dialogue-speaker" aria-describedby="town-dialogue-text" aria-live="polite">
+            <p id="town-dialogue-speaker" class="town-dialogue-speaker"></p>
+            <p id="town-dialogue-text" class="town-dialogue-text"></p>
+            <div class="town-dialogue-actions">
+              <button id="town-dialogue-action" class="paper-button" type="button" hidden></button>
+              <button id="town-dialogue-next" class="paper-button ghost" type="button"></button>
+              <button id="town-dialogue-close" class="paper-button ghost" type="button"></button>
+            </div>
+          </div>
+        </div>
       </section>
 
       <aside id="casefile" class="casefile" aria-label="사건 파일과 단서">
@@ -197,6 +226,7 @@
   <script src="rules.js"></script>
   <script src="save.js"></script>
   <script src="stage-view.js"></script>
+  <script src="overworld.js"></script>
   <script src="art.js"></script>
   <script src="audio.js"></script>
   <script src="i18n.js"></script>

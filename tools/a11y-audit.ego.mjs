@@ -2,6 +2,8 @@
 // Run: ego-browser nodejs < tools/a11y-audit.ego.mjs
 // Requires `npm install` (axe-core) and network access to the deployed URL.
 const ROOT = '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives';
+const BASE = process.env.SD_AUDIT_URL || 'https://wbmaker2.github.io/sentence-detectives/game/';
+const ROOT_URL = BASE.replace(/game\/?$/, '');
 const fs = await import('node:fs/promises');
 const axeSource = await fs.readFile(ROOT + '/node_modules/axe-core/axe.min.js', 'utf8');
 const task = await taskSpace('sentence detectives axe audit');
@@ -32,8 +34,9 @@ async function audit(label) {
 }
 
 try {
-  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
-  // Clear the PWA shell cache and local save so the audit always tests a fresh run.
+  // Clear on the landing page (same origin) before the game loads, so the
+  // game's save-on-unload cannot write the previous run back into storage.
+  await page.goto(ROOT_URL);
   await page.evaluate(async () => {
     localStorage.clear();
     const regs = await navigator.serviceWorker.getRegistrations();
@@ -43,7 +46,7 @@ try {
       await Promise.all(keys.map((key) => caches.delete(key)));
     }
   });
-  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
+  await page.goto(BASE + '?lang=ko-KR');
   await page.waitForFunction(() => Boolean(window.__GA__), undefined, { timeout: 10000 });
   await page.evaluate((source) => {
     const script = document.createElement('script');
@@ -54,6 +57,10 @@ try {
   axeVersion = await page.evaluate(() => window.axe.version);
 
   await audit('title');
+  await page.click('#title-updates');
+  await page.waitForSelector('#updates-modal:not([hidden])');
+  await audit('updates');
+  await page.click('#updates-close');
   await page.click('#start-btn');
   await page.evaluate(() => window.__GA__.step('sign-ga'));
   await audit('sign');
@@ -115,8 +122,10 @@ try {
     if (!solved.includes(expected)) throw new Error(expected + ' was not solved');
   }
 
-  // K6 lesson.
+  // K6 lesson; first audit the chapter-1 overworld.
   await page.evaluate(() => window.__GA__.step('to-map'));
+  await page.waitForTimeout(500);
+  await audit('town-chapter1');
   await page.evaluate(() => window.__GA__.step('enter-lesson'));
   await audit('lesson');
   await page.evaluate(() => {
@@ -128,7 +137,8 @@ try {
 
   // Case 5 and chapter 2 map.
   await page.evaluate(() => { window.__GA__.step('enter-case'); window.__SD_AUDIT_SOLVE__(); window.__GA__.step('to-map'); });
-  await audit('map-chapter2');
+  await page.waitForTimeout(500);
+  await audit('town-chapter2');
 
   // Cases 6-8 and ending.
   for (const expected of ['case-06-newspaper', 'case-07-call', 'case-08-letter']) {
@@ -142,7 +152,7 @@ try {
 
   const report = {
     generatedAt: new Date().toISOString(),
-    url: 'https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR',
+    url: BASE + '?lang=ko-KR',
     axeVersion,
     standard: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'],
     states

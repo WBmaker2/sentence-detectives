@@ -1,6 +1,6 @@
 # QA — 문장 탐정단
 
-기준 빌드: `1.1.0` (2026-12-11)
+기준 빌드: `1.2.0` (2026-12-11)
 
 배포: https://wbmaker2.github.io/sentence-detectives/
 
@@ -14,7 +14,7 @@
 | 규칙 K1–K6·이형태·1·2장 | `node qa/rule-checks.mjs` | ✓ 33/33 |
 | 한글 받침·이형태 데이터 | `node qa/korean-checks.mjs` | ✓ 10/10 |
 | save v2·마이그레이션 | `node qa/save-checks.mjs` | ✓ 11/11 |
-| 접근성 axe | `ego-browser nodejs < tools/a11y-audit.ego.mjs` | ✓ 8개 화면, 위반 0 |
+| 접근성 axe | `ego-browser nodejs < tools/a11y-audit.ego.mjs` | ✓ 10개 화면(마을·업데이트 포함), 위반 0 |
 | 힌트 정답 누출 | `node qa/hint-checks.mjs` | ✓ 9/9 |
 | 에이전트 task·보상 | `node qa/agent-checks.mjs` | ✓ 5/5 |
 | 계약 lint | `ga spec-check . --lint` | ✓ well formed |
@@ -26,7 +26,8 @@
 | 시각 캡처 | `ga art-shots . --round 7` | ✓ `qa/art/r07/`, 텍스트 겹침 0 |
 | 전체 CI | `node tools/ci.mjs` | ✓ 모든 자동 단계 통과 |
 | PWA 오프라인 | `ego-browser` 오프라인 재로딩 | ✓ `qa/pwa-checks.md` |
-| UI 스모크 | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) |
+| UI 스모크 (1.1.0 기준) | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) — 1.2.0은 오버월드 스모크로 재확인 |
+| 오버월드 스모크 | `ego-browser nodejs < qa/overworld-smoke.ego.mjs` | ✓ 이동·대화·수첩 수업 관문·사건 입장·2장 마을·영어 (`qa/overworld-smoke.json`) |
 
 `ga validate`의 최종 출력:
 

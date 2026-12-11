@@ -1,0 +1,136 @@
+{
+  "pass": true,
+  "fresh": {
+    "save": null,
+    "start": "사건 파일 열기"
+  },
+  "before": {
+    "open": true,
+    "chapter": 1,
+    "activeId": "case-02-umbrella",
+    "lessonGate": false,
+    "player": {
+      "x": 136,
+      "y": 168,
+      "dir": "down"
+    },
+    "nearest": {
+      "kind": "case",
+      "caseId": "case-01-fish",
+      "target": "door"
+    },
+    "dialogue": false,
+    "solved": [
+      "case-01-fish"
+    ]
+  },
+  "moved": {
+    "open": true,
+    "chapter": 1,
+    "activeId": "case-02-umbrella",
+    "lessonGate": false,
+    "player": {
+      "x": 171,
+      "y": 168,
+      "dir": "right"
+    },
+    "nearest": {
+      "kind": "case",
+      "caseId": "case-01-fish",
+      "target": "npc"
+    },
+    "dialogue": false,
+    "solved": [
+      "case-01-fish"
+    ]
+  },
+  "dialogue": "이곳의 사건",
+  "entered": {
+    "phase": "case-02-umbrella",
+    "town": {
+      "open": false,
+      "chapter": 1,
+      "activeId": "case-02-umbrella",
+      "lessonGate": false,
+      "player": {
+        "x": 171,
+        "y": 168,
+        "dir": "right"
+      },
+      "nearest": {
+        "kind": "case",
+        "caseId": "case-01-fish",
+        "target": "npc"
+      },
+      "dialogue": false,
+      "solved": [
+        "case-01-fish"
+      ]
+    }
+  },
+  "case5Nearest": {
+    "open": true,
+    "chapter": 1,
+    "activeId": "case-05-library",
+    "lessonGate": true,
+    "player": {
+      "x": 136,
+      "y": 424,
+      "dir": "down"
+    },
+    "nearest": {
+      "kind": "case",
+      "caseId": "case-05-library",
+      "target": "door"
+    },
+    "dialogue": false,
+    "solved": [
+      "case-01-fish",
+      "case-02-umbrella",
+      "case-03-picnic",
+      "case-04-promise"
+    ]
+  },
+  "gateLabel": "수첩 수업 열기",
+  "chapter2": {
+    "open": true,
+    "chapter": 2,
+    "activeId": "case-06-newspaper",
+    "lessonGate": false,
+    "player": {
+      "x": 136,
+      "y": 168,
+      "dir": "down"
+    },
+    "nearest": {
+      "kind": "case",
+      "caseId": "case-06-newspaper",
+      "target": "door"
+    },
+    "dialogue": false,
+    "solved": [
+      "case-01-fish",
+      "case-02-umbrella",
+      "case-03-picnic",
+      "case-04-promise",
+      "case-05-library"
+    ]
+  },
+  "activeDialogue": {
+    "text": "신문에 잘못된 기사가 나갔어. 고양이를 변호할 문장을 다시 만들어 줘.",
+    "action": true,
+    "actionLabel": "사건 열기"
+  },
+  "englishTown": {
+    "chapter": "Chapter 2 · Marang Town",
+    "hint": "Walk with arrows or WASD. Talk with Enter or E.",
+    "caseBtn": "Open case: Two Truths",
+    "dpad": [
+      "Up",
+      "Left",
+      "Right",
+      "Down"
+    ],
+    "canvas": "Marang Town. Hana can walk around."
+  }
+}

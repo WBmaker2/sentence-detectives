@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.2.0 — 2026-12-11
+
+- Added a walkable 2D RPG town layered over `phase === 'map'`: Hana moves with arrows/WASD/D-pad, the camera follows, and buildings, paths, trees, pond, rain and a night library are drawn in canvas.
+- NPC encounters at the fish shop, stationery, schoolyard, library, newsroom, stationery front and post office; active locations show `!` and an off-screen arrow, solved locations keep `✓`.
+- Dialogue panel with typewriter text and a case-open action; accessible HUD `사건 열기` button keeps the `enter-case` harness path.
+- Town is view-only: `game/rules.js`, saves, rules and the agent environment are unchanged. Chapter 1 and chapter 2 towns have separate maps; case 5 reuses the library at night.
+- Added `game/overworld.js`, town i18n keys, responsive town layout, footstep/bell audio, reduced-motion alternatives and the update-log history (1.0.0 → 1.2.0).
+- Automated evidence: `ga validate` 8/8, rules 33/33, Korean 10/10, save 11/11, hints 9/9, agent 5/5, `i18n` PASS, `env` PASS, axe 0 violations across 10 screens, overworld smoke PASS.
+- Human evidence unchanged and still pending.
+
 ## 1.1.0 — 2026-12-11
 
 - Save v2: non-destructive migration from v1, progress preservation across builds, future/corrupt-save backups, gallery persistence and session-only hints.

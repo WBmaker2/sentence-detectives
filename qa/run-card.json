@@ -2,8 +2,8 @@
   "format": "ga.run-card.v1",
   "game": {
     "id": "sentence-detectives",
-    "version": "1.1.0",
-    "digest": "7e312b3f1412145d56b745c83b138787ee74e0d12465de0889398a71b6ea38f3",
+    "version": "1.2.0",
+    "digest": "74e9fcd1714989380bc717a093bf15ececaa60569f39dfc7b087f67cc7113f6d",
     "title": "문장 탐정단"
   },
   "capability": {
@@ -72,11 +72,11 @@
   "result": {
     "metric": "verified-success-rate",
     "baseline": {
-      "successes": 22,
-      "rate": 0.6875,
+      "successes": 23,
+      "rate": 0.71875,
       "interval": [
-        0.5143332169904459,
-        0.8204745836639026
+        0.5462549057408342,
+        0.8443541950225723
       ],
       "confidence": 0.95,
       "method": "wilson"
@@ -93,10 +93,10 @@
     },
     "comparison": {
       "n": 32,
-      "delta": 0.3125,
+      "delta": 0.28125,
       "interval": [
-        -0.16766139565996035,
-        0.7926613956599604
+        -0.19891139565996035,
+        0.7614113956599604
       ],
       "confidence": 0.95,
       "method": "paired-hoeffding"
@@ -113,13 +113,13 @@
     "metrics": {
       "baseline": {
         "n": 32,
-        "successes": 22,
-        "successRate": 0.6875,
+        "successes": 23,
+        "successRate": 0.71875,
         "wilson95": [
-          0.5143332169904459,
-          0.8204745836639026
+          0.5462549057408342,
+          0.8443541950225723
         ],
-        "meanReturn": 0.4843750000000001
+        "meanReturn": 0.4906250000000001
       },
       "candidate": {
         "n": 32,

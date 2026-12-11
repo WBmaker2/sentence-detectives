@@ -36,3 +36,24 @@ Responsive captures (same run, 2026-12-11):
 - `view-768x1024.png` — portrait 55/45 stage and board
 - `view-640x400-zoom.png` — high-zoom layout uses the portrait board
 - `view-1920x1080.png` — wide desktop
+
+Overworld smoke (ego-browser, 2026-12-11):
+
+- town layer opens at `phase === 'map'` in chapter 1
+- arrow-key movement changes the player position; NPC dialogue opens and closes
+- HUD case button enters case 2
+- case 5 lesson gate shows `수첩 수업 열기`, finishes the lesson, then enters case 5
+- chapter 2 town opens and the active NPC dialogue enters case 6
+- English switch shows English town HUD, D-pad labels and canvas label
+- no page errors
+
+Town screenshots:
+
+- `town-chapter1.png` — chapter 1 town
+- `town-chapter2.png` — chapter 2 town
+- `town-dialogue.png` — solved-place dialogue
+- `town-active-dialogue.png` — active NPC dialogue with the case action
+- `town-chapter2-en.png` — English town
+- `town-portrait.png` — 768×1024 portrait
+- `town-mobile.png` — 390×844 phone layout
+- `updates-1.2.0.png` — update log from 1.0.0 to 1.2.0

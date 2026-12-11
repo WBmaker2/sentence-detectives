@@ -17,7 +17,7 @@
 # 저장소 루트에서
 git init
 git add .
-git commit -m "문장 탐정단 1.1.0"
+git commit -m "문장 탐정단 1.2.0"
 git branch -M main
 git remote add origin https://github.com/<user>/<repo>.git
 git push -u origin main

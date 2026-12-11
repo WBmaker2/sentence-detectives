@@ -1,5 +1,5 @@
 // Offline app shell. Bump CACHE_VERSION when any shell file changes.
-const CACHE_VERSION = 'sd-v5';
+const CACHE_VERSION = 'sd-v6';
 const SHELL = [
   './',
   './index.html',
@@ -8,6 +8,7 @@ const SHELL = [
   './rules.js',
   './save.js',
   './stage-view.js',
+  './overworld.js',
   './art.js',
   './audio.js',
   './i18n.js',

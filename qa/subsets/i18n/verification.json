@@ -1,8 +1,8 @@
 {
   "version": 1,
   "game": "sentence-detectives",
-  "gameVersion": "1.1.0",
-  "at": "2026-12-11T06:59:49.089Z",
+  "gameVersion": "1.2.0",
+  "at": "2026-12-11T14:51:57.602Z",
   "scope": "subset",
   "status": "PASS",
   "suites": {
@@ -739,7 +739,7 @@
           "reading": {
             "ko-KR": {
               "units": "words",
-              "longest": 16,
+              "longest": 24,
               "sentenceLimit": null,
               "metric": null,
               "densityLimit": null,
@@ -752,7 +752,7 @@
               "sentenceLimit": 25,
               "metric": "estimated Flesch–Kincaid grade",
               "densityLimit": 9,
-              "maxScore": 13.6,
+              "maxScore": 18.1,
               "findings": [
                 {
                   "key": "/updates.design",
@@ -765,6 +765,30 @@
                   "length": 26,
                   "score": 9.1,
                   "excerpt": "The cat by the window, the magpie by the bookshelf — 은/는 raises the first noun as the topic, and 이/가 brings the second f"
+                },
+                {
+                  "key": "/updates.first.body",
+                  "length": 28,
+                  "score": 18.1,
+                  "excerpt": "The first release: cases 1–5, scene investigation, sentence assembly, paper theatre, verdicts, the notebook, the town ma"
+                },
+                {
+                  "key": "/updates.town.play",
+                  "length": 22,
+                  "score": 9.6,
+                  "excerpt": "Hana walks the streets and talks to neighbours at the fish shop, school, library, newsroom and post office before openin"
+                },
+                {
+                  "key": "/updates.town.more",
+                  "length": 16,
+                  "score": 10.6,
+                  "excerpt": "On-screen direction buttons also move Hana, and the dialogue panel can open the case directly"
+                },
+                {
+                  "key": "/updates.town.checks",
+                  "length": 16,
+                  "score": 9.1,
+                  "excerpt": "Automated checks: ga validate 8/8, rules 33/33, save 11/11, hints 9/9, agent 5/5, i18n PASS, env PASS, axe 0 violations "
                 }
               ]
             }
@@ -789,11 +813,11 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:d3f4d050a9b4e6859bd82f4b79464a78512222db3a61c310ae340968279c17b3",
+  "buildDigest": "sha256:c70cb303b801f2606a8257fe4352d25a99b088b20af9eeec38c287057b119d24",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:d3f4d050a9b4e6859bd82f4b79464a78512222db3a61c310ae340968279c17b3"
+    "buildDigest": "sha256:c70cb303b801f2606a8257fe4352d25a99b088b20af9eeec38c287057b119d24"
   },
   "reportFile": "qa/subsets/i18n/verification.json",
   "savedFullReport": null

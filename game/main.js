@@ -34,6 +34,14 @@
     main: document.getElementById('main'),
     world: document.getElementById('world'),
     stage: document.getElementById('stage'),
+    townLayer: document.getElementById('town-layer'),
+    townCanvas: document.getElementById('town-canvas'),
+    townChapter: document.getElementById('town-chapter'),
+    townObjective: document.getElementById('town-objective'),
+    townHint: document.getElementById('town-hint'),
+    townInteract: document.getElementById('town-interact'),
+    townCaseBtn: document.getElementById('town-case-btn'),
+    townDialogue: document.getElementById('town-dialogue'),
     casefile: document.getElementById('casefile'),
     fileClose: document.getElementById('file-close'),
     filePlace: document.getElementById('file-place'),
@@ -576,6 +584,8 @@
     refs.galleryModal.hidden = true;
     renderUpdates();
     refs.updatesModal.hidden = false;
+    const updatesPanel = refs.updatesModal.querySelector('.modal');
+    if (updatesPanel) updatesPanel.scrollTop = updatesPanel.scrollHeight;
     updateInert();
     setTimeout(() => refs.updatesClose.focus({ preventScroll: true }), 30);
   }
@@ -585,14 +595,15 @@
     focusAfterModal();
   }
   function renderUpdates() {
-    refs.updatesPages.innerHTML = `<section class="update-entry">
-      <h3>${esc(t('updates.date'))}</h3>
-      <ul>
-        <li>${esc(t('updates.design'))}</li>
-        <li>${esc(t('updates.build'))}</li>
-        <li>${esc(t('updates.checks'))}</li>
-      </ul>
-    </section>`;
+    const entries = [
+      { date: 'updates.first.date', items: ['updates.first.body'] },
+      { date: 'updates.date', items: ['updates.design', 'updates.build', 'updates.checks'] },
+      { date: 'updates.town.date', items: ['updates.town.play', 'updates.town.more', 'updates.town.checks'] }
+    ];
+    refs.updatesPages.innerHTML = entries.map((entry) => `<section class="update-entry">
+      <h3>${esc(t(entry.date))}</h3>
+      <ul>${entry.items.map((key) => `<li>${esc(t(key))}</li>`).join('')}</ul>
+    </section>`).join('');
   }
 
   function renderSettings() {
@@ -616,7 +627,7 @@
     const phase = S.phase;
     if (phase === 'map') {
       refs.caseNumber.textContent = t('map.chapter' + mapChapterOf(S));
-      refs.caseTitle.textContent = t('map.title');
+      refs.caseTitle.textContent = t('town.title');
       refs.clueCounter.textContent = solvedText(S);
     } else if (phase === 'lesson') {
       refs.caseNumber.textContent = t('hud.lesson');
@@ -1176,25 +1187,84 @@
     refs.restartBtn.textContent = K.api.status() === 'lost' ? t('lost.restart') : t('ending.restart');
   }
 
+  function townOpen(S) {
+    return S.phase === 'map' && S.caseIndex + 1 < CASES.length && (state === 'playing' || state === 'paused');
+  }
+
+  function renderTown(S) {
+    const chapter = mapChapterOf(S);
+    const active = CASES[Math.min(S.caseIndex + 1, CASES.length - 1)];
+    if (!active) return;
+    const lastSolved = S.solved[S.solved.length - 1];
+    const lastCase = CASES.find((entry) => entry.id === lastSolved && (entry.chapter || 1) === chapter);
+    const lessonGate = K.api.legalActions().some((action) => action.id === 'enter-lesson');
+    window.SDOverworld.open({
+      chapter,
+      activeId: active.id,
+      lessonGate,
+      solved: S.solved.slice(),
+      cases: CASES.map((entry) => ({
+        id: entry.id,
+        number: entry.number,
+        titleKey: entry.titleKey,
+        placeKey: entry.placeKey,
+        chapter: entry.chapter || 1
+      })),
+      spawnId: lastCase ? lastCase.id : active.id,
+      t,
+      lang: lang(),
+      reducedMotion: reducedMotion(),
+      announce,
+      blocked: () => anyUiModal() || state !== 'playing',
+      onEnterCase: () => {
+        if (state !== 'playing' || K.S.phase !== 'map') return;
+        const legal = K.api.legalActions();
+        const action = legal.some((entry) => entry.id === 'enter-case')
+          ? 'enter-case'
+          : legal.some((entry) => entry.id === 'enter-lesson')
+            ? 'enter-lesson'
+            : '';
+        if (!action) return;
+        window.SDAudio.play('bell');
+        K.api.step(action);
+      }
+    });
+  }
+
   function render() {
     if (!K.S) return;
     const S = K.S;
     const c = caseOf(S);
-    refs.world.setAttribute('aria-label', t('aria.stage'));
+    const town = townOpen(S);
+    refs.world.setAttribute('aria-label', town ? t('aria.town') : t('aria.stage'));
     refs.casefile.setAttribute('aria-label', t('aria.casefile'));
     refs.portraitBoard.setAttribute('aria-label', t('stage.sentence'));
+    refs.app.classList.toggle('town-mode', town);
+    refs.app.classList.toggle('compact', isCompactBoard() || complexCase());
+    refs.app.classList.toggle('complex', complexCase());
+    refs.townLayer.hidden = !town;
+    refs.townLayer.setAttribute('aria-hidden', String(!town));
     renderTopbar(S, c);
-    renderCaseFile(S, c);
-    renderStage(S, c);
-    renderPortraitBoard(S, c);
+    if (town) {
+      refs.stage.hidden = true;
+      refs.casefile.hidden = true;
+      refs.portraitBoard.hidden = true;
+      renderTown(S);
+    } else {
+      window.SDOverworld.close();
+      refs.stage.hidden = false;
+      refs.casefile.hidden = false;
+      refs.portraitBoard.hidden = false;
+      renderCaseFile(S, c);
+      renderStage(S, c);
+      renderPortraitBoard(S, c);
+    }
     renderVerdict(S, c);
     renderNotebook();
     renderEnd(S);
     updateInert();
-    refs.app.classList.toggle('compact', isCompactBoard() || complexCase());
-    refs.app.classList.toggle('complex', complexCase());
     refs.casefile.classList.toggle('has-drawer', isDrawer());
-    if (isDrawer()) {
+    if (isDrawer() && !town) {
       const open = refs.casefile.classList.contains('open');
       refs.casefile.inert = !open;
       if (open) refs.casefile.removeAttribute('aria-hidden');
@@ -1206,6 +1276,10 @@
   }
 
   function focusFirstAction() {
+    if (window.SDOverworld && window.SDOverworld.isOpen()) {
+      window.SDOverworld.focus();
+      return;
+    }
     const scope = usesBoard() ? refs.portraitBoard : refs.stage;
     const selectors = [
       '[data-ga-action^="lesson-select-"]',
@@ -1463,6 +1537,7 @@
   });
 
   document.addEventListener('keydown', (e) => {
+    if (window.SDOverworld && window.SDOverworld.isOpen() && window.SDOverworld.handleKey(e)) return;
     if (e.key === 'Tab') {
       const root = modalRoot();
       if (root) {
@@ -1504,6 +1579,14 @@
       e.preventDefault();
       active.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window }));
     }
+  });
+
+  document.addEventListener('keyup', (e) => {
+    if (window.SDOverworld && window.SDOverworld.isOpen()) window.SDOverworld.handleKeyUp(e);
+  });
+  window.addEventListener('blur', () => window.SDOverworld?.resetKeys?.());
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) window.SDOverworld?.resetKeys?.();
   });
 
   refs.titleLang.addEventListener('click', () => switchLang(lang() === 'ko-KR' ? 'en' : 'ko-KR'));

@@ -35,7 +35,7 @@
     "rollouts": 6,
     "rolloutDepth": 24
   },
-  "version": "1.1.0",
+  "version": "1.2.0",
   "i18n": {
     "locales": [
       "ko-KR",
