@@ -1,0 +1,180 @@
+{
+  "id": "case-01-fish",
+  "chapter": 1,
+  "number": 1,
+  "titleKey": "case1.title",
+  "placeKey": "case1.place",
+  "mapKey": "case1.map",
+  "scene": "fishshop",
+  "kind": "roles",
+  "rules": [
+    "K1",
+    "K2"
+  ],
+  "cards": [
+    "i",
+    "ga",
+    "eul",
+    "reul"
+  ],
+  "nouns": {
+    "cat": {
+      "ko": "고양이",
+      "key": "noun.cat",
+      "final": "vowel"
+    },
+    "fish": {
+      "ko": "물고기",
+      "key": "noun.fish",
+      "final": "vowel"
+    }
+  },
+  "slots": [
+    {
+      "id": "subject",
+      "role": "subject",
+      "noun": "cat",
+      "rule": "K1",
+      "accept": [
+        "subject",
+        "object"
+      ],
+      "truth": [
+        "subject"
+      ],
+      "labelKey": "slot.subject"
+    },
+    {
+      "id": "object",
+      "role": "object",
+      "noun": "fish",
+      "rule": "K2",
+      "accept": [
+        "subject",
+        "object"
+      ],
+      "truth": [
+        "object"
+      ],
+      "labelKey": "slot.object"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "noun",
+          "noun": "cat"
+        },
+        {
+          "type": "slot",
+          "slot": "subject"
+        },
+        {
+          "type": "noun",
+          "noun": "fish",
+          "gap": " "
+        },
+        {
+          "type": "slot",
+          "slot": "object"
+        },
+        {
+          "type": "text",
+          "text": " 먹었다."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case1.gloss",
+  "clues": [
+    {
+      "id": "paw",
+      "key": "case1.clue.paw",
+      "scene": "paw",
+      "evidence": {
+        "agent": "cat"
+      }
+    },
+    {
+      "id": "bones",
+      "key": "case1.clue.bones",
+      "scene": "bones",
+      "evidence": {
+        "patient": "fish"
+      }
+    },
+    {
+      "id": "ledger",
+      "key": "case1.clue.ledger",
+      "scene": "ledger",
+      "evidence": {
+        "agent": "cat",
+        "noGift": true
+      }
+    }
+  ],
+  "witness": "shopkeeper",
+  "witnessKey": "noun.shopkeeper",
+  "askKey": "case1.ask",
+  "barkKey": "case1.bark",
+  "suspects": [
+    {
+      "id": "cat",
+      "key": "noun.cat"
+    },
+    {
+      "id": "fish",
+      "key": "noun.fish"
+    },
+    {
+      "id": "magpie",
+      "key": "noun.magpie"
+    }
+  ],
+  "truth": {
+    "agent": "cat",
+    "patient": "fish",
+    "verdict": "cat"
+  },
+  "conflicts": [
+    {
+      "role": "agent",
+      "not": "cat",
+      "clues": [
+        "paw",
+        "ledger"
+      ]
+    },
+    {
+      "role": "patient",
+      "not": "fish",
+      "clues": [
+        "bones"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case1.intro.1",
+    "case1.intro.2",
+    "case1.intro.3"
+  ],
+  "goalKey": "case1.goal",
+  "headlineKey": "case1.headline",
+  "wrongHeadlineKey": "case1.wrongHeadline",
+  "resultKey": "case1.result",
+  "notebook": [
+    "K1",
+    "K2"
+  ],
+  "signCard": "ga",
+  "frameGloss": {
+    "full": [
+      "The cat",
+      "[who]",
+      "the fish",
+      "[what]",
+      "ate."
+    ]
+  }
+}

@@ -1,0 +1,686 @@
+{
+  "id": "sentence-detectives",
+  "title": "문장 탐정단",
+  "subtitle": "조사가 사라진 말랑 마을 · 1·2장",
+  "tagline": "조사 하나로 범인과 피해자가 뒤바뀐다",
+  "knowledgeGoal": "Read the clues in a scene, then choose the Korean particle or verb ending that makes the sentence match the evidence.",
+  "domain": "Korean grammar: case particles, topic/contrast particles, tense and connective endings",
+  "genre": {
+    "ko-KR": "추리 어드벤처 + 문장 퍼즐",
+    "en": "detective adventure + sentence puzzle"
+  },
+  "minutes": 12,
+  "entry": "game/index.html",
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "platforms": [
+    "desktop"
+  ],
+  "orientation": "any",
+  "claims": {
+    "knowledge": true,
+    "agents": true
+  },
+  "notext": {
+    "textDriven": true
+  },
+  "playtest": {
+    "episodes": 10,
+    "randomEpisodes": 8,
+    "idleEpisodes": 3,
+    "maxSteps": 900,
+    "minWinSteps": 40,
+    "rollouts": 6,
+    "rolloutDepth": 24
+  },
+  "version": "1.1.0",
+  "i18n": {
+    "locales": [
+      "ko-KR",
+      "en"
+    ],
+    "default": "ko-KR",
+    "dir": "game/i18n"
+  },
+  "baselines": {
+    "informed": "agents/informed.mjs"
+  },
+  "look": {
+    "dimension": "2.5d",
+    "style": "paper-cut",
+    "stylisation": "layered paper cutouts with thick ink outlines, visible paper fibers and shallow cast shadows",
+    "palette": [
+      "#f7e6c3",
+      "#2f5d5a",
+      "#382d31",
+      "#d9a441",
+      "#a1432f",
+      "#4f6555"
+    ],
+    "camera": "fixed frontal theatre stage with a shallow apron and cut-paper wings",
+    "conceit": "a rainy paper town where a young detective repairs stolen sentence particles on a puppet stage"
+  },
+  "catalogue": {
+    "setting": "paper-town",
+    "era": "timeless",
+    "coreVerb": "sentence-assembly",
+    "layout": "proscenium-stage",
+    "paletteFamily": "warm-paper"
+  },
+  "env": {
+    "version": 1,
+    "observationSpace": {
+      "type": "object",
+      "required": [
+        "caseId",
+        "caseIndex",
+        "phase",
+        "probe",
+        "clues",
+        "slots",
+        "cards",
+        "sentence",
+        "attempts",
+        "solved",
+        "progress",
+        "verdictOpen",
+        "selectedSlot"
+      ],
+      "properties": {
+        "caseId": {
+          "type": "string"
+        },
+        "caseIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 7
+        },
+        "phase": {
+          "type": "string",
+          "enum": [
+            "sign",
+            "intro",
+            "investigate",
+            "result",
+            "map",
+            "end",
+            "lesson"
+          ]
+        },
+        "probe": {
+          "type": "boolean"
+        },
+        "caseKind": {
+          "type": "string"
+        },
+        "rules": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "string"
+          }
+        },
+        "clues": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "found",
+              "key"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "key": {
+                "type": "string"
+              },
+              "found": {
+                "type": "boolean"
+              },
+              "evidence": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "slots": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "role",
+              "noun",
+              "rule",
+              "card"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "role": {
+                "type": "string"
+              },
+              "noun": {
+                "type": "string"
+              },
+              "rule": {
+                "type": "string"
+              },
+              "card": {
+                "type": "string"
+              },
+              "final": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "cards": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "fn",
+              "used"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "fn": {
+                "type": "string"
+              },
+              "used": {
+                "type": "boolean"
+              },
+              "allomorph": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "sentence": {
+          "type": "string"
+        },
+        "selectedSlot": {
+          "type": "string"
+        },
+        "verdictOpen": {
+          "type": "boolean"
+        },
+        "attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "replays": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "lastReplay": {
+          "type": "object",
+          "properties": {
+            "valid": {
+              "type": "boolean"
+            },
+            "kind": {
+              "type": "string"
+            },
+            "matches": {
+              "type": "boolean"
+            },
+            "contradictions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "witness": {
+          "type": "string"
+        },
+        "askAvailable": {
+          "type": "boolean"
+        },
+        "suspects": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "key": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "solved": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "string"
+          }
+        },
+        "retractions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "progress": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "chapter": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 2
+        },
+        "lessonDone": {
+          "type": "boolean"
+        },
+        "hintLevel": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "reward": {
+          "type": "number"
+        },
+        "gallery": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "caseId",
+              "kind",
+              "sentence"
+            ],
+            "properties": {
+              "caseId": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "sentence": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "lesson": {
+          "type": "object",
+          "properties": {
+            "selectedSlot": {
+              "type": "string"
+            },
+            "attempts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "done": {
+              "type": "boolean"
+            },
+            "sentence": {
+              "type": "string"
+            },
+            "slots": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "labelKey": {
+                    "type": "string"
+                  },
+                  "final": {
+                    "type": "string"
+                  },
+                  "card": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "cards": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "fn": {
+                    "type": "string"
+                  },
+                  "allomorph": {
+                    "type": "string"
+                  },
+                  "used": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "scenario": {
+          "type": "string"
+        },
+        "taskStart": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9
+        },
+        "taskEnd": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9
+        }
+      }
+    },
+    "actionSpace": {
+      "ask-librarian": {},
+      "ask-owner": {},
+      "ask-shopkeeper": {},
+      "ask-teacher": {},
+      "close-verdict": {},
+      "deselect": {},
+      "enter-case": {},
+      "finish": {},
+      "inspect-bones": {},
+      "inspect-clock": {},
+      "inspect-diary": {},
+      "inspect-feather": {},
+      "inspect-footprint": {},
+      "inspect-ledger": {},
+      "inspect-loan": {},
+      "inspect-mat": {},
+      "inspect-memo": {},
+      "inspect-nameTag": {},
+      "inspect-paw": {},
+      "inspect-photo": {},
+      "inspect-wetMark": {},
+      "note": {},
+      "open-verdict": {},
+      "place-book-object-ege": {},
+      "place-book-object-eul": {},
+      "place-book-object-eun": {},
+      "place-book-object-ga": {},
+      "place-book-object-i": {},
+      "place-book-object-jiman": {},
+      "place-book-object-neun": {},
+      "place-book-object-reul": {},
+      "place-cat-topic-ege": {},
+      "place-cat-topic-eul": {},
+      "place-cat-topic-eun": {},
+      "place-cat-topic-ga": {},
+      "place-cat-topic-i": {},
+      "place-cat-topic-jiman": {},
+      "place-cat-topic-neun": {},
+      "place-cat-topic-reul": {},
+      "place-magpie-subject-ege": {},
+      "place-magpie-subject-eul": {},
+      "place-magpie-subject-eun": {},
+      "place-magpie-subject-ga": {},
+      "place-magpie-subject-i": {},
+      "place-magpie-subject-jiman": {},
+      "place-magpie-subject-neun": {},
+      "place-magpie-subject-reul": {},
+      "place-object-do": {},
+      "place-object-ege": {},
+      "place-object-eul": {},
+      "place-object-ga": {},
+      "place-object-i": {},
+      "place-object-reul": {},
+      "place-recipient-do": {},
+      "place-recipient-ege": {},
+      "place-recipient-eul": {},
+      "place-recipient-ga": {},
+      "place-recipient-i": {},
+      "place-recipient-reul": {},
+      "place-relation-aseo": {},
+      "place-relation-eoseo": {},
+      "place-relation-jiman": {},
+      "place-relation-ryeogo": {},
+      "place-subject-do": {},
+      "place-subject-ege": {},
+      "place-subject-eul": {},
+      "place-subject-ga": {},
+      "place-subject-i": {},
+      "place-subject-reul": {},
+      "place-tense-nal": {},
+      "place-tense-nanda": {},
+      "place-tense-naseo": {},
+      "place-tense-nat": {},
+      "remove-book-object": {},
+      "remove-cat-topic": {},
+      "remove-magpie-subject": {},
+      "remove-object": {},
+      "remove-recipient": {},
+      "remove-relation": {},
+      "remove-subject": {},
+      "remove-tense": {},
+      "replay": {},
+      "select-book-object": {},
+      "select-cat-topic": {},
+      "select-magpie-subject": {},
+      "select-object": {},
+      "select-recipient": {},
+      "select-relation": {},
+      "select-subject": {},
+      "select-tense": {},
+      "sign-eun": {},
+      "sign-ga": {},
+      "start-case": {},
+      "to-map": {},
+      "verdict-cat": {},
+      "verdict-cause": {},
+      "verdict-contrast": {},
+      "verdict-fish": {},
+      "verdict-librarian": {},
+      "verdict-magpie": {},
+      "verdict-minjun": {},
+      "verdict-never": {},
+      "verdict-none": {},
+      "verdict-owner": {},
+      "verdict-past": {},
+      "verdict-present": {},
+      "verdict-seoyeon": {},
+      "enter-lesson": {},
+      "finish-lesson": {},
+      "lesson-deselect": {},
+      "lesson-select-cat": {},
+      "lesson-place-cat-eun": {},
+      "lesson-place-cat-neun": {},
+      "lesson-place-cat-i": {},
+      "lesson-place-cat-ga": {},
+      "lesson-select-magpie": {},
+      "lesson-place-magpie-eun": {},
+      "lesson-place-magpie-neun": {},
+      "lesson-place-magpie-i": {},
+      "lesson-place-magpie-ga": {},
+      "hint": {},
+      "place-subject-eun": {},
+      "place-subject-neun": {},
+      "place-subject-jiman": {},
+      "place-subject-aseo": {},
+      "place-subject-eoseo": {},
+      "place-subject-ryeogo": {},
+      "place-subject-nat": {},
+      "place-subject-nanda": {},
+      "place-subject-naseo": {},
+      "place-subject-nal": {},
+      "place-object-eun": {},
+      "place-object-neun": {},
+      "place-object-jiman": {},
+      "place-object-aseo": {},
+      "place-object-eoseo": {},
+      "place-object-ryeogo": {},
+      "place-object-nat": {},
+      "place-object-nanda": {},
+      "place-object-naseo": {},
+      "place-object-nal": {},
+      "place-recipient-eun": {},
+      "place-recipient-neun": {},
+      "place-recipient-jiman": {},
+      "place-recipient-aseo": {},
+      "place-recipient-eoseo": {},
+      "place-recipient-ryeogo": {},
+      "place-recipient-nat": {},
+      "place-recipient-nanda": {},
+      "place-recipient-naseo": {},
+      "place-recipient-nal": {},
+      "place-relation-i": {},
+      "place-relation-ga": {},
+      "place-relation-eul": {},
+      "place-relation-reul": {},
+      "place-relation-ege": {},
+      "place-relation-do": {},
+      "place-relation-eun": {},
+      "place-relation-neun": {},
+      "place-relation-nat": {},
+      "place-relation-nanda": {},
+      "place-relation-naseo": {},
+      "place-relation-nal": {},
+      "place-tense-i": {},
+      "place-tense-ga": {},
+      "place-tense-eul": {},
+      "place-tense-reul": {},
+      "place-tense-ege": {},
+      "place-tense-do": {},
+      "place-tense-eun": {},
+      "place-tense-neun": {},
+      "place-tense-jiman": {},
+      "place-tense-aseo": {},
+      "place-tense-eoseo": {},
+      "place-tense-ryeogo": {},
+      "place-cat-topic-do": {},
+      "place-cat-topic-aseo": {},
+      "place-cat-topic-eoseo": {},
+      "place-cat-topic-ryeogo": {},
+      "place-cat-topic-nat": {},
+      "place-cat-topic-nanda": {},
+      "place-cat-topic-naseo": {},
+      "place-cat-topic-nal": {},
+      "place-magpie-subject-do": {},
+      "place-magpie-subject-aseo": {},
+      "place-magpie-subject-eoseo": {},
+      "place-magpie-subject-ryeogo": {},
+      "place-magpie-subject-nat": {},
+      "place-magpie-subject-nanda": {},
+      "place-magpie-subject-naseo": {},
+      "place-magpie-subject-nal": {},
+      "place-book-object-do": {},
+      "place-book-object-aseo": {},
+      "place-book-object-eoseo": {},
+      "place-book-object-ryeogo": {},
+      "place-book-object-nat": {},
+      "place-book-object-nanda": {},
+      "place-book-object-naseo": {},
+      "place-book-object-nal": {},
+      "select-topic": {},
+      "remove-topic": {},
+      "place-topic-i": {},
+      "place-topic-ga": {},
+      "place-topic-eul": {},
+      "place-topic-reul": {},
+      "place-topic-ege": {},
+      "place-topic-do": {},
+      "place-topic-eun": {},
+      "place-topic-neun": {},
+      "place-topic-jiman": {},
+      "place-topic-aseo": {},
+      "place-topic-eoseo": {},
+      "place-topic-ryeogo": {},
+      "place-topic-nat": {},
+      "place-topic-nanda": {},
+      "place-topic-naseo": {},
+      "place-topic-nal": {},
+      "inspect-cleanPaws": {},
+      "inspect-footsteps": {},
+      "inspect-note": {},
+      "inspect-witness": {},
+      "inspect-envelope": {},
+      "inspect-ink": {},
+      "inspect-notebook": {},
+      "ask-editor": {},
+      "ask-witness": {},
+      "ask-postman": {},
+      "verdict-editor": {},
+      "verdict-nobody": {},
+      "verdict-postman": {}
+    },
+    "tasks": {
+      "splits": {
+        "train": {
+          "from": 100000,
+          "to": 199999
+        },
+        "heldout": {
+          "from": 400000,
+          "to": 499999
+        },
+        "showcase": {
+          "from": 600000,
+          "to": 699999
+        }
+      },
+      "difficulties": [
+        1,
+        2,
+        3
+      ],
+      "defaultDifficulty": 1,
+      "scenarios": [
+        "case-01-fish",
+        "case-02-umbrella",
+        "case-03-picnic",
+        "case-04-promise",
+        "case-05-library",
+        "case-06-newspaper",
+        "case-07-call",
+        "case-08-letter"
+      ],
+      "defaultScenario": "full-chapter",
+      "showcaseScenarios": [
+        "full-chapter"
+      ]
+    },
+    "capabilities": [
+      {
+        "id": "evidence-to-particle",
+        "description": "Read scene evidence and choose the Korean particle or ending that keeps the performed sentence consistent with every clue.",
+        "eval": {
+          "split": "heldout",
+          "difficulties": [
+            1,
+            2,
+            3
+          ],
+          "metrics": [
+            "success",
+            "score",
+            "attemptsLeft"
+          ]
+        },
+        "leakCheck": "Hide groundTruth and correct card ids from observations; vary private RNG and case seed while keeping public evidence fixed."
+      }
+    ]
+  }
+}

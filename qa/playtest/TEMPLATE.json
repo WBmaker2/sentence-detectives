@@ -1,0 +1,15 @@
+{
+  "date": "",
+  "childGrade": "",
+  "consent": false,
+  "firstAction": "",
+  "firstActionSeconds": 0,
+  "case1Solved": false,
+  "case1Seconds": 0,
+  "replayReaction": "",
+  "noticedParticleRole": "",
+  "wantsNextCase": false,
+  "stuckScreens": [],
+  "unreadClues": [],
+  "notes": ""
+}

@@ -1,0 +1,141 @@
+{
+  "id": "case-03-picnic",
+  "chapter": 1,
+  "number": 3,
+  "titleKey": "case3.title",
+  "placeKey": "case3.place",
+  "mapKey": "case3.map",
+  "scene": "schoolyard",
+  "kind": "relation",
+  "rules": [
+    "K5"
+  ],
+  "cards": [
+    "jiman",
+    "aseo",
+    "eoseo",
+    "ryeogo"
+  ],
+  "nouns": {
+    "rain": {
+      "ko": "비",
+      "key": "noun.rain",
+      "final": null
+    },
+    "picnic": {
+      "ko": "소풍",
+      "key": "noun.picnic",
+      "final": null
+    }
+  },
+  "slots": [
+    {
+      "id": "relation",
+      "role": "relation",
+      "noun": "rain",
+      "rule": "K5",
+      "accept": [
+        "contrast",
+        "cause"
+      ],
+      "truth": [
+        "contrast"
+      ],
+      "labelKey": "slot.relation"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "text",
+          "text": "비가 왔"
+        },
+        {
+          "type": "slot",
+          "slot": "relation"
+        },
+        {
+          "type": "text",
+          "text": " 소풍을 갔다."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case3.gloss",
+  "clues": [
+    {
+      "id": "mat",
+      "key": "case3.clue.mat",
+      "scene": "mat",
+      "evidence": {
+        "picnic": true
+      }
+    },
+    {
+      "id": "photo",
+      "key": "case3.clue.photo",
+      "scene": "photo",
+      "evidence": {
+        "picnic": true
+      }
+    },
+    {
+      "id": "diary",
+      "key": "case3.clue.diary",
+      "scene": "diary",
+      "evidence": {
+        "relation": "contrast"
+      }
+    }
+  ],
+  "witness": "teacher",
+  "witnessKey": "noun.teacher",
+  "askKey": "case3.ask",
+  "barkKey": "case3.bark",
+  "suspects": [
+    {
+      "id": "contrast",
+      "key": "suspect.contrast"
+    },
+    {
+      "id": "cause",
+      "key": "suspect.cause"
+    },
+    {
+      "id": "none",
+      "key": "suspect.none"
+    }
+  ],
+  "truth": {
+    "relation": "contrast",
+    "verdict": "contrast"
+  },
+  "conflicts": [
+    {
+      "role": "relation",
+      "not": "contrast",
+      "clues": [
+        "diary",
+        "photo"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case3.intro.1",
+    "case3.intro.2",
+    "case3.intro.3"
+  ],
+  "goalKey": "case3.goal",
+  "headlineKey": "case3.headline",
+  "wrongHeadlineKey": "case3.wrongHeadline",
+  "resultKey": "case3.result",
+  "notebook": [
+    "K5"
+  ],
+  "frameGloss": {
+    "fixed": [
+      "The rain came ... we went on the picnic."
+    ]
+  }
+}

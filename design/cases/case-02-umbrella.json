@@ -1,0 +1,227 @@
+{
+  "id": "case-02-umbrella",
+  "chapter": 1,
+  "number": 2,
+  "titleKey": "case2.title",
+  "placeKey": "case2.place",
+  "mapKey": "case2.map",
+  "scene": "stationery",
+  "kind": "roles",
+  "rules": [
+    "K1",
+    "K2",
+    "K3"
+  ],
+  "cards": [
+    "i",
+    "ga",
+    "ege",
+    "eul",
+    "reul",
+    "do"
+  ],
+  "nouns": {
+    "minjun": {
+      "ko": "민준이",
+      "key": "noun.minjun",
+      "final": "vowel"
+    },
+    "seoyeon": {
+      "ko": "서연이",
+      "key": "noun.seoyeon",
+      "final": "vowel"
+    },
+    "umbrella": {
+      "ko": "우산",
+      "key": "noun.umbrella",
+      "final": "consonant"
+    }
+  },
+  "people": [
+    "minjun",
+    "seoyeon",
+    "owner"
+  ],
+  "slots": [
+    {
+      "id": "subject",
+      "role": "subject",
+      "noun": "minjun",
+      "rule": "K1",
+      "accept": [
+        "subject",
+        "object",
+        "recipient"
+      ],
+      "truth": [
+        "subject"
+      ],
+      "labelKey": "slot.subject"
+    },
+    {
+      "id": "recipient",
+      "role": "recipient",
+      "noun": "seoyeon",
+      "rule": "K3",
+      "accept": [
+        "subject",
+        "object",
+        "recipient"
+      ],
+      "truth": [
+        "recipient"
+      ],
+      "labelKey": "slot.recipient"
+    },
+    {
+      "id": "object",
+      "role": "object",
+      "noun": "umbrella",
+      "rule": "K2",
+      "accept": [
+        "subject",
+        "object"
+      ],
+      "truth": [
+        "object"
+      ],
+      "labelKey": "slot.object"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "noun",
+          "noun": "minjun"
+        },
+        {
+          "type": "slot",
+          "slot": "subject"
+        },
+        {
+          "type": "noun",
+          "noun": "seoyeon",
+          "gap": " "
+        },
+        {
+          "type": "slot",
+          "slot": "recipient"
+        },
+        {
+          "type": "noun",
+          "noun": "umbrella",
+          "gap": " "
+        },
+        {
+          "type": "slot",
+          "slot": "object"
+        },
+        {
+          "type": "text",
+          "text": " 빌려주었다."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case2.gloss",
+  "clues": [
+    {
+      "id": "nameTag",
+      "key": "case2.clue.nameTag",
+      "scene": "nameTag",
+      "evidence": {
+        "agent": "minjun",
+        "patient": "umbrella"
+      }
+    },
+    {
+      "id": "wetMark",
+      "key": "case2.clue.wetMark",
+      "scene": "wetMark",
+      "evidence": {
+        "recipient": "seoyeon",
+        "patient": "umbrella"
+      }
+    },
+    {
+      "id": "memo",
+      "key": "case2.clue.memo",
+      "scene": "memo",
+      "evidence": {
+        "recipient": "seoyeon"
+      }
+    }
+  ],
+  "witness": "owner",
+  "witnessKey": "noun.owner",
+  "askKey": "case2.ask",
+  "barkKey": "case2.bark",
+  "suspects": [
+    {
+      "id": "minjun",
+      "key": "noun.minjun"
+    },
+    {
+      "id": "seoyeon",
+      "key": "noun.seoyeon"
+    },
+    {
+      "id": "owner",
+      "key": "noun.owner"
+    }
+  ],
+  "truth": {
+    "agent": "minjun",
+    "recipient": "seoyeon",
+    "patient": "umbrella",
+    "verdict": "minjun"
+  },
+  "conflicts": [
+    {
+      "role": "agent",
+      "not": "minjun",
+      "clues": [
+        "nameTag"
+      ]
+    },
+    {
+      "role": "recipient",
+      "not": "seoyeon",
+      "clues": [
+        "wetMark",
+        "memo"
+      ]
+    },
+    {
+      "role": "patient",
+      "not": "umbrella",
+      "clues": [
+        "nameTag"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case2.intro.1",
+    "case2.intro.2",
+    "case2.intro.3"
+  ],
+  "goalKey": "case2.goal",
+  "headlineKey": "case2.headline",
+  "wrongHeadlineKey": "case2.wrongHeadline",
+  "resultKey": "case2.result",
+  "notebook": [
+    "K3"
+  ],
+  "frameGloss": {
+    "full": [
+      "Minjun",
+      "[who]",
+      "Seoyeon",
+      "[to whom]",
+      "the umbrella",
+      "[what]",
+      "lent."
+    ]
+  }
+}

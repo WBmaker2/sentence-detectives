@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "goal": "Given a scene's evidence, choose the Korean particle or ending that makes the performed sentence agree with every clue, then commit to the culprit or cause that follows.",
+  "player": "A grade 3–4 reader who knows basic Korean sentences and is beginning to use particles and endings in school grammar.",
+  "rules": [
+    {
+      "id": "K1",
+      "statement": "In a basic Korean sentence, 이/가 marks the subject — the person or thing that performs or holds the state.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game treats 이/가 as the subject marker in short declarative sentences. It does not cover predicative complements, double subjects, or special honorific subjects.",
+      "misconception": "The first noun in a sentence is always the subject, no matter which particle follows it.",
+      "misconceptionSource": "hypothesised from the design's word-order-subject misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [],
+      "mechanic": "The player places a subject particle after a noun on the sentence board. The puppet stage makes that noun the actor. A patient-marked noun in the subject slot makes the wrong actor move and conflicts with paw-print and ledger clues.",
+      "verification": "qa/rule-checks.md#K1 — case 1 normal (고양이가), adjacent (이), and misconception (고양이를).",
+      "transfer": [
+        "강아지가 공을 쫓았다",
+        "바람이 문을 닫았다"
+      ]
+    },
+    {
+      "id": "K2",
+      "statement": "In a basic Korean sentence, 을/를 marks the object — the person or thing affected by the action.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game uses 을/를 only for the direct object of a transitive verb. It does not cover ellipsis, topicalized objects, or idiomatic uses.",
+      "misconception": "을/를 is just a topic marker and can be attached to the actor.",
+      "misconceptionSource": "hypothesised from the design's object-as-topic misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [
+        "K1"
+      ],
+      "mechanic": "The object particle decides which item disappears or moves on the stage. Putting a subject particle on the fish makes the fish the actor and contradicts the fish-bone clue.",
+      "verification": "qa/rule-checks.md#K2 — case 1 normal (물고기를) and misconception (물고기가).",
+      "transfer": [
+        "강아지가 공을 쫓았다",
+        "서연이가 책을 읽었다"
+      ]
+    },
+    {
+      "id": "K3",
+      "statement": "에게 marks the recipient — the person who receives something in a giving sentence.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game covers 에게 for people in a giving sentence. It does not cover 께, 한테, or animals as recipients.",
+      "misconception": "에게 and 을/를 are interchangeable after the receiver's name.",
+      "misconceptionSource": "hypothesised from the design's recipient-vs-object misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [
+        "K1",
+        "K2"
+      ],
+      "mechanic": "The umbrella flies toward the noun marked 에게. Marking the wrong friend with 에게 sends the umbrella to the wrong side of the stage and conflicts with the name-tag and memo clues.",
+      "verification": "qa/rule-checks.md#K3 — case 2 normal (서연이에게) and misconception (서연이를 / 민준이에게).",
+      "transfer": [
+        "민준이가 서연이에게 우산을 주었다",
+        "할머니가 아이에게 책을 읽어 주었다"
+      ]
+    },
+    {
+      "id": "K4",
+      "statement": "The past ending -았/었- places the event before the moment of speaking; the present form places it now.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game contrasts one past form with one present form in a short sentence. It does not cover remote past, double past, or irregular stem classes beyond 만나다.",
+      "misconception": "Tense is optional in Korean, so the present form can describe a past event whenever the context is clear.",
+      "misconceptionSource": "hypothesised from the design's tense misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [
+        "K1",
+        "K2"
+      ],
+      "mechanic": "The ending card changes the day shown on the library clock. The present form makes the friend wait today and conflicts with yesterday's loan card and photo.",
+      "verification": "qa/rule-checks.md#K4 — case 4 normal (-났다) and misconception (-난다).",
+      "transfer": [
+        "어제 만났다",
+        "오늘 만난다"
+      ]
+    },
+    {
+      "id": "K5",
+      "statement": "-지만 marks contrast between two clauses; -아서/어서 marks a cause or reason.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game uses one contrast ending and one cause ending after a past verb. It does not cover -는데, -더니, or restrictions on tense and subject across clauses.",
+      "misconception": "Any connective ending can join two clauses, so -아서/어서 and -지만 mean the same thing.",
+      "misconceptionSource": "hypothesised from the design's connective misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [
+        "K1"
+      ],
+      "mechanic": "The connective card decides whether the rain caused the picnic (아서/어서) or the picnic happened despite the rain (지만). The cause replay shows an absurd causal scene and conflicts with the diary's '그런데도!' note.",
+      "verification": "qa/rule-checks.md#K5 — case 3 normal (-지만) and misconception (-아서).",
+      "transfer": [
+        "비가 왔지만 소풍을 갔다",
+        "비가 와서 소풍을 가지 않았다"
+      ]
+    },
+    {
+      "id": "K6",
+      "statement": "은/는 marks the topic or a contrast; it can defend one noun by contrasting it with another.",
+      "kind": "skill",
+      "boundary": "simplified",
+      "boundaryNote": "The game uses 은/는 in a contrast pair: 고양이는 … 않았다 / 까치는 … 했다. It does not cover topic shifting across a whole paragraph or subtle information-structure effects.",
+      "misconception": "은/는 and 이/가 are interchangeable, so marking the cat with 이/가 makes the same sentence.",
+      "misconceptionSource": "hypothesised from the design's topic-vs-subject misconception; classroom observation still pending.",
+      "sourceId": "moe-2022-33",
+      "section": "[4국04-03] 기본적인 문장의 짜임을 이해하고 적절하게 사용한다.",
+      "dependsOn": [
+        "K1",
+        "K2"
+      ],
+      "mechanic": "The topic particle defends the cat in the first clause; the subject particle accuses the magpie in the second. Swapping them makes the stage show an inked cat and contradicts the clean-paw and feather clues.",
+      "verification": "qa/rule-checks.md#K6 — case 5 normal (고양이는 / 까치가) and misconception (고양이가).",
+      "transfer": [
+        "고양이는 책을 찢지 않았다. 까치가 책을 찢었다.",
+        "민준이는 가지 않았다. 서연이가 갔다."
+      ]
+    }
+  ]
+}

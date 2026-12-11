@@ -1,0 +1,136 @@
+{
+  "id": "case-04-promise",
+  "chapter": 1,
+  "number": 4,
+  "titleKey": "case4.title",
+  "placeKey": "case4.place",
+  "mapKey": "case4.map",
+  "scene": "library",
+  "kind": "tense",
+  "rules": [
+    "K4"
+  ],
+  "cards": [
+    "nat",
+    "nanda",
+    "naseo",
+    "nal"
+  ],
+  "nouns": {
+    "promise": {
+      "ko": "약속",
+      "key": "noun.promise",
+      "final": null
+    }
+  },
+  "slots": [
+    {
+      "id": "tense",
+      "role": "tense",
+      "noun": "promise",
+      "rule": "K4",
+      "accept": [
+        "past",
+        "present"
+      ],
+      "truth": [
+        "past"
+      ],
+      "labelKey": "slot.tense"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "text",
+          "text": "어제 만"
+        },
+        {
+          "type": "slot",
+          "slot": "tense"
+        },
+        {
+          "type": "text",
+          "text": "."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case4.gloss",
+  "clues": [
+    {
+      "id": "loan",
+      "key": "case4.clue.loan",
+      "scene": "loan",
+      "evidence": {
+        "tense": "past"
+      }
+    },
+    {
+      "id": "clock",
+      "key": "case4.clue.clock",
+      "scene": "clock",
+      "evidence": {
+        "now": true
+      }
+    },
+    {
+      "id": "photo",
+      "key": "case4.clue.photo",
+      "scene": "photo",
+      "evidence": {
+        "tense": "past"
+      }
+    }
+  ],
+  "witness": "librarian",
+  "witnessKey": "noun.librarian",
+  "askKey": "case4.ask",
+  "barkKey": "case4.bark",
+  "suspects": [
+    {
+      "id": "past",
+      "key": "suspect.past"
+    },
+    {
+      "id": "present",
+      "key": "suspect.present"
+    },
+    {
+      "id": "never",
+      "key": "suspect.never"
+    }
+  ],
+  "truth": {
+    "tense": "past",
+    "verdict": "past"
+  },
+  "conflicts": [
+    {
+      "role": "tense",
+      "not": "past",
+      "clues": [
+        "loan",
+        "photo"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case4.intro.1",
+    "case4.intro.2",
+    "case4.intro.3"
+  ],
+  "goalKey": "case4.goal",
+  "headlineKey": "case4.headline",
+  "wrongHeadlineKey": "case4.wrongHeadline",
+  "resultKey": "case4.result",
+  "notebook": [
+    "K4"
+  ],
+  "frameGloss": {
+    "fixed": [
+      "Yesterday ... met."
+    ]
+  }
+}

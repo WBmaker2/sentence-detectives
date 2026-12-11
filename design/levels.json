@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "sessionMinutes": 12,
+  "beats": [
+    {
+      "id": "case-01-fish",
+      "kind": "teach",
+      "intendedDifficulty": 1,
+      "rules": [
+        "K1",
+        "K2"
+      ],
+      "newConcepts": [
+        "who did it (이/가)",
+        "what was affected (을/를)"
+      ],
+      "goal": "Use the paw prints and fish bones to sentence the cat and restore the fish shop.",
+      "minutes": 1.5
+    },
+    {
+      "id": "case-02-umbrella",
+      "kind": "practise",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "newConcepts": [
+        "who received it (에게)"
+      ],
+      "goal": "Find who lent the umbrella to whom and restore the stationery shop.",
+      "minutes": 1.5
+    },
+    {
+      "id": "case-03-picnic",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K5"
+      ],
+      "newConcepts": [
+        "cause vs contrast (-아서/어서, -지만)"
+      ],
+      "goal": "Decide whether the rain caused the picnic or the picnic happened despite the rain.",
+      "minutes": 1.5
+    },
+    {
+      "id": "case-04-promise",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K4"
+      ],
+      "newConcepts": [
+        "past vs present (-았/었-, present)"
+      ],
+      "goal": "Work out whether the library promise happened yesterday or today.",
+      "minutes": 1.5
+    },
+    {
+      "id": "teach-k6",
+      "kind": "teach",
+      "intendedDifficulty": 2,
+      "rules": [
+        "K6"
+      ],
+      "newConcepts": [
+        "은/는 대조"
+      ],
+      "goal": "Put two neutral sentences side by side and see how 은/는 sets a topic against the other noun.",
+      "minutes": 1.5
+    },
+    {
+      "id": "case-05-library",
+      "kind": "test",
+      "intendedDifficulty": 5,
+      "rules": [
+        "K1",
+        "K2",
+        "K6"
+      ],
+      "newConcepts": [],
+      "goal": "Clear the cat, name the magpie, and finish the chapter by restoring the library.",
+      "minutes": 2
+    },
+    {
+      "id": "case-06-newspaper",
+      "kind": "practise",
+      "intendedDifficulty": 3,
+      "rules": [
+        "K1",
+        "K2",
+        "K6"
+      ],
+      "newConcepts": [],
+      "goal": "Correct the newspaper sentence and clear the cat.",
+      "minutes": 2
+    },
+    {
+      "id": "case-07-call",
+      "kind": "practise",
+      "intendedDifficulty": 4,
+      "rules": [
+        "K1",
+        "K2",
+        "K3"
+      ],
+      "newConcepts": [],
+      "goal": "Use the evidence to decide who called first.",
+      "minutes": 2
+    },
+    {
+      "id": "case-08-letter",
+      "kind": "test",
+      "intendedDifficulty": 5,
+      "rules": [
+        "K1",
+        "K2",
+        "K3",
+        "K5",
+        "K6"
+      ],
+      "newConcepts": [],
+      "goal": "Repair the magpie's letter and finish chapter 2.",
+      "minutes": 2.5
+    }
+  ]
+}

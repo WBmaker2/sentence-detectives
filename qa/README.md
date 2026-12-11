@@ -1,0 +1,71 @@
+# QA — 문장 탐정단
+
+기준 빌드: `1.1.0` (2026-12-11)
+
+## 자동 검사 결과
+
+| 검사 | 명령 | 결과 |
+|---|---|---|
+| 사건 JSON ↔ 런타임 | `node tools/build-cases.mjs --check` | ✓ 8개 사건 일치 |
+| 규칙 K1–K6·이형태·1·2장 | `node qa/rule-checks.mjs` | ✓ 33/33 |
+| save v2·마이그레이션 | `node qa/save-checks.mjs` | ✓ 11/11 |
+| 힌트 정답 누출 | `node qa/hint-checks.mjs` | ✓ 9/9 |
+| 에이전트 task·보상 | `node qa/agent-checks.mjs` | ✓ 5/5 |
+| 계약 lint | `ga spec-check . --lint` | ✓ well formed |
+| 출시·렌더·입력·결정성·재시작·가독성·온보딩·월드 | `ga validate .` | ✓ 8/8 PASS |
+| 로케일 | `ga verify . --only i18n` | ✓ ko-KR·en PASS |
+| RL 환경 | `ga verify . --only env` | ✓ 96 tasks, window PASS, leak PASS, headless = browser |
+| 기준 정책 | `ga arena . --policies agents/informed.mjs --n 3 --split heldout` | ✓ informed 3/3 |
+| 스타일 팩 | `ga art-check . --only style` | ✓ PASS (프로젝트 아트) |
+| 시각 캡처 | `ga art-shots . --round 4` | ✓ `qa/art/r04/`, 텍스트 겹침 0 |
+| 전체 CI | `node tools/ci.mjs` | ✓ 모든 자동 단계 통과 |
+| UI 스모크 | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) |
+
+`ga validate`의 최종 출력:
+
+```text
+✓ launch       PASS
+✓ render       PASS
+✓ input        PASS
+✓ determinism  PASS  5 games (750 actions)
+✓ restart      PASS
+✓ readability  PASS  35 text elements
+✓ onboarding   PASS  first beat teaches
+✓ world        PASS  world 65% of screen
+```
+
+## 아직 green이 아닌 하네스 게이트
+
+숨기지 않고 그대로 적습니다.
+
+| 게이트 | 결과 | 이유 |
+|---|---|---|
+| `ga verify --only spec` | 6 built, 8 not assessed | 상태 요구사항 6개는 built. 시각·플레이 8개는 빌더와 분리된 리뷰어 verdict가 없습니다. |
+| `ga verify --only groundTruth` | NOT_RUN | 소유자 5회차 플레이, 규칙 절제, 게임 밖 전이 증거가 아직 없습니다. |
+| `ga playtest` difficulty·dominance | NOT_RUN | 이번 패스에서 긴 mono 스윕을 끝까지 돌리지 않았습니다. 난이도 측정 표본과 dominance 결과를 지어내지 않습니다. |
+
+## 사람 검증 (실제로 해야 함)
+
+| 항목 | 파일 | 상태 |
+|---|---|---|
+| 교사 검수 | `qa/teacher-review.md` | NOT_RUN |
+| 아이 블라인드 플레이 | `qa/playtest/` | NOT_RUN |
+| 독립 아트 리뷰 | `qa/art-review.md` | NOT_RUN |
+| 요구사항 리뷰 | `qa/review.json` | verdict 없음 |
+| 스타일 체크포인트 | `production/checkpoints.json` | PENDING |
+| 학습 증거 | `qa/ground-truth.template.json` | 없음 (실제 기록 전 템플릿만) |
+
+## 저장·접근성·배포
+
+- 저장: `qa/save-checks.md` — 자동 11/11, 실제 단계별 새로고침은 수동 체크리스트.
+- 접근성: `qa/a11y.md` — 포커스 트랩·inert·200%·고대비 구현, 스크린리더/axe는 NOT_RUN.
+- 에이전트: `qa/agent-evidence.md`, `qa/run-card.json`.
+- 배포: `docs/DEPLOY.md`.
+- 교사: `docs/TEACHER_GUIDE.md`.
+
+## 증거 정책
+
+- 위 자동 결과는 이 빌드에서 실제로 실행한 출력입니다.
+- 사람 검증은 실제 사람이 한 뒤 이름·날짜·발언과 함께 적습니다.
+- 검증 전에는 학습 효과를 주장하지 않습니다.
+- 실패·NOT_RUN은 `qa/README.md`에 남깁니다.

@@ -1,0 +1,38 @@
+{
+  "status": "NOT_RUN",
+  "note": "Copy this file to qa/ground-truth.json only after a real owner/player run. Do not fill it from imagination.",
+  "domainReviewer": {
+    "name": "",
+    "role": "",
+    "reviewedAt": "",
+    "teacherReview": "qa/teacher-review.md"
+  },
+  "player": {
+    "anonymousId": "",
+    "grade": "",
+    "consent": false
+  },
+  "run1": {
+    "date": "",
+    "score": null,
+    "mistakes": [],
+    "evidence": ""
+  },
+  "run5": {
+    "date": "",
+    "score": null,
+    "mistakes": [],
+    "evidence": ""
+  },
+  "ablation": {
+    "normalGap": null,
+    "randomizedGap": null,
+    "evidence": ""
+  },
+  "transfer": {
+    "task": "",
+    "correct": null,
+    "total": null,
+    "evidence": ""
+  }
+}

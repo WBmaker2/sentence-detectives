@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ko-KR" data-ga-flow="off" data-reduced-motion="auto">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7e6c3" />
+  <meta name="description" content="조사가 사라진 말랑 마을에서 문장을 고쳐 사건을 해결하는 종이 인형극 추리 게임." />
+  <title>문장 탐정단</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="title-screen" class="title-screen">
+    <svg id="title-art" class="title-art" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+    <div class="title-card">
+      <p class="title-kicker" data-i18n="hud.chapter"></p>
+      <h1 class="title-name" data-i18n="title"></h1>
+      <p class="title-sub" data-i18n="subtitle"></p>
+      <p class="title-tagline" data-i18n="tagline"></p>
+      <button id="start-btn" class="paper-button big pulse" type="button" data-ga-ui="start" data-i18n="ready.start"></button>
+      <p id="title-save-note" class="title-save-note" hidden></p>
+      <p class="title-hint" data-i18n="ready.hint"></p>
+      <div class="title-tools">
+        <button id="title-lang" class="tiny-button" type="button" data-i18n-label="aria.language">English</button>
+        <button id="title-sound" class="tiny-button" type="button" data-i18n-label="aria.sound">♪</button>
+        <button id="title-updates" class="tiny-button" type="button" data-i18n="updates.button"></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <header id="topbar" class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">⌕</span>
+        <span class="brand-name" data-i18n="title"></span>
+      </div>
+      <div class="case-meta">
+        <span id="case-number" class="case-number"></span>
+        <span id="case-title" class="case-title"></span>
+      </div>
+      <button id="clue-counter" class="chip clue-counter" type="button"></button>
+      <div id="chapter-dots" class="chapter-dots" aria-hidden="true"></div>
+      <div class="top-actions">
+        <button id="notebook-btn" class="chip notebook-btn" type="button" data-ga-action="note" data-i18n-label="aria.notebook">
+          <span class="chip-icon" aria-hidden="true">▤</span>
+          <span data-i18n="hud.notebook"></span>
+        </button>
+        <button id="gallery-btn" class="chip gallery-btn" type="button" data-i18n-label="aria.gallery">
+          <span class="chip-icon" aria-hidden="true">◫</span>
+          <span data-i18n="gallery.short"></span>
+        </button>
+        <button id="sound-btn" class="icon-button" type="button" data-i18n-label="aria.sound" aria-pressed="true">♪</button>
+        <button id="read-btn" class="icon-button read-btn" type="button" data-i18n-label="aria.read" hidden>▷</button>
+        <button id="lang-btn" class="icon-button" type="button" data-i18n-label="aria.language">EN</button>
+        <button id="settings-btn" class="icon-button" type="button" data-i18n-label="settings.title">⚙</button>
+        <button id="pause" class="icon-button" type="button" data-ga-ui="pause" data-i18n-label="aria.pause">Ⅱ</button>
+      </div>
+    </header>
+
+    <main id="main" class="main">
+      <section id="world" class="world" aria-label="종이 인형극 무대">
+        <svg id="stage" class="stage" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" role="group" aria-label="종이 인형극 무대"></svg>
+      </section>
+
+      <aside id="casefile" class="casefile" aria-label="사건 파일과 단서">
+        <div class="file-head">
+          <span class="file-label" data-i18n="stage.casefile"></span>
+          <button id="file-close" class="icon-button file-close" type="button" data-i18n-label="aria.close">×</button>
+        </div>
+        <p id="file-place" class="file-place"></p>
+        <p id="file-goal" class="file-goal"></p>
+        <div id="file-progress" class="file-progress"></div>
+        <div id="file-clues" class="file-clues"></div>
+        <div id="file-witness" class="file-witness"></div>
+        <div id="file-replay" class="file-replay" hidden></div>
+      </aside>
+
+      <section id="portrait-board" class="portrait-board" aria-label="문장 보드"></section>
+    </main>
+  </div>
+
+  <div id="pause-menu" class="modal-layer" hidden>
+    <div class="modal paper-modal pause-modal" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <h2 id="pause-title" data-i18n="pause.title"></h2>
+      <button class="paper-button" type="button" data-ga-ui="resume" data-i18n="pause.resume"></button>
+      <button class="paper-button" type="button" data-ga-ui="reset" data-i18n="pause.restart"></button>
+      <button id="pause-settings" class="paper-button ghost" type="button" data-i18n="pause.settings"></button>
+      <p class="modal-hint" data-i18n="pause.help"></p>
+    </div>
+  </div>
+
+  <div id="verdict-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal verdict-modal" role="dialog" aria-modal="true" aria-labelledby="verdict-title">
+      <h2 id="verdict-title" data-i18n="verdict.title"></h2>
+      <p data-i18n="verdict.prompt"></p>
+      <p id="verdict-attempts" class="verdict-attempts"></p>
+      <div id="verdict-suspects" class="verdict-suspects"></div>
+      <button class="paper-button ghost" type="button" data-ga-action="close-verdict" data-i18n="verdict.cancel"></button>
+    </div>
+  </div>
+
+  <div id="notebook-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal notebook-modal" role="dialog" aria-modal="true" aria-labelledby="notebook-title">
+      <div class="notebook-head">
+        <div>
+          <h2 id="notebook-title" data-i18n="notebook.title"></h2>
+          <p class="modal-hint" data-i18n="notebook.subtitle"></p>
+        </div>
+        <button id="notebook-close" class="icon-button" type="button" data-i18n-label="notebook.close">×</button>
+      </div>
+      <div id="notebook-hint" class="notebook-hint"></div>
+      <div id="notebook-pages" class="notebook-pages"></div>
+      <details class="card-guide">
+        <summary data-i18n="cardGuide.title"></summary>
+        <p class="modal-hint" data-i18n="cardGuide.hint"></p>
+        <ul id="card-guide-list" class="card-guide-list"></ul>
+      </details>
+    </div>
+  </div>
+
+  <div id="gallery-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal gallery-modal" role="dialog" aria-modal="true" aria-labelledby="gallery-title">
+      <div class="notebook-head">
+        <div>
+          <h2 id="gallery-title" data-i18n="gallery.title"></h2>
+          <p class="modal-hint" data-i18n="gallery.subtitle"></p>
+        </div>
+        <button id="gallery-close" class="icon-button" type="button" data-i18n-label="aria.close">×</button>
+      </div>
+      <div id="gallery-pages" class="gallery-pages"></div>
+    </div>
+  </div>
+
+  <div id="settings-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-title">
+      <div class="notebook-head">
+        <h2 id="settings-title" data-i18n="settings.title"></h2>
+        <button id="settings-close" class="icon-button" type="button" data-i18n-label="aria.close">×</button>
+      </div>
+      <div class="setting-row">
+        <span data-i18n="settings.sound"></span>
+        <button id="setting-sound" class="toggle-button" type="button" aria-pressed="true">ON</button>
+      </div>
+      <div class="setting-row">
+        <span data-i18n="settings.motion"></span>
+        <button id="setting-motion" class="toggle-button" type="button">auto</button>
+      </div>
+      <div class="setting-row" id="setting-read-row">
+        <span data-i18n="settings.read"></span>
+        <button id="setting-read" class="toggle-button" type="button" aria-pressed="false">OFF</button>
+      </div>
+      <div class="setting-row">
+        <span data-i18n="settings.language"></span>
+        <div class="lang-buttons">
+          <button id="setting-lang-ko" class="toggle-button" type="button">한국어</button>
+          <button id="setting-lang-en" class="toggle-button" type="button">English</button>
+        </div>
+      </div>
+      <button id="setting-reset" class="paper-button danger" type="button" data-i18n="settings.reset"></button>
+      <button id="settings-updates" class="paper-button ghost" type="button" data-i18n="updates.button"></button>
+      <p class="modal-hint" data-i18n="ready.hint"></p>
+    </div>
+  </div>
+
+  <div id="updates-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal updates-modal" role="dialog" aria-modal="true" aria-labelledby="updates-title">
+      <div class="notebook-head">
+        <h2 id="updates-title" data-i18n="updates.title"></h2>
+        <button id="updates-close" class="icon-button" type="button" data-i18n-label="aria.close">×</button>
+      </div>
+      <div id="updates-pages" class="updates-pages"></div>
+    </div>
+  </div>
+
+  <div id="confirm-modal" class="modal-layer" hidden>
+    <div class="modal paper-modal confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+      <h2 id="confirm-title" data-i18n="settings.reset"></h2>
+      <p id="confirm-text" data-i18n="settings.resetConfirm"></p>
+      <div class="confirm-actions">
+        <button id="confirm-yes" class="paper-button danger" type="button" data-i18n="settings.yes"></button>
+        <button id="confirm-no" class="paper-button ghost" type="button" data-i18n="settings.no"></button>
+      </div>
+    </div>
+  </div>
+
+  <div id="end-actions" class="end-actions" hidden>
+    <button id="restart-btn" class="paper-button big pulse" type="button" data-ga-ui="restart" data-i18n="ending.restart"></button>
+  </div>
+
+  <div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">이 게임을 하려면 JavaScript를 켜 주세요.</p></noscript>
+
+  <script src="ga-kernel.js"></script>
+  <script src="rules.js"></script>
+  <script src="save.js"></script>
+  <script src="art.js"></script>
+  <script src="audio.js"></script>
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

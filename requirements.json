@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "frozen": true,
+  "userWords": "@docs/DESIGN.md 모두 구현해줘. 구현계획을 md 문서로 작성한 후 구현해줘.\n\n[design record]\n문장 탐정단(초3~4). 1~4번 모두 추천 권장안으로 승인. 설계 문서만 md파일로 작성. 설계문서 완성 이후에는 '/Volumes/ External Drive 256G/Dev2/opencode' 하위 폴더에 프로젝트 폴더 하나 새로 생성하고 그 폴더에 설계 문서 이동.\n\n[owner decisions carried from DESIGN.md]\n- 제목: 문장 탐정단\n- 대상: 초등 3~4학년\n- 기기: 태블릿 + 데스크톱\n- 언어: 한국어 우선 + 영어 전환\n- 이번 산출물: 승인된 설계 문서의 M1~M3 구현\n\n[clarify reply]\n게임은 사건 5개를 한 장으로 구현하고, 데스크톱·태블릿 가로·세로를 지원하며, ko-KR을 기본으로 en UI를 함께 넣습니다. 사람 블라인드 플레이테스트와 교사 검수는 실제로 진행한 뒤 기록하고 결과를 지어내지 않습니다.",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Implement the full approved DESIGN.md chapter: five cases, sentence assembly, paper-theatre replay, verdicts, results, town map, notebook, save and agent environment.",
+      "source": "user",
+      "quote": "모두 구현해줘.",
+      "check": { "kind": "play" }
+    },
+    {
+      "id": "R2",
+      "text": "Write the implementation plan as a markdown document in the project before coding.",
+      "source": "user",
+      "quote": "구현계획을 md 문서로 작성한 후 구현해줘.",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R3",
+      "text": "Keep the approved product choices: 문장 탐정단, grade 3–4, tablet and desktop, Korean first with an English UI switch.",
+      "source": "user",
+      "quote": "문장 탐정단(초3~4). 1~4번 모두 추천 권장안으로 승인.",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R4",
+      "text": "Case 1 must be completable by placing 이/가 and 을/를, rehearsing, and accusing the cat.",
+      "source": "domain",
+      "check": {
+        "kind": "state",
+        "seed": 31,
+        "script": [
+          "sign-ga",
+          "start-case",
+          "inspect-paw",
+          "inspect-bones",
+          "inspect-ledger",
+          "select-subject",
+          "place-subject-ga",
+          "select-object",
+          "place-object-reul",
+          "replay",
+          "open-verdict",
+          "verdict-cat"
+        ],
+        "expect": "st === 'playing' && s.solved.includes('case-01-fish') && s.notebook.includes('K1') && s.notebook.includes('K2')"
+      }
+    },
+    {
+      "id": "R5",
+      "text": "Swapping the subject and object particles must produce the funny fish-chases-cat replay and contradictions, not the same outcome.",
+      "source": "domain",
+      "check": {
+        "kind": "state",
+        "seed": 31,
+        "script": [
+          "sign-ga",
+          "start-case",
+          "inspect-paw",
+          "inspect-bones",
+          "inspect-ledger",
+          "select-subject",
+          "place-subject-reul",
+          "select-object",
+          "place-object-ga",
+          "replay"
+        ],
+        "expect": "s.case.lastReplay.kind === 'swapped' && s.case.lastReplay.contradictions.length > 0 && s.phase === 'investigate'"
+      }
+    },
+    {
+      "id": "R6",
+      "text": "A verdict is available only after all sentence slots are filled, the sentence is valid, and the player has rehearsed it at least once.",
+      "source": "domain",
+      "check": {
+        "kind": "state",
+        "seed": 31,
+        "script": [
+          "sign-ga",
+          "start-case",
+          "select-subject",
+          "place-subject-ga",
+          "select-object",
+          "place-object-reul"
+        ],
+        "expect": "s.case.replays === 0 && s.case.verdictOpen === false && s.phase === 'investigate'"
+      }
+    },
+    {
+      "id": "R7",
+      "text": "A wrong verdict uses one of three attempts, keeps the clues, and shows a retraction; the sentence can be rebuilt.",
+      "source": "domain",
+      "check": {
+        "kind": "state",
+        "seed": 31,
+        "script": [
+          "sign-ga",
+          "start-case",
+          "select-subject",
+          "place-subject-ga",
+          "select-object",
+          "place-object-reul",
+          "replay",
+          "open-verdict",
+          "verdict-fish"
+        ],
+        "expect": "s.case.attempts === 2 && s.case.wrongVerdicts === 1 && s.case.verdictOpen === false && s.case.clues.length >= 0"
+      }
+    },
+    {
+      "id": "R8",
+      "text": "The look is a warm paper-cut theatre mystery: layered cream paper, teal shadows, mustard highlights, ink outlines and red evidence accents.",
+      "source": "genre",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R9",
+      "text": "Ship ko-KR and en locale tables, switch with ?lang=, and keep the Korean sentence puzzle with English glosses.",
+      "source": "harness",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R10",
+      "text": "Expose the Game-Anything API and a deterministic headless environment with the same actions as browser play.",
+      "source": "harness",
+      "check": {
+        "kind": "state",
+        "seed": 3,
+        "script": ["sign-ga", "start-case"],
+        "expect": "Array.isArray(s.solved) && s.caseIndex === 0 && s.phase === 'investigate'"
+      }
+    },
+    {
+      "id": "R11",
+      "text": "Solving a case unlocks its notebook rule pages with an example sentence and no direct answer key.",
+      "source": "learning",
+      "check": {
+        "kind": "state",
+        "seed": 31,
+        "script": [
+          "sign-ga",
+          "start-case",
+          "select-subject",
+          "place-subject-ga",
+          "select-object",
+          "place-object-reul",
+          "replay",
+          "open-verdict",
+          "verdict-cat"
+        ],
+        "expect": "s.notebook.includes('K1') && s.notebook.includes('K2') && s.phase === 'result'"
+      }
+    },
+    {
+      "id": "R12",
+      "text": "Each solved case restores colour to a town district and the map shows the five districts.",
+      "source": "genre",
+      "check": { "kind": "visual" }
+    },
+    {
+      "id": "R13",
+      "text": "Progress survives a reload through versioned localStorage without accounts or personal data.",
+      "source": "harness",
+      "check": { "kind": "play" }
+    },
+    {
+      "id": "R14",
+      "text": "Keyboard-only play, screen-reader labels, 4.5:1 contrast, 48px touch targets and reduced-motion alternatives are present.",
+      "source": "harness",
+      "check": { "kind": "visual" }
+    }
+  ],
+  "learningClaim": "Repeated play should improve the player's ability to choose Korean particles and endings from sentence evidence. Human evidence is pending and must not be fabricated.",
+  "ruleSources": [
+    {
+      "id": "moe-2022-33",
+      "publisher": "교육부 (Ministry of Education, Republic of Korea)",
+      "url": "https://moe.go.kr/boardCnts/viewRenew.do?boardID=141&lev=0&statusYN=W&s=moe&m=0404&opType=N&boardSeq=93458",
+      "version": "교육부 고시 제2022-33호",
+      "date": "2022-12-22",
+      "summary": "2022 revised national curriculum, Korean language. Elementary grade 3–4 grammar standard [4국04-03] covers understanding and using basic sentence structure. The game uses a simplified subset of particles and endings for short sentences.",
+      "scope": "public"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "round": 2,
+  "at": "2026-12-11T02:58:23.975Z",
+  "all": false,
+  "replays": [
+    {
+      "viewport": "desktop",
+      "seed": 1001,
+      "policy": "informed",
+      "status": "won",
+      "steps": 327
+    },
+    {
+      "viewport": "desktop",
+      "seed": 1002,
+      "policy": "informed",
+      "status": "won",
+      "steps": 370
+    }
+  ],
+  "shots": [
+    {
+      "id": "s1001-t000-desktop",
+      "file": "qa/art/r02/s1001-t000-desktop.jpg",
+      "seed": 1001,
+      "step": 0,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-01-fish",
+      "events": [],
+      "textOverlaps": [],
+      "worldShare": 0.6751543209876543,
+      "actions": 3,
+      "actionsInWorld": 2,
+      "words": 62,
+      "textOcclusions": [],
+      "flatShare": 0.671,
+      "errors": []
+    },
+    {
+      "id": "s1001-t010-desktop",
+      "file": "qa/art/r02/s1001-t010-desktop.jpg",
+      "seed": 1001,
+      "step": 10,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-01-fish",
+      "events": [
+        "deselect"
+      ],
+      "textOverlaps": [],
+      "worldShare": 0.6535493827160493,
+      "actions": 3,
+      "actionsInWorld": 2,
+      "words": 166,
+      "textOcclusions": [],
+      "flatShare": 0.452,
+      "errors": []
+    },
+    {
+      "id": "s1001-t030-desktop",
+      "file": "qa/art/r02/s1001-t030-desktop.jpg",
+      "seed": 1001,
+      "step": 30,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-02-umbrella",
+      "events": [
+        "hint"
+      ],
+      "textOverlaps": [
+        "“민준” (text) is 59% covered by text.tag-label"
+      ],
+      "worldShare": 0.6751543209876543,
+      "actions": 8,
+      "actionsInWorld": 7,
+      "words": 118,
+      "textOcclusions": [
+        {
+          "text": "민준",
+          "subject": "text",
+          "covering": "text.tag-label",
+          "share": 0.5869834420061482
+        }
+      ],
+      "flatShare": 0.477,
+      "errors": []
+    },
+    {
+      "id": "s1001-t327-desktop",
+      "file": "qa/art/r02/s1001-t327-desktop.jpg",
+      "seed": 1001,
+      "step": 327,
+      "policy": "informed",
+      "reasons": [
+        "end"
+      ],
+      "status": "won",
+      "phase": "case-08-letter",
+      "events": [
+        "finish"
+      ],
+      "textOverlaps": [],
+      "worldShare": 0.6597222222222222,
+      "actions": 1,
+      "actionsInWorld": 0,
+      "words": 126,
+      "textOcclusions": [],
+      "flatShare": 0.59,
+      "errors": []
+    },
+    {
+      "id": "s1002-t000-desktop",
+      "file": "qa/art/r02/s1002-t000-desktop.jpg",
+      "seed": 1002,
+      "step": 0,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-01-fish",
+      "events": [],
+      "textOverlaps": [],
+      "worldShare": 0.6751543209876543,
+      "actions": 3,
+      "actionsInWorld": 2,
+      "words": 62,
+      "textOcclusions": [],
+      "flatShare": 0.672,
+      "errors": []
+    },
+    {
+      "id": "s1002-t010-desktop",
+      "file": "qa/art/r02/s1002-t010-desktop.jpg",
+      "seed": 1002,
+      "step": 10,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-01-fish",
+      "events": [
+        "hint"
+      ],
+      "textOverlaps": [],
+      "worldShare": 0.6473765432098766,
+      "actions": 4,
+      "actionsInWorld": 3,
+      "words": 167,
+      "textOcclusions": [],
+      "flatShare": 0.45,
+      "errors": []
+    },
+    {
+      "id": "s1002-t030-desktop",
+      "file": "qa/art/r02/s1002-t030-desktop.jpg",
+      "seed": 1002,
+      "step": 30,
+      "policy": "informed",
+      "reasons": [
+        "fixed step"
+      ],
+      "status": "playing",
+      "phase": "case-01-fish",
+      "events": [
+        "hint"
+      ],
+      "textOverlaps": [],
+      "worldShare": 0.6535493827160493,
+      "actions": 6,
+      "actionsInWorld": 5,
+      "words": 166,
+      "textOcclusions": [],
+      "flatShare": 0.455,
+      "errors": []
+    },
+    {
+      "id": "s1002-t370-desktop",
+      "file": "qa/art/r02/s1002-t370-desktop.jpg",
+      "seed": 1002,
+      "step": 370,
+      "policy": "informed",
+      "reasons": [
+        "end"
+      ],
+      "status": "won",
+      "phase": "case-08-letter",
+      "events": [
+        "finish"
+      ],
+      "textOverlaps": [],
+      "worldShare": 0.6597222222222222,
+      "actions": 1,
+      "actionsInWorld": 0,
+      "words": 126,
+      "textOcclusions": [],
+      "flatShare": 0.591,
+      "errors": []
+    }
+  ]
+}

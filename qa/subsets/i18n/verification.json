@@ -1,0 +1,682 @@
+{
+  "version": 1,
+  "game": "sentence-detectives",
+  "gameVersion": "1.1.0",
+  "at": "2026-12-11T03:13:28.054Z",
+  "scope": "subset",
+  "status": "PASS",
+  "suites": {
+    "i18n": {
+      "status": "PASS",
+      "summary": "ko-KR and en replay the same runs across supported viewports",
+      "details": {
+        "problems": [],
+        "samples": {
+          "1001/informed/desktop/ko-KR": {
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "dpr": 1
+            },
+            "shots": [
+              {
+                "step": 0,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-0.jpg"
+              },
+              {
+                "step": 8,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-8.jpg"
+              },
+              {
+                "step": 26,
+                "phase": "case-02-umbrella",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-26.jpg"
+              },
+              {
+                "step": 73,
+                "phase": "case-03-picnic",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-73.jpg"
+              },
+              {
+                "step": 87,
+                "phase": "case-04-promise",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-87.jpg"
+              },
+              {
+                "step": 103,
+                "phase": "teach-k6",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-103.jpg"
+              },
+              {
+                "step": 119,
+                "phase": "case-05-library",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-119.jpg"
+              },
+              {
+                "step": 163,
+                "phase": "case-05-library",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-163.jpg"
+              },
+              {
+                "step": 202,
+                "phase": "case-06-newspaper",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-202.jpg"
+              },
+              {
+                "step": 227,
+                "phase": "case-07-call",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-227.jpg"
+              },
+              {
+                "step": 266,
+                "phase": "case-08-letter",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-266.jpg"
+              },
+              {
+                "step": 327,
+                "phase": "case-08-letter",
+                "status": "won",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-ko-KR-327.jpg"
+              }
+            ],
+            "languageSwitch": null,
+            "errors": []
+          },
+          "1001/informed/desktop/en": {
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "dpr": 1
+            },
+            "shots": [
+              {
+                "step": 0,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-0.jpg"
+              },
+              {
+                "step": 8,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-8.jpg"
+              },
+              {
+                "step": 26,
+                "phase": "case-02-umbrella",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-26.jpg"
+              },
+              {
+                "step": 73,
+                "phase": "case-03-picnic",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-73.jpg"
+              },
+              {
+                "step": 87,
+                "phase": "case-04-promise",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-87.jpg"
+              },
+              {
+                "step": 103,
+                "phase": "teach-k6",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-103.jpg"
+              },
+              {
+                "step": 119,
+                "phase": "case-05-library",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-119.jpg"
+              },
+              {
+                "step": 163,
+                "phase": "case-05-library",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-163.jpg"
+              },
+              {
+                "step": 202,
+                "phase": "case-06-newspaper",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-202.jpg"
+              },
+              {
+                "step": 227,
+                "phase": "case-07-call",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-227.jpg"
+              },
+              {
+                "step": 266,
+                "phase": "case-08-letter",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-266.jpg"
+              },
+              {
+                "step": 327,
+                "phase": "case-08-letter",
+                "status": "won",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-327.jpg"
+              }
+            ],
+            "languageSwitch": null,
+            "errors": []
+          }
+        },
+        "diagnostics": {
+          "untranslated": [
+            {
+              "kind": "identical",
+              "key": "/rule.K1.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K1.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K2.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K2.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K3.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K3.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K4.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K4.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K5.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K5.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K6.short",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/rule.K6.example",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.i.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.ga.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.eul.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.reul.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.ege.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.do.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.eun.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.neun.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.jiman.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.aseo.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.eoseo.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.ryeogo.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.nat.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.nanda.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.naseo.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/card.nal.text",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/sign.title",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/sign.ga",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/sign.eun",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/lang.ko",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/lang.en",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/case6.gloss",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/case7.gloss",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            },
+            {
+              "kind": "identical",
+              "key": "/case8.gloss",
+              "locales": [
+                "ko-KR",
+                "en"
+              ]
+            }
+          ],
+          "glossary": {
+            "file": null,
+            "findings": []
+          },
+          "reading": {
+            "ko-KR": {
+              "units": "words",
+              "longest": 16,
+              "sentenceLimit": null,
+              "metric": null,
+              "densityLimit": null,
+              "maxScore": null,
+              "findings": []
+            },
+            "en": {
+              "units": "words",
+              "longest": 29,
+              "sentenceLimit": 25,
+              "metric": "estimated Flesch–Kincaid grade",
+              "densityLimit": 9,
+              "maxScore": 13.6,
+              "findings": [
+                {
+                  "key": "/updates.design",
+                  "length": 29,
+                  "score": 13.6,
+                  "excerpt": "Implemented the automated items from the improvement plan: save v2, a case JSON pipeline, three-step hints, the wrong-re"
+                },
+                {
+                  "key": "/lesson.contrast",
+                  "length": 26,
+                  "score": 9.1,
+                  "excerpt": "The cat by the window, the magpie by the bookshelf — 은/는 raises the first noun as the topic, and 이/가 brings the second f"
+                }
+              ]
+            }
+          }
+        },
+        "profiles": {
+          "desktop": {
+            "status": "PASS",
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "dpr": 1
+            }
+          },
+          "phone": {
+            "status": "NOT_APPLICABLE",
+            "summary": "phone is outside the ga.json platforms declaration",
+            "details": {}
+          }
+        }
+      }
+    }
+  },
+  "profile": "default",
+  "buildDigest": "sha256:5996bd1eafb63cec161f087b05e19e40221e5f25140d7bc737bf329ab074b331",
+  "evidenceSet": {
+    "id": "browser",
+    "version": 2,
+    "buildDigest": "sha256:5996bd1eafb63cec161f087b05e19e40221e5f25140d7bc737bf329ab074b331"
+  },
+  "reportFile": "qa/subsets/i18n/verification.json",
+  "savedFullReport": null
+}

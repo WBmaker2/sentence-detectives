@@ -1,0 +1,160 @@
+{
+  "format": "ga.run-card.v1",
+  "game": {
+    "id": "sentence-detectives",
+    "version": "1.1.0",
+    "digest": "7e312b3f1412145d56b745c83b138787ee74e0d12465de0889398a71b6ea38f3",
+    "title": "문장 탐정단"
+  },
+  "capability": {
+    "id": "evidence-to-particle",
+    "description": "Read scene evidence and choose the Korean particle or ending that keeps the performed sentence consistent with every clue.",
+    "evaluationSplit": "heldout"
+  },
+  "policies": {
+    "baseline": {
+      "id": "random",
+      "entrySha256": "720cc78790229e74bc39d2d585a0d004e953bbb966262a310161e15c6fbe44c0"
+    },
+    "candidate": {
+      "id": "informed",
+      "entrySha256": "314952ba937fa42495aefda4b583a931b68945c48e0b330c73ac298134260aba"
+    }
+  },
+  "copy": {
+    "en": {
+      "title": "Sentence Detectives"
+    },
+    "zh-CN": {}
+  },
+  "sample": {
+    "split": "showcase",
+    "scenario": "case-01-fish",
+    "difficulty": 1,
+    "seeds": [
+      601821,
+      627373,
+      615249,
+      676205,
+      605822,
+      661587,
+      629626,
+      685099,
+      665617,
+      633788,
+      678505,
+      664526,
+      625661,
+      634385,
+      647820,
+      622664,
+      663838,
+      680087,
+      663669,
+      619771,
+      609457,
+      604663,
+      620719,
+      649414,
+      663939,
+      669924,
+      660422,
+      632579,
+      626977,
+      634647,
+      698575,
+      683034
+    ],
+    "n": 32,
+    "episodes": 64,
+    "seats": 1
+  },
+  "result": {
+    "metric": "verified-success-rate",
+    "baseline": {
+      "successes": 22,
+      "rate": 0.6875,
+      "interval": [
+        0.5143332169904459,
+        0.8204745836639026
+      ],
+      "confidence": 0.95,
+      "method": "wilson"
+    },
+    "candidate": {
+      "successes": 32,
+      "rate": 1,
+      "interval": [
+        0.8928208017449293,
+        1
+      ],
+      "confidence": 0.95,
+      "method": "wilson"
+    },
+    "comparison": {
+      "n": 32,
+      "delta": 0.3125,
+      "interval": [
+        -0.16766139565996035,
+        0.7926613956599604
+      ],
+      "confidence": 0.95,
+      "method": "paired-hoeffding"
+    }
+  },
+  "benchmark": {
+    "format": "ga.rl-benchmark.v1",
+    "visibility": "showcase",
+    "availableSplits": [
+      "train",
+      "heldout",
+      "showcase"
+    ],
+    "metrics": {
+      "baseline": {
+        "n": 32,
+        "successes": 22,
+        "successRate": 0.6875,
+        "wilson95": [
+          0.5143332169904459,
+          0.8204745836639026
+        ],
+        "meanReturn": 0.4843750000000001
+      },
+      "candidate": {
+        "n": 32,
+        "successes": 32,
+        "successRate": 1,
+        "wilson95": [
+          0.8928208017449293,
+          1
+        ],
+        "meanReturn": 1.2000000000000002
+      }
+    },
+    "difficultyWindow": {
+      "status": "not-measured",
+      "successBand": [
+        0.2,
+        0.8
+      ]
+    },
+    "knowledgeAblation": {
+      "status": "not-measured"
+    },
+    "humanLadder": {
+      "status": "not-measured",
+      "ratingAnchors": []
+    }
+  },
+  "reproduce": {
+    "command": "npx ga arena . --split showcase --difficulty 1 --scenario case-01-fish --seeds 601821,627373,615249,676205,605822,661587,629626,685099,665617,633788,678505,664526,625661,634385,647820,622664,663838,680087,663669,619771,609457,604663,620719,649414,663939,669924,660422,632579,626977,634647,698575,683034 --policies random,informed",
+    "node": "v24.15.0"
+  },
+  "notCovered": [
+    "held-out evaluation",
+    "human improvement",
+    "agent training or self-play over time",
+    "other difficulty levels or scenarios"
+  ]
+}

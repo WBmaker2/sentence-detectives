@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "game": "sentence-detectives",
+  "gameVersion": "1.0.0",
+  "at": "2026-12-11T02:55:00.182Z",
+  "scope": "subset",
+  "status": "NOT_RUN",
+  "suites": {
+    "groundTruth": {
+      "status": "NOT_RUN",
+      "summary": "Collect the owner’s play and transfer evidence in qa/ground-truth.json",
+      "details": {
+        "informedWin": 1,
+        "rules": [
+          {
+            "id": "K1",
+            "statement": "In a basic Korean sentence, 이/가 marks the subject — the person or thing that performs or holds the state.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 1053,
+            "ok": true,
+            "problems": []
+          },
+          {
+            "id": "K2",
+            "statement": "In a basic Korean sentence, 을/를 marks the object — the person or thing affected by the action.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 1026,
+            "ok": true,
+            "problems": []
+          },
+          {
+            "id": "K3",
+            "statement": "에게 marks the recipient — the person who receives something in a giving sentence.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 678,
+            "ok": true,
+            "problems": []
+          },
+          {
+            "id": "K4",
+            "statement": "The past ending -았/었- places the event before the moment of speaking; the present form places it now.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 1523,
+            "ok": true,
+            "problems": []
+          },
+          {
+            "id": "K5",
+            "statement": "-지만 marks contrast between two clauses; -아서/어서 marks a cause or reason.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 2142,
+            "ok": true,
+            "problems": []
+          },
+          {
+            "id": "K6",
+            "statement": "은/는 marks the topic or a contrast; it can defend one noun by contrasting it with another.",
+            "winWithMisconception": 0,
+            "offeredIn": 1,
+            "chosen": 643,
+            "ok": true,
+            "problems": []
+          }
+        ],
+        "evidence": {
+          "status": "NOT_RUN",
+          "summary": "Collect the owner’s play and transfer evidence in qa/ground-truth.json",
+          "details": {}
+        }
+      }
+    }
+  },
+  "profile": "default",
+  "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5",
+  "evidenceSet": {
+    "id": "browser",
+    "version": 2,
+    "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5"
+  },
+  "reportFile": "qa/subsets/groundTruth/verification.json",
+  "savedFullReport": null
+}

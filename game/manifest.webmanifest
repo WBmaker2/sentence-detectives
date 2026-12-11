@@ -1,0 +1,22 @@
+{
+  "name": "문장 탐정단 · Sentence Detectives",
+  "short_name": "문장 탐정단",
+  "description": "조사가 사라진 말랑 마을에서 장면의 단서를 읽고 문장을 복원하는 종이 인형극 추리 게임.",
+  "lang": "ko-KR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7e6c3",
+  "theme_color": "#f7e6c3",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

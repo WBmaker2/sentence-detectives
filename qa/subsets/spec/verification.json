@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "game": "sentence-detectives",
+  "gameVersion": "1.0.0",
+  "at": "2026-12-11T02:48:00.354Z",
+  "scope": "subset",
+  "status": "FAIL",
+  "suites": {
+    "spec": {
+      "status": "FAIL",
+      "summary": "6 built, 0 missing, 0 broken, 8 not assessed of 14; R1 not assessed (no reviewer verdict)",
+      "details": {
+        "rows": [
+          {
+            "id": "R1",
+            "kind": "play",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R2",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R3",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R4",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R5",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R6",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R7",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R8",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R9",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R10",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R11",
+            "kind": "state",
+            "status": "built",
+            "note": ""
+          },
+          {
+            "id": "R12",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R13",
+            "kind": "play",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          },
+          {
+            "id": "R14",
+            "kind": "visual",
+            "status": "not_assessed",
+            "note": "no reviewer verdict"
+          }
+        ],
+        "reviewer": null
+      }
+    }
+  },
+  "profile": "default",
+  "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5",
+  "evidenceSet": {
+    "id": "browser",
+    "version": 2,
+    "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5"
+  },
+  "reportFile": "qa/subsets/spec/verification.json",
+  "savedFullReport": null
+}

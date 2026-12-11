@@ -1,0 +1,293 @@
+{
+  "id": "case-08-letter",
+  "chapter": 2,
+  "number": 8,
+  "titleKey": "case8.title",
+  "placeKey": "case8.place",
+  "mapKey": "case8.map",
+  "scene": "postoffice",
+  "kind": "letter",
+  "rules": [
+    "K1",
+    "K2",
+    "K3",
+    "K5",
+    "K6"
+  ],
+  "cards": [
+    "i",
+    "ga",
+    "eun",
+    "neun",
+    "eul",
+    "reul",
+    "ege",
+    "jiman",
+    "aseo"
+  ],
+  "nouns": {
+    "magpie": {
+      "ko": "까치",
+      "key": "noun.magpie",
+      "final": "vowel"
+    },
+    "cat": {
+      "ko": "고양이",
+      "key": "noun.cat",
+      "final": "vowel"
+    },
+    "letter": {
+      "ko": "편지",
+      "key": "noun.letter",
+      "final": "consonant"
+    },
+    "rain": {
+      "ko": "비",
+      "key": "noun.rain",
+      "final": null
+    }
+  },
+  "slots": [
+    {
+      "id": "subject",
+      "role": "subject",
+      "noun": "magpie",
+      "rule": "K1",
+      "accept": [
+        "subject"
+      ],
+      "truth": [
+        "subject"
+      ],
+      "labelKey": "slot.subject"
+    },
+    {
+      "id": "recipient",
+      "role": "recipient",
+      "noun": "cat",
+      "rule": "K3",
+      "accept": [
+        "recipient"
+      ],
+      "truth": [
+        "recipient"
+      ],
+      "labelKey": "slot.recipient"
+    },
+    {
+      "id": "topic",
+      "role": "topic",
+      "noun": "cat",
+      "rule": "K6",
+      "accept": [
+        "topic"
+      ],
+      "truth": [
+        "topic"
+      ],
+      "labelKey": "slot.defend"
+    },
+    {
+      "id": "object",
+      "role": "object",
+      "noun": "letter",
+      "rule": "K2",
+      "accept": [
+        "object"
+      ],
+      "truth": [
+        "object"
+      ],
+      "labelKey": "slot.object"
+    },
+    {
+      "id": "relation",
+      "role": "relation",
+      "noun": "rain",
+      "rule": "K5",
+      "accept": [
+        "contrast",
+        "cause"
+      ],
+      "truth": [
+        "contrast"
+      ],
+      "labelKey": "slot.relation"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "text",
+          "text": "어제 "
+        },
+        {
+          "type": "noun",
+          "noun": "magpie"
+        },
+        {
+          "type": "slot",
+          "slot": "subject"
+        },
+        {
+          "type": "text",
+          "text": " "
+        },
+        {
+          "type": "noun",
+          "noun": "cat"
+        },
+        {
+          "type": "slot",
+          "slot": "recipient"
+        },
+        {
+          "type": "text",
+          "text": " 편지를 보냈다."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "type": "noun",
+          "noun": "cat"
+        },
+        {
+          "type": "slot",
+          "slot": "topic"
+        },
+        {
+          "type": "noun",
+          "noun": "letter",
+          "gap": " "
+        },
+        {
+          "type": "slot",
+          "slot": "object"
+        },
+        {
+          "type": "text",
+          "text": " 읽지 않았다."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "type": "text",
+          "text": "비가 왔"
+        },
+        {
+          "type": "slot",
+          "slot": "relation"
+        },
+        {
+          "type": "text",
+          "text": " 우체국에 갔다."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case8.gloss",
+  "frameGloss": {
+    "fixed": [
+      "Yesterday the magpie sent the cat a letter.",
+      "The cat ... did not read the letter.",
+      "The rain came ... went to the post office."
+    ]
+  },
+  "clues": [
+    {
+      "id": "envelope",
+      "key": "case8.clue.envelope",
+      "scene": "envelope",
+      "evidence": {
+        "agent": "magpie"
+      }
+    },
+    {
+      "id": "ink",
+      "key": "case8.clue.ink",
+      "scene": "ink",
+      "evidence": {
+        "defended": "cat"
+      }
+    },
+    {
+      "id": "notebook",
+      "key": "case8.clue.notebook",
+      "scene": "notebook",
+      "evidence": {
+        "relation": "contrast"
+      }
+    }
+  ],
+  "witness": "postman",
+  "witnessKey": "noun.postman",
+  "askKey": "case8.ask",
+  "barkKey": "case8.bark",
+  "suspects": [
+    {
+      "id": "magpie",
+      "key": "noun.magpie"
+    },
+    {
+      "id": "cat",
+      "key": "noun.cat"
+    },
+    {
+      "id": "postman",
+      "key": "noun.postman"
+    }
+  ],
+  "truth": {
+    "agent": "magpie",
+    "recipient": "cat",
+    "defended": "cat",
+    "patient": "letter",
+    "relation": "contrast",
+    "verdict": "magpie"
+  },
+  "conflicts": [
+    {
+      "role": "agent",
+      "not": "magpie",
+      "clues": [
+        "envelope"
+      ]
+    },
+    {
+      "role": "defended",
+      "not": "cat",
+      "clues": [
+        "ink"
+      ]
+    },
+    {
+      "role": "relation",
+      "not": "contrast",
+      "clues": [
+        "notebook"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case8.intro.1",
+    "case8.intro.2",
+    "case8.intro.3"
+  ],
+  "goalKey": "case8.goal",
+  "headlineKey": "case8.headline",
+  "wrongHeadlineKey": "case8.wrongHeadline",
+  "resultKey": "case8.result",
+  "notebook": [
+    "K5"
+  ],
+  "people": [
+    "magpie",
+    "cat",
+    "postman"
+  ]
+}

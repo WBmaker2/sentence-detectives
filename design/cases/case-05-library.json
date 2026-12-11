@@ -1,0 +1,229 @@
+{
+  "id": "case-05-library",
+  "chapter": 1,
+  "number": 5,
+  "titleKey": "case5.title",
+  "placeKey": "case5.place",
+  "mapKey": "case5.map",
+  "scene": "libraryNight",
+  "kind": "contrast",
+  "rules": [
+    "K6",
+    "K1",
+    "K2"
+  ],
+  "cards": [
+    "i",
+    "ga",
+    "eun",
+    "neun",
+    "eul",
+    "reul",
+    "ege",
+    "jiman"
+  ],
+  "nouns": {
+    "cat": {
+      "ko": "고양이",
+      "key": "noun.cat",
+      "final": "vowel"
+    },
+    "magpie": {
+      "ko": "까치",
+      "key": "noun.magpie",
+      "final": "vowel"
+    },
+    "book": {
+      "ko": "책",
+      "key": "noun.book",
+      "final": "consonant"
+    }
+  },
+  "people": [
+    "cat",
+    "magpie",
+    "librarian"
+  ],
+  "slots": [
+    {
+      "id": "cat-topic",
+      "role": "topic",
+      "noun": "cat",
+      "rule": "K6",
+      "accept": [
+        "topic",
+        "subject"
+      ],
+      "truth": [
+        "topic"
+      ],
+      "labelKey": "slot.defend"
+    },
+    {
+      "id": "magpie-subject",
+      "role": "subject",
+      "noun": "magpie",
+      "rule": "K1",
+      "accept": [
+        "subject",
+        "topic"
+      ],
+      "truth": [
+        "subject",
+        "topic"
+      ],
+      "labelKey": "slot.accuse"
+    },
+    {
+      "id": "book-object",
+      "role": "object",
+      "noun": "book",
+      "rule": "K2",
+      "accept": [
+        "subject",
+        "object"
+      ],
+      "truth": [
+        "object"
+      ],
+      "labelKey": "slot.object"
+    }
+  ],
+  "frames": [
+    {
+      "tokens": [
+        {
+          "type": "noun",
+          "noun": "cat"
+        },
+        {
+          "type": "slot",
+          "slot": "cat-topic"
+        },
+        {
+          "type": "text",
+          "text": " 책을 찢지 않았다."
+        }
+      ]
+    },
+    {
+      "tokens": [
+        {
+          "type": "noun",
+          "noun": "magpie"
+        },
+        {
+          "type": "slot",
+          "slot": "magpie-subject"
+        },
+        {
+          "type": "noun",
+          "noun": "book",
+          "gap": " "
+        },
+        {
+          "type": "slot",
+          "slot": "book-object"
+        },
+        {
+          "type": "text",
+          "text": " 찢었다."
+        }
+      ]
+    }
+  ],
+  "glossKey": "case5.gloss",
+  "clues": [
+    {
+      "id": "paw",
+      "key": "case5.clue.paw",
+      "scene": "paw",
+      "evidence": {
+        "defended": "cat"
+      }
+    },
+    {
+      "id": "footprint",
+      "key": "case5.clue.footprint",
+      "scene": "footprint",
+      "evidence": {
+        "agent": "magpie"
+      }
+    },
+    {
+      "id": "feather",
+      "key": "case5.clue.feather",
+      "scene": "feather",
+      "evidence": {
+        "agent": "magpie",
+        "patient": "book"
+      }
+    }
+  ],
+  "witness": "librarian",
+  "witnessKey": "noun.librarian",
+  "askKey": "case5.ask",
+  "barkKey": "case5.bark",
+  "suspects": [
+    {
+      "id": "cat",
+      "key": "noun.cat"
+    },
+    {
+      "id": "magpie",
+      "key": "noun.magpie"
+    },
+    {
+      "id": "librarian",
+      "key": "noun.librarian"
+    }
+  ],
+  "truth": {
+    "defended": "cat",
+    "agent": "magpie",
+    "patient": "book",
+    "verdict": "magpie"
+  },
+  "conflicts": [
+    {
+      "role": "defended",
+      "not": "cat",
+      "clues": [
+        "paw"
+      ]
+    },
+    {
+      "role": "agent",
+      "not": "magpie",
+      "clues": [
+        "footprint",
+        "feather"
+      ]
+    },
+    {
+      "role": "patient",
+      "not": "book",
+      "clues": [
+        "feather"
+      ]
+    }
+  ],
+  "introKeys": [
+    "case5.intro.1",
+    "case5.intro.2",
+    "case5.intro.3"
+  ],
+  "goalKey": "case5.goal",
+  "headlineKey": "case5.headline",
+  "wrongHeadlineKey": "case5.wrongHeadline",
+  "resultKey": "case5.result",
+  "notebook": [
+    "K6"
+  ],
+  "frameGloss": {
+    "fixed": [
+      "The cat ... did not tear the book.",
+      "The magpie ... tore the book."
+    ]
+  }
+}

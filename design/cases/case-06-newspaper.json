@@ -1,0 +1,64 @@
+{
+  "id": "case-06-newspaper",
+  "chapter": 2,
+  "number": 6,
+  "titleKey": "case6.title",
+  "placeKey": "case6.place",
+  "mapKey": "case6.map",
+  "scene": "newsroom",
+  "kind": "contrast",
+  "rules": ["K1", "K2", "K6"],
+  "cards": ["i", "ga", "eun", "neun", "eul", "reul"],
+  "nouns": {
+    "cat": { "ko": "고양이", "key": "noun.cat", "final": "vowel" },
+    "magpie": { "ko": "까치", "key": "noun.magpie", "final": "vowel" },
+    "book": { "ko": "책", "key": "noun.book", "final": "consonant" }
+  },
+  "slots": [
+    { "id": "cat-topic", "role": "topic", "noun": "cat", "rule": "K6", "accept": ["topic", "subject"], "truth": ["topic"], "labelKey": "slot.defend" },
+    { "id": "magpie-subject", "role": "subject", "noun": "magpie", "rule": "K1", "accept": ["subject", "topic"], "truth": ["subject"], "labelKey": "slot.accuse" },
+    { "id": "book-object", "role": "object", "noun": "book", "rule": "K2", "accept": ["subject", "object"], "truth": ["object"], "labelKey": "slot.object" }
+  ],
+  "frames": [
+    { "tokens": [
+      { "type": "noun", "noun": "cat" },
+      { "type": "slot", "slot": "cat-topic" },
+      { "type": "text", "text": " 책을 찢지 않았다." }
+    ] },
+    { "tokens": [
+      { "type": "noun", "noun": "magpie" },
+      { "type": "slot", "slot": "magpie-subject" },
+      { "type": "noun", "noun": "book", "gap": " " },
+      { "type": "slot", "slot": "book-object" },
+      { "type": "text", "text": " 찢었다." }
+    ] }
+  ],
+  "glossKey": "case6.gloss",
+  "frameGloss": { "fixed": ["The cat ... did not tear the book.", "The magpie ... tore the book."] },
+  "clues": [
+    { "id": "cleanPaws", "key": "case6.clue.cleanPaws", "scene": "cleanPaws", "evidence": { "defended": "cat" } },
+    { "id": "feather", "key": "case6.clue.feather", "scene": "feather", "evidence": { "agent": "magpie", "patient": "book" } },
+    { "id": "memo", "key": "case6.clue.memo", "scene": "memo", "evidence": { "agent": "magpie" } }
+  ],
+  "witness": "editor",
+  "witnessKey": "noun.editor",
+  "askKey": "case6.ask",
+  "barkKey": "case6.bark",
+  "suspects": [
+    { "id": "cat", "key": "noun.cat" },
+    { "id": "magpie", "key": "noun.magpie" },
+    { "id": "editor", "key": "noun.editor" }
+  ],
+  "truth": { "defended": "cat", "agent": "magpie", "patient": "book", "verdict": "magpie" },
+  "conflicts": [
+    { "role": "defended", "not": "cat", "clues": ["cleanPaws"] },
+    { "role": "agent", "not": "magpie", "clues": ["feather", "memo"] },
+    { "role": "patient", "not": "book", "clues": ["feather"] }
+  ],
+  "introKeys": ["case6.intro.1", "case6.intro.2", "case6.intro.3"],
+  "goalKey": "case6.goal",
+  "headlineKey": "case6.headline",
+  "wrongHeadlineKey": "case6.wrongHeadline",
+  "resultKey": "case6.result",
+  "notebook": ["K6"]
+}

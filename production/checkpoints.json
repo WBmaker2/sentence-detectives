@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "status": "PENDING",
+  "note": "Style checkpoint not approved yet. These entries record what must be reviewed; they are not an owner decision.",
+  "checkpoints": [
+    {
+      "id": "style-01",
+      "kind": "style",
+      "status": "pending",
+      "evidence": "production/evidence/target-set.json",
+      "ownerWords": null,
+      "decidedAt": null
+    },
+    {
+      "id": "greybox-01",
+      "kind": "greybox",
+      "status": "pending",
+      "evidence": "qa/shots/path.json",
+      "ownerWords": null,
+      "decidedAt": null
+    }
+  ]
+}

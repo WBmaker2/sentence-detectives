@@ -1,0 +1,27 @@
+{
+  "round": 4,
+  "capturedAt": "2026-12-11",
+  "note": "Representative frames captured by `ga art-shots . --round 4`. A person still has to approve them.",
+  "shots": [
+    {
+      "id": "title",
+      "file": "qa/art/r04/s1001-t000-desktop.jpg",
+      "shows": "title, rainy town and shop sign"
+    },
+    {
+      "id": "case",
+      "file": "qa/art/r04/s1001-t010-desktop.jpg",
+      "shows": "case 1 stage and case file"
+    },
+    {
+      "id": "board",
+      "file": "qa/art/r04/s1001-t030-desktop.jpg",
+      "shows": "case 2 sentence board and clue drawer"
+    },
+    {
+      "id": "map",
+      "file": "qa/art/r04/s1001-t327-desktop.jpg",
+      "shows": "chapter 2 ending from the same run"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "case-07-call",
+  "chapter": 2,
+  "number": 7,
+  "titleKey": "case7.title",
+  "placeKey": "case7.place",
+  "mapKey": "case7.map",
+  "scene": "stationeryFront",
+  "kind": "roles",
+  "rules": ["K1", "K2", "K3"],
+  "cards": ["i", "ga", "eul", "reul", "ege", "do"],
+  "nouns": {
+    "minjun": { "ko": "민준이", "key": "noun.minjun", "final": "vowel" },
+    "seoyeon": { "ko": "서연이", "key": "noun.seoyeon", "final": "vowel" }
+  },
+  "slots": [
+    { "id": "subject", "role": "subject", "noun": "minjun", "rule": "K1", "accept": ["subject", "object"], "truth": ["subject"], "labelKey": "slot.subject" },
+    { "id": "object", "role": "object", "noun": "seoyeon", "rule": "K2", "accept": ["subject", "object"], "truth": ["object"], "labelKey": "slot.object" }
+  ],
+  "frames": [
+    { "tokens": [
+      { "type": "noun", "noun": "minjun" },
+      { "type": "slot", "slot": "subject" },
+      { "type": "noun", "noun": "seoyeon", "gap": " " },
+      { "type": "slot", "slot": "object" },
+      { "type": "text", "text": " 불렀다." }
+    ] }
+  ],
+  "glossKey": "case7.gloss",
+  "frameGloss": { "full": ["Minjun", "[who]", "Seoyeon", "[what]", "called."] },
+  "clues": [
+    { "id": "footsteps", "key": "case7.clue.footsteps", "scene": "footsteps", "evidence": { "agent": "minjun" } },
+    { "id": "note", "key": "case7.clue.note", "scene": "note", "evidence": { "patient": "seoyeon" } },
+    { "id": "witness", "key": "case7.clue.witness", "scene": "witness", "evidence": { "agent": "minjun" } }
+  ],
+  "witness": "witness",
+  "witnessKey": "noun.witness",
+  "askKey": "case7.ask",
+  "barkKey": "case7.bark",
+  "suspects": [
+    { "id": "minjun", "key": "noun.minjun" },
+    { "id": "seoyeon", "key": "noun.seoyeon" },
+    { "id": "nobody", "key": "suspect.nobody" }
+  ],
+  "truth": { "agent": "minjun", "patient": "seoyeon", "verdict": "minjun" },
+  "conflicts": [
+    { "role": "agent", "not": "minjun", "clues": ["footsteps", "witness"] },
+    { "role": "patient", "not": "seoyeon", "clues": ["note"] }
+  ],
+  "introKeys": ["case7.intro.1", "case7.intro.2", "case7.intro.3"],
+  "goalKey": "case7.goal",
+  "headlineKey": "case7.headline",
+  "wrongHeadlineKey": "case7.wrongHeadline",
+  "resultKey": "case7.result",
+  "notebook": ["K3"]
+}

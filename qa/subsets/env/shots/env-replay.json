@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "mode": "legacy",
+  "descriptor": 17,
+  "actions": [
+    "sign-ga"
+  ],
+  "difference": {
+    "path": "$[\"_rewardPool\"]",
+    "hashes": {
+      "browser": "e7ec0465",
+      "headless": "dc31d993"
+    }
+  }
+}
