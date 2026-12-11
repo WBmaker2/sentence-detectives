@@ -1,0 +1,31 @@
+{
+  "session": "2026-12-11",
+  "status": "NOT_RUN",
+  "facilitator": "",
+  "device": "",
+  "locale": "ko-KR",
+  "consent": {
+    "guardian": false,
+    "childAssent": false,
+    "screenshots": false,
+    "video": false
+  },
+  "children": [
+    {
+      "anonymousId": "A",
+      "grade": "",
+      "firstAction": "",
+      "firstActionSeconds": null,
+      "case1Solved": null,
+      "case1Seconds": null,
+      "wrongReplayReaction": "",
+      "particleExplanation": "",
+      "wantsNextCase": null,
+      "stuckScreens": [],
+      "unreadClues": [],
+      "mistakenControls": [],
+      "quotes": []
+    }
+  ],
+  "notes": "Do not fill this file until a real session happens."
+}

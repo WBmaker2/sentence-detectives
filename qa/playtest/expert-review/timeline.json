@@ -1,0 +1,65 @@
+{
+  "source": "expert-heuristic",
+  "build": "deployed 1.1.0",
+  "url": "http://127.0.0.1:8803/game/index.html?lang=ko-KR",
+  "timeline": [
+    {
+      "label": "01-title",
+      "atMs": 1090,
+      "screenshot": "qa/playtest/expert-review/01-01-title.png"
+    },
+    {
+      "label": "02-sign",
+      "atMs": 1579,
+      "screenshot": "qa/playtest/expert-review/02-02-sign.png"
+    },
+    {
+      "label": "03-intro",
+      "atMs": 1999,
+      "screenshot": "qa/playtest/expert-review/03-03-intro.png"
+    },
+    {
+      "label": "04-case1",
+      "atMs": 2433,
+      "screenshot": "qa/playtest/expert-review/04-04-case1.png"
+    },
+    {
+      "label": "05-clues",
+      "atMs": 3153,
+      "screenshot": "qa/playtest/expert-review/05-05-clues.png"
+    },
+    {
+      "label": "06-sentence",
+      "atMs": 3642,
+      "screenshot": "qa/playtest/expert-review/06-06-sentence.png"
+    },
+    {
+      "label": "07-replay",
+      "atMs": 4575,
+      "screenshot": "qa/playtest/expert-review/07-07-replay.png"
+    },
+    {
+      "label": "08-verdict",
+      "atMs": 4725,
+      "screenshot": "qa/playtest/expert-review/08-08-verdict.png"
+    },
+    {
+      "label": "09-result",
+      "atMs": 5342,
+      "screenshot": "qa/playtest/expert-review/09-09-result.png"
+    },
+    {
+      "label": "10-map",
+      "atMs": 5787,
+      "screenshot": "qa/playtest/expert-review/10-10-map.png"
+    }
+  ],
+  "final": {
+    "status": "playing",
+    "phase": "case-01-fish",
+    "solved": [
+      "case-01-fish"
+    ],
+    "progress": 0.125
+  }
+}

@@ -1,0 +1,91 @@
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+root
+  container
+    container
+      text "⌕"
+      container
+        text "사건 1"
+        text "물고기 도둑"
+      button [ref=5, loc=role:button[name="단서 0/3"]]
+        text "단서 0/3"
+      container
+        button "문장 수첩 열기" [ref=6, loc=css:button[aria-label="문장 수첩 열기"]]
+          text "▤"
+        button "종이 인형극 극장" [ref=7, loc=css:button[aria-label="종이 인형극 극장"]]
+          text "◫"
+        button "소리 켜짐" [ref=8, loc=role:button[name="소리 켜짐"]]
+          text "♪"
+        button "언어 바꾸기 · EN" [ref=9, loc=css:button[aria-label="언어 바꾸기 · EN"]]
+          text "EN"
+        button "설정" [ref=10, loc=css:button[aria-label="설정"]]
+          text "⚙"
+        button "게임 일시정지" [ref=11, loc=css:button[aria-label="게임 일시정지"]]
+          text "Ⅱ"
+    container
+      container "종이 인형극 무대"
+        group "붕어빵 따뜻한 붕어빵 영업중 생선 조사하기 조사하기 조사하기 ?" [ref=12]
+          text "붕어빵"
+          text "따뜻한 붕어빵"
+          text "영업중"
+          text "조사하기"
+          text "조사하기"
+          text "조사하기"
+          text "?"
+      container "사건 파일과 단서"
+        text "사건 파일"
+        paragraph
+          text "사건 1 · 붕어빵 가게 앞 생선 가게"
+        paragraph
+          text "단서를 모아 ‘누가 무엇을 했는지’ 문장을 완성하세요."
+        text "0/8 구역 복원"
+        container
+          container
+            text "?"
+            text "단서 1 · 아직 잠겨 있어요"
+          container
+            text "?"
+            text "단서 2 · 아직 잠겨 있어요"
+          container
+            text "?"
+            text "단서 3 · 아직 잠겨 있어요"
+        container
+          text "목격자 · 붕어빵 아저씨"
+          text "아저씨, 오늘 고양이에게 생선을 줬어요?"
+          text "물어보기"
+      container "문장"
+        container
+          heading
+            text "문장"
+          text "빈칸을 누르고 카드를 골라요."
+        container
+          text "고양이"
+          container
+            text "누가?"
+            button "누가? 빈칸" [ref=17, loc=css:button[aria-label="누가? 빈칸"]]
+              text "＋"
+          text "물고기"
+          container
+            text "무엇을?"
+            button "무엇을? 빈칸" [ref=18, loc=css:button[aria-label="무엇을? 빈칸"]]
+              text "＋"
+          text "먹었다."
+        paragraph
+          text "조사 카드"
+        container
+          button "를, 목적어를 표시하는 조사" [ref=19, loc=css:button[aria-label="를, 목적어를 표시하는 조사"]]
+            text "■"
+            text "를"
+          button "이, 주어를 표시하는 조사" [ref=20, loc=css:button[aria-label="이, 주어를 표시하는 조사"]]
+            text "●"
+            text "이"
+          button "가, 주어를 표시하는 조사" [ref=21, loc=css:button[aria-label="가, 주어를 표시하는 조사"]]
+            text "●"
+            text "가"
+          button "을, 목적어를 표시하는 조사" [ref=22, loc=css:button[aria-label="을, 목적어를 표시하는 조사"]]
+            text "■"
+            text "을"
+        container
+          button [ref=23, loc=role:button[name="연출"]]
+            text "연출"
+          button [ref=24, loc=role:button[name="판결"]]
+            text "판결"

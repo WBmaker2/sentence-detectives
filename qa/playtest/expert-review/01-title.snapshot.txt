@@ -1,0 +1,25 @@
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+root
+  svg_root "붕어빵 [ ] 맛있다 둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
+    text "붕어빵 [ ] 맛있다"
+    text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
+  container
+    paragraph
+      text "1장 · 말랑 마을"
+    heading
+      text "문장 탐정단"
+    paragraph
+      text "조사가 사라진 말랑 마을"
+    paragraph
+      text "조사 하나로 범인과 피해자가 뒤바뀐다"
+    button [ref=1, loc=role:button[name="사건 파일 열기"]]
+      text "사건 파일 열기"
+    paragraph
+      text "마우스·터치·키보드로 플레이할 수 있어요. 조사 카드를 빈칸에 놓고 연출을 본 뒤 판결하세요."
+    container
+      button "언어 바꾸기 · English" [ref=2, loc=css:button[aria-label="언어 바꾸기 · English"]]
+        text "English"
+      button "소리 켜짐" [ref=3, loc=role:button[name="소리 켜짐"]]
+        text "♪"
+      button [ref=4, loc=role:button[name="업데이트 내역"]]
+        text "업데이트 내역"

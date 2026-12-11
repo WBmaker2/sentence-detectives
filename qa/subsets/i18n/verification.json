@@ -2,7 +2,7 @@
   "version": 1,
   "game": "sentence-detectives",
   "gameVersion": "1.1.0",
-  "at": "2026-12-11T05:58:23.821Z",
+  "at": "2026-12-11T06:53:21.564Z",
   "scope": "subset",
   "status": "PASS",
   "suites": {
@@ -789,11 +789,11 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70",
+  "buildDigest": "sha256:d3f4d050a9b4e6859bd82f4b79464a78512222db3a61c310ae340968279c17b3",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:bf6889433db6625286b995aebb618e6fd868422990b2d480691c8c0b3ddd8a70"
+    "buildDigest": "sha256:d3f4d050a9b4e6859bd82f4b79464a78512222db3a61c310ae340968279c17b3"
   },
   "reportFile": "qa/subsets/i18n/verification.json",
   "savedFullReport": null

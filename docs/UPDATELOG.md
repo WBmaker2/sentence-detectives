@@ -33,6 +33,8 @@
 - GitHub Pages에 실제로 배포했습니다. 한국어는 https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR, 영어는 https://wbmaker2.github.io/sentence-detectives/game/?lang=en 에서 열 수 있습니다. 루트 주소는 https://wbmaker2.github.io/sentence-detectives/ 입니다.
 - 교사 검수, 아이 블라인드 플레이, 독립 아트 리뷰, 요구사항 리뷰, 학습 증거는 실제로 진행하지 않았습니다. `qa/teacher-review.md`, `qa/playtest/`, `qa/art-review.md`, `qa/review.json`, `qa/ground-truth.template.json`에 NOT_RUN 상태로 남겼습니다.
 - `ga verify --only spec`은 6 built·8 not assessed, `groundTruth`는 NOT_RUN입니다. `ga playtest` difficulty·dominance는 실제로 실행해 `qa/playtest-report.md`에 결과를 남겼습니다.
+- 실제 사람이 바로 실행할 수 있는 플레이테스트 패킷(`qa/playtest/session-2026-12-11/`)과 블라인드 팩(`qa/playtest/blind-pack/`)을 만들었습니다. 동의서·진행 스크립트·관찰지·기기표가 들어갑니다.
+- 전문가 휴리스틱 첫 플레이 점검에서 간판 문구가 하나만 정답인 것처럼 보이는 문제, 1024 가로에서 간판 버튼이 아래에만 있는 문제를 찾아 수정했습니다. 실제 아동 데이터는 아직 NOT_RUN입니다.
 - 교사·아이·독립 리뷰를 실행할 수 있는 검증 패킷을 `qa/verification-kit/`에 만들었습니다. 여기에는 교사용 사건표, 아이 관찰지, 독립 리뷰·아트 리뷰 양식, 접근성 절차, 배포 체크리스트가 들어갑니다.
 - `ga session review`·`ga session art-review`로 독립 리뷰 세션 티켓을 준비했습니다. 실제 verdict는 리뷰어가 작성해야 하며, 아직 `qa/review.json`에 없습니다.
 - `ga playtest` difficulty를 실제로 실행했습니다. 결과는 FAIL(ρ −0.66)이며, 첫 beat 생존율 89%와 2장이 1장보다 쉽게 측정된 이유를 `qa/playtest-report.md`에 기록했습니다.

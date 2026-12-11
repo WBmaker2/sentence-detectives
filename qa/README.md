@@ -57,7 +57,7 @@
 | 항목 | 파일 | 상태 |
 |---|---|---|
 | 교사 검수 | `qa/teacher-review.md` | NOT_RUN |
-| 아이 블라인드 플레이 | `qa/playtest/` | NOT_RUN |
+| 아이 블라인드 플레이 | `qa/playtest/session-2026-12-11/`, `qa/playtest/blind-pack/` | 실행 패킷 READY, 실제 참가자 NOT_RUN |
 | 독립 아트 리뷰 | `qa/art-review.md` | 세션 준비 `qa/sessions/art-review-...`, NOT_RUN |
 | 요구사항 리뷰 | `qa/review.json` | 세션 준비 `qa/sessions/review-...`, verdict 없음 |
 | 스타일 체크포인트 | `production/checkpoints.json` | PENDING |

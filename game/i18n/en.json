@@ -196,7 +196,7 @@
   "lost.body": "The editor took the story away. A detective can always start again.",
   "lost.restart": "Start over",
   "sign.title": "붕어빵 [ ] 맛있다",
-  "sign.prompt": "Place the particle that belongs on the sign.",
+  "sign.prompt": "Both sentences are correct. Pick one to change the sign.",
   "sign.ga": "가",
   "sign.eun": "은",
   "sign.gaAria": "Place 가 to repair the sign",

@@ -1,0 +1,48 @@
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+root
+  container
+    text "⌕"
+    container
+      text "1장 · 말랑 마을"
+      text "문장 탐정단"
+    button [ref=5, loc=role:button[name="조사 시작"]]
+      text "조사 시작"
+    container
+      button "문장 수첩 열기" [ref=6, loc=css:button[aria-label="문장 수첩 열기"]]
+        text "▤"
+      button "종이 인형극 극장" [ref=7, loc=css:button[aria-label="종이 인형극 극장"]]
+        text "◫"
+      button "소리 켜짐" [ref=8, loc=role:button[name="소리 켜짐"]]
+        text "♪"
+      button "언어 바꾸기 · EN" [ref=9, loc=css:button[aria-label="언어 바꾸기 · EN"]]
+        text "EN"
+      button "설정" [ref=10, loc=css:button[aria-label="설정"]]
+        text "⚙"
+      button "게임 일시정지" [ref=11, loc=css:button[aria-label="게임 일시정지"]]
+        text "Ⅱ"
+  container
+    container "종이 인형극 무대"
+      group "붕어빵 □ 맛있다 1장 · 말랑 마을 둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요. 가 / 은 가 은" [ref=12]
+        text "붕어빵"
+        text "□"
+        text "맛있다"
+        text "1장 · 말랑 마을"
+        text "가"
+        text "은"
+    container "사건 파일과 단서"
+      text "사건 파일"
+      paragraph
+        text "1장 · 말랑 마을"
+      paragraph
+        text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
+      text "0/8 구역 복원"
+    container "문장"
+      heading
+        text "붕어빵 [ ] 맛있다"
+      paragraph
+        text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
+      container
+        button "가를 놓아 간판을 고친다" [ref=13, loc=css:button[aria-label="가를 놓아 간판을 고친다"]]
+          text "가"
+        button "은을 놓아 간판을 고친다" [ref=14, loc=css:button[aria-label="은을 놓아 간판을 고친다"]]
+          text "은"

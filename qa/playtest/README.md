@@ -4,6 +4,10 @@
 
 ## 현재 상태
 
+- 실행 패킷: `qa/playtest/session-2026-12-11/` (동의서·진행 스크립트·관찰지)
+- 블라인드 팩: `qa/playtest/blind-pack/` (사람 참가자용)
+- 전문가 휴리스틱: `qa/playtest/expert-review/notes.md` — **사람 데이터 아님**
+
 - 상태: **NOT_RUN**
 - 진행일: —
 - 참여 아동: —

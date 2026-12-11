@@ -622,6 +622,10 @@
       refs.caseNumber.textContent = t('hud.lesson');
       refs.caseTitle.textContent = t('lesson.short');
       refs.clueCounter.textContent = solvedText(S);
+    } else if (phase === 'sign') {
+      refs.caseNumber.textContent = t('hud.chapter');
+      refs.caseTitle.textContent = t('title');
+      refs.clueCounter.textContent = t('stage.start');
     } else if (phase === 'end') {
       refs.caseNumber.textContent = t('map.chapter' + mapChapterOf(S));
       refs.caseTitle.textContent = K.api.status() === 'lost' ? t('lost.short') : t('ending.short');
@@ -678,7 +682,10 @@
     refs.fileReplay.hidden = true;
     refs.fileProgress.innerHTML = '';
 
-    if (phase === 'investigate' || phase === 'sign' || phase === 'intro') {
+    if (phase === 'sign') {
+      refs.filePlace.textContent = t('hud.chapter');
+      refs.fileGoal.textContent = t('sign.prompt');
+    } else if (phase === 'investigate' || phase === 'intro') {
       refs.filePlace.textContent = `${t('hud.case', { number: c.number })} · ${t(c.placeKey)}`;
       refs.fileGoal.innerHTML = esc(t(c.goalKey)) + frameGlossMarkup(c);
       if (phase === 'investigate') {
@@ -814,7 +821,7 @@
       html = `<g class="art-scene" aria-hidden="true">${window.SD_ART.sign(S.signChoice, {
         place: t('hud.chapter'), prompt: t('sign.prompt'), gaResult: t('sign.gaResult'), eunResult: t('sign.eunResult'), after: t('sign.next'), pick: '가 / 은'
       })}</g>`;
-      if (!boardLayout && !S.signChoice) html += window.SDStageView.signActions();
+      if ((!boardLayout || isCompactBoard()) && !S.signChoice) html += window.SDStageView.signActions();
     } else if (S.phase === 'intro') {
       html = scene;
       if (!boardLayout) html += window.SDStageView.introOverlay(S, c);

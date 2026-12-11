@@ -1,0 +1,62 @@
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+root
+  container
+    container
+      text "⌕"
+      container
+        text "사건 1"
+        text "물고기 도둑"
+      button [ref=5, loc=role:button[name="1/8 구역 복원"]]
+        text "1/8 구역 복원"
+      container
+        button "문장 수첩 열기" [ref=6, loc=css:button[aria-label="문장 수첩 열기"]]
+          text "▤"
+        button "종이 인형극 극장" [ref=7, loc=css:button[aria-label="종이 인형극 극장"]]
+          text "◫"
+        button "소리 켜짐" [ref=8, loc=role:button[name="소리 켜짐"]]
+          text "♪"
+        button "언어 바꾸기 · EN" [ref=9, loc=css:button[aria-label="언어 바꾸기 · EN"]]
+          text "EN"
+        button "설정" [ref=10, loc=css:button[aria-label="설정"]]
+          text "⚙"
+        button "게임 일시정지" [ref=11, loc=css:button[aria-label="게임 일시정지"]]
+          text "Ⅱ"
+    container
+      container "종이 인형극 무대"
+        group "사건 해결! 극장" [ref=12]
+          text "사건 해결!"
+      container "사건 파일과 단서"
+        text "사건 파일"
+        paragraph
+          text "사건 1 · 붕어빵 가게 앞 생선 가게"
+        paragraph
+          text "단서를 모아 ‘누가 무엇을 했는지’ 문장을 완성하세요."
+        text "1/8 구역 복원"
+        container
+          container
+            text "★"
+            container
+              text "고양이가 물고기를 먹었다!"
+              text "고양이가 물고기를 먹었어요. 가게에 색이 돌아왔어요."
+          container
+            text "▤"
+            text "수첩에 새 페이지가 열렸어요."
+        container
+          text "종이 인형극"
+          text "고양이가 물고기를 먹었어요. 가게에 색이 돌아왔어요."
+      container "문장"
+        heading
+          text "사건 해결!"
+        paragraph
+          text "고양이가 물고기를 먹었다!"
+        paragraph
+          text "고양이가 물고기를 먹었어요. 가게에 색이 돌아왔어요."
+        paragraph
+          text "수첩에 새 페이지가 열렸어요."
+        container
+          button [ref=25, loc=role:button[name="마을 지도로"]]
+            text "마을 지도로"
+          button [ref=26, loc=role:button[name="극장"]]
+            text "극장"
+  status
+    text "사건 해결!"

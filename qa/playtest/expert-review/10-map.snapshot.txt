@@ -1,0 +1,96 @@
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+root
+  container
+    container
+      text "⌕"
+      container
+        text "1장"
+        text "말랑 마을 지도"
+      button [ref=5, loc=role:button[name="1/8 구역 복원"]]
+        text "1/8 구역 복원"
+      container
+        button "문장 수첩 열기" [ref=6, loc=css:button[aria-label="문장 수첩 열기"]]
+          text "▤"
+        button "종이 인형극 극장" [ref=7, loc=css:button[aria-label="종이 인형극 극장"]]
+          text "◫"
+        button "소리 켜짐" [ref=8, loc=role:button[name="소리 켜짐"]]
+          text "♪"
+        button "언어 바꾸기 · EN" [ref=9, loc=css:button[aria-label="언어 바꾸기 · EN"]]
+          text "EN"
+        button "설정" [ref=10, loc=css:button[aria-label="설정"]]
+          text "⚙"
+        button "게임 일시정지" [ref=11, loc=css:button[aria-label="게임 일시정지"]]
+          text "Ⅱ"
+    container
+      container "종이 인형극 무대"
+        group "말랑 마을 지도 1장 1 생선 가게 해결 2 문구점 다음 사건 3 운동장 4 도서관 5 도서관 (밤) 극장" [ref=12]
+          text "말랑 마을 지도"
+          text "1장"
+          text "1"
+          text "생선 가게"
+          text "해결"
+          text "2"
+          text "문구점"
+          text "다음 사건"
+          text "3"
+          text "운동장"
+          text "4"
+          text "5"
+      container "사건 파일과 단서"
+        text "사건 파일"
+        paragraph
+          text "1장 · 말랑 마을 지도"
+        paragraph
+          text "1/8 구역 복원"
+        text "1/8 구역 복원"
+        container
+          container
+            text "✓"
+            container
+              text "물고기 도둑"
+              text "해결"
+          container
+            text "→"
+            container
+              text "우산의 주인"
+              text "다음 사건"
+          container
+            text "·"
+            container
+              text "비 오는 소풍"
+              text "아직 흐려요"
+          container
+            text "·"
+            container
+              text "어제의 약속"
+              text "아직 흐려요"
+          container
+            text "·"
+            container
+              text "도서관의 낙서"
+              text "아직 흐려요"
+      container "문장"
+        heading
+          text "1장 · 말랑 마을 지도"
+        paragraph
+          text "1/8 구역 복원"
+        paragraph
+          text "1. 물고기 도둑"
+          text "· 해결"
+        paragraph
+          text "2. 우산의 주인"
+          text "· 다음 사건"
+        paragraph
+          text "3. 비 오는 소풍"
+          text "· 아직 흐려요"
+        paragraph
+          text "4. 어제의 약속"
+          text "· 아직 흐려요"
+        paragraph
+          text "5. 도서관의 낙서"
+          text "· 아직 흐려요"
+        container
+          button "사건 열기" [ref=27, loc=css:button[aria-label="사건 열기"]]
+            text "사건 열기"
+          button [ref=28, loc=role:button[name="극장"]]
+            text "극장"
