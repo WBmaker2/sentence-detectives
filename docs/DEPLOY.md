@@ -2,6 +2,15 @@
 
 빌드 도구 없이 `game/` 폴더를 정적 호스팅하면 됩니다. `file://`로 열지 마세요. 로케일 JSON을 HTTP로 불러옵니다.
 
+## 현재 배포
+
+- GitHub Pages: https://wbmaker2.github.io/sentence-detectives/
+- 한국어: https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR
+- English: https://wbmaker2.github.io/sentence-detectives/game/?lang=en
+- 저장소: https://github.com/WBmaker2/sentence-detectives
+
+루트 `index.html`이 `game/`으로 안내합니다. GitHub Pages는 `main` 브랜치 루트를 배포합니다.
+
 ## 1. GitHub Pages
 
 ```sh

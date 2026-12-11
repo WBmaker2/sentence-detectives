@@ -14,12 +14,14 @@
   },
   "run1": {
     "date": "",
+    "seconds": null,
     "score": null,
     "mistakes": [],
     "evidence": ""
   },
   "run5": {
     "date": "",
+    "seconds": null,
     "score": null,
     "mistakes": [],
     "evidence": ""
@@ -30,9 +32,10 @@
     "evidence": ""
   },
   "transfer": {
-    "task": "",
+    "task": "새 문장에서 주어·목적어를 말로 설명하기",
     "correct": null,
     "total": null,
     "evidence": ""
-  }
+  },
+  "reportCommand": "node tools/ground-truth-report.mjs qa/ground-truth-input.json"
 }

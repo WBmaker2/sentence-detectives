@@ -6,7 +6,8 @@
   "artReview": "NOT_RUN",
   "a11yManual": "NOT_RUN",
   "groundTruth": "NOT_RUN",
-  "playtest": "NOT_RUN",
-  "deployment": "PENDING",
+  "playtest": "FAIL (difficulty) — see qa/playtest-report.md",
+  "deployment": "DEPLOYED",
+  "deploymentUrl": "https://wbmaker2.github.io/sentence-detectives/",
   "note": "Generated packets only. No human verdict is included."
 }

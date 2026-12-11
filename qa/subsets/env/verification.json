@@ -2,7 +2,7 @@
   "version": 1,
   "game": "sentence-detectives",
   "gameVersion": "1.1.0",
-  "at": "2026-12-11T03:14:05.518Z",
+  "at": "2026-12-11T05:23:14.317Z",
   "scope": "subset",
   "status": "PASS",
   "suites": {
@@ -1395,56 +1395,6 @@
                 {
                   "difficulty": 2,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
                   "wins": 8,
                   "rate": 0.5,
                   "interval": [
@@ -1502,20 +1452,15 @@
                 }
               }
             ],
-            "competence": {
-              "informedOnly": 25,
-              "randomOnly": 0,
-              "pValue": 5.960464477539063e-8
-            },
+            "competence": null,
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -1524,7 +1469,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 4046
+            "elapsedMs": 4040
           },
           {
             "pass": true,
@@ -1670,56 +1615,6 @@
                 {
                   "difficulty": 3,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
                   "wins": 0,
                   "rate": 0,
                   "interval": [
@@ -1765,12 +1660,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -1779,7 +1673,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 5025
+            "elapsedMs": 5092
           },
           {
             "pass": true,
@@ -1938,56 +1832,6 @@
                     }
                   }
                 }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
               ]
             },
             "witnesses": [
@@ -2020,12 +1864,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -2034,7 +1877,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 2448
+            "elapsedMs": 2420
           },
           {
             "pass": true,
@@ -2193,56 +2036,6 @@
                     }
                   }
                 }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
               ]
             },
             "witnesses": [
@@ -2287,12 +2080,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -2301,7 +2093,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 2507
+            "elapsedMs": 2508
           },
           {
             "pass": true,
@@ -2447,56 +2239,6 @@
                 {
                   "difficulty": 3,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
                   "wins": 0,
                   "rate": 0,
                   "interval": [
@@ -2566,12 +2308,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -2580,7 +2321,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 5369
+            "elapsedMs": 5226
           },
           {
             "pass": true,
@@ -2726,56 +2467,6 @@
                 {
                   "difficulty": 3,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
                   "wins": 0,
                   "rate": 0,
                   "interval": [
@@ -2821,12 +2512,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -2835,7 +2525,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 5024
+            "elapsedMs": 5078
           },
           {
             "pass": true,
@@ -2965,56 +2655,6 @@
                 {
                   "difficulty": 2,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
                   "wins": 8,
                   "rate": 0.5,
                   "interval": [
@@ -3076,12 +2716,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -3090,7 +2729,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 4475
+            "elapsedMs": 4525
           },
           {
             "pass": true,
@@ -3220,56 +2859,6 @@
                 {
                   "difficulty": 2,
                   "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 3,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                }
-              ],
-              "trainedInformed": [
-                {
-                  "difficulty": 1,
-                  "n": 16,
-                  "wins": 16,
-                  "rate": 1,
-                  "interval": [
-                    0.8063923194655637,
-                    1
-                  ],
-                  "bySeat": {
-                    "player": {
-                      "n": 16,
-                      "wins": 16
-                    }
-                  }
-                },
-                {
-                  "difficulty": 2,
-                  "n": 16,
                   "wins": 0,
                   "rate": 0,
                   "interval": [
@@ -3331,12 +2920,11 @@
             "policySources": {
               "random": "legal-random",
               "greedy": "train-only immediate rewards",
-              "informed": "agents/informed.mjs",
-              "trainedInformed": "train-only verifier outcomes"
+              "informed": "train-only verifier outcomes"
             },
             "declaredInformed": {
               "file": "agents/informed.mjs",
-              "measurement": "curves.informed"
+              "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
             },
             "band": [
               0.2,
@@ -3345,7 +2933,7 @@
             "trainEpisodes": 48,
             "heldoutEpisodesPerPolicyPerTier": 16,
             "maxSteps": 900,
-            "elapsedMs": 6260
+            "elapsedMs": 6230
           }
         ],
         "window": {
@@ -3476,56 +3064,6 @@
               {
                 "difficulty": 2,
                 "n": 16,
-                "wins": 16,
-                "rate": 1,
-                "interval": [
-                  0.8063923194655637,
-                  1
-                ],
-                "bySeat": {
-                  "player": {
-                    "n": 16,
-                    "wins": 16
-                  }
-                }
-              },
-              {
-                "difficulty": 3,
-                "n": 16,
-                "wins": 16,
-                "rate": 1,
-                "interval": [
-                  0.8063923194655637,
-                  1
-                ],
-                "bySeat": {
-                  "player": {
-                    "n": 16,
-                    "wins": 16
-                  }
-                }
-              }
-            ],
-            "trainedInformed": [
-              {
-                "difficulty": 1,
-                "n": 16,
-                "wins": 16,
-                "rate": 1,
-                "interval": [
-                  0.8063923194655637,
-                  1
-                ],
-                "bySeat": {
-                  "player": {
-                    "n": 16,
-                    "wins": 16
-                  }
-                }
-              },
-              {
-                "difficulty": 2,
-                "n": 16,
                 "wins": 8,
                 "rate": 0.5,
                 "interval": [
@@ -3583,20 +3121,15 @@
               }
             }
           ],
-          "competence": {
-            "informedOnly": 25,
-            "randomOnly": 0,
-            "pValue": 5.960464477539063e-8
-          },
+          "competence": null,
           "policySources": {
             "random": "legal-random",
             "greedy": "train-only immediate rewards",
-            "informed": "agents/informed.mjs",
-            "trainedInformed": "train-only verifier outcomes"
+            "informed": "train-only verifier outcomes"
           },
           "declaredInformed": {
             "file": "agents/informed.mjs",
-            "measurement": "curves.informed"
+            "measurement": "run ga trust '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives' after reviewing 'agents/informed.mjs', 'package.json'"
           },
           "band": [
             0.2,
@@ -3605,18 +3138,9 @@
           "trainEpisodes": 48,
           "heldoutEpisodesPerPolicyPerTier": 16,
           "maxSteps": 900,
-          "elapsedMs": 4046
+          "elapsedMs": 4040
         },
-        "trustedPolicies": [
-          {
-            "policy": "informed",
-            "file": "agents/informed.mjs",
-            "hashes": {
-              "agents/informed.mjs": "314952ba937fa42495aefda4b583a931b68945c48e0b330c73ac298134260aba"
-            },
-            "via": "ga trust"
-          }
-        ],
+        "trustedPolicies": [],
         "equivalence": {
           "steps": 40,
           "mismatchAt": -1
@@ -3625,11 +3149,11 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:5996bd1eafb63cec161f087b05e19e40221e5f25140d7bc737bf329ab074b331",
+  "buildDigest": "sha256:6eac229c241141ba0e3e13b55c115dd0275c60b3f4fa60bf6224b3b8ae329677",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:5996bd1eafb63cec161f087b05e19e40221e5f25140d7bc737bf329ab074b331"
+    "buildDigest": "sha256:6eac229c241141ba0e3e13b55c115dd0275c60b3f4fa60bf6224b3b8ae329677"
   },
   "reportFile": "qa/subsets/env/verification.json",
   "savedFullReport": null

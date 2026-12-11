@@ -2,6 +2,10 @@
 
 기준 빌드: `1.1.0` (2026-12-11)
 
+배포: https://wbmaker2.github.io/sentence-detectives/
+
+검증 패킷: `qa/verification-kit/README.md`
+
 ## 자동 검사 결과
 
 | 검사 | 명령 | 결과 |
@@ -10,6 +14,7 @@
 | 규칙 K1–K6·이형태·1·2장 | `node qa/rule-checks.mjs` | ✓ 33/33 |
 | 한글 받침·이형태 데이터 | `node qa/korean-checks.mjs` | ✓ 10/10 |
 | save v2·마이그레이션 | `node qa/save-checks.mjs` | ✓ 11/11 |
+| 접근성 axe | `ego-browser nodejs < tools/a11y-audit.ego.mjs` | ✓ 8개 화면, 위반 0 |
 | 힌트 정답 누출 | `node qa/hint-checks.mjs` | ✓ 9/9 |
 | 에이전트 task·보상 | `node qa/agent-checks.mjs` | ✓ 5/5 |
 | 계약 lint | `ga spec-check . --lint` | ✓ well formed |
@@ -18,7 +23,7 @@
 | RL 환경 | `ga verify . --only env` | ✓ 96 tasks, window PASS, leak PASS, headless = browser |
 | 기준 정책 | `ga arena . --policies agents/informed.mjs --n 3 --split heldout` | ✓ informed 3/3 |
 | 스타일 팩 | `ga art-check . --only style` | ✓ PASS (프로젝트 아트) |
-| 시각 캡처 | `ga art-shots . --round 4` | ✓ `qa/art/r04/`, 텍스트 겹침 0 |
+| 시각 캡처 | `ga art-shots . --round 7` | ✓ `qa/art/r07/`, 텍스트 겹침 0 |
 | 전체 CI | `node tools/ci.mjs` | ✓ 모든 자동 단계 통과 |
 | UI 스모크 | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) |
 
@@ -43,7 +48,8 @@
 |---|---|---|
 | `ga verify --only spec` | 6 built, 8 not assessed | 상태 요구사항 6개는 built. 시각·플레이 8개는 빌더와 분리된 리뷰어 verdict가 없습니다. |
 | `ga verify --only groundTruth` | NOT_RUN | 소유자 5회차 플레이, 규칙 절제, 게임 밖 전이 증거가 아직 없습니다. |
-| `ga playtest` difficulty·dominance | NOT_RUN | 이번 패스에서 긴 mono 스윕을 끝까지 돌리지 않았습니다. 난이도 측정 표본과 dominance 결과를 지어내지 않습니다. |
+| `ga playtest` difficulty | **FAIL** | 첫 beat careless 생존율 56% (기준 85%), 10개 이상 측정된 beat 2개. 실제 출력은 `qa/playtest-report.md`. |
+| `ga playtest` dominance | 실행 중/기록 예정 | mono 스윕 결과를 실제 출력으로 남깁니다. |
 
 ## 사람 검증 (실제로 해야 함)
 
@@ -59,9 +65,12 @@
 ## 저장·접근성·배포
 
 - 저장: `qa/save-checks.md` — 자동 11/11, 실제 단계별 새로고침은 수동 체크리스트.
-- 접근성: `qa/a11y.md` — 포커스 트랩·inert·200%·고대비 구현, 스크린리더/axe는 NOT_RUN.
+- 접근성: `qa/a11y.md` — axe 8개 화면 위반 0, 포커스 트랩·inert·200%·고대비 구현. VoiceOver/TalkBack은 수동 NOT_RUN.
+- 학습 증거: `qa/ground-truth.template.json` → 실제 세션 뒤 `node tools/ground-truth-report.mjs`. 사람 증거 없으면 도구가 거부합니다.
+- 내부 절제: `qa/ground-truth-ablation.md`.
 - 에이전트: `qa/agent-evidence.md`, `qa/run-card.json`.
 - 배포: `docs/DEPLOY.md`.
+- PWA 오프라인: `qa/pwa-checks.md` — 로컬 오프라인 재로딩 PASS.
 - 교사: `docs/TEACHER_GUIDE.md`.
 
 ## 증거 정책

@@ -1,6 +1,6 @@
 // ego-browser + axe-core accessibility audit.
 // Run: ego-browser nodejs < tools/a11y-audit.ego.mjs
-// Requires a local server at http://127.0.0.1:8800 and `npm install` (axe-core).
+// Requires a local server at http://127.0.0.1:8801 and `npm install` (axe-core).
 const ROOT = '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives';
 const fs = await import('node:fs/promises');
 const axeSource = await fs.readFile(ROOT + '/node_modules/axe-core/axe.min.js', 'utf8');
@@ -30,7 +30,7 @@ async function audit(label) {
 }
 
 try {
-  await page.goto('http://127.0.0.1:8800/game/index.html?lang=ko-KR');
+  await page.goto('http://127.0.0.1:8801/game/index.html?lang=ko-KR');
   // Clear the PWA shell cache so the audit always tests the current source.
   await page.evaluate(async () => {
     const regs = await navigator.serviceWorker.getRegistrations();
@@ -40,7 +40,7 @@ try {
       await Promise.all(keys.map((key) => caches.delete(key)));
     }
   });
-  await page.goto('http://127.0.0.1:8800/game/index.html?lang=ko-KR');
+  await page.goto('http://127.0.0.1:8801/game/index.html?lang=ko-KR');
   await page.waitForFunction(() => Boolean(window.__GA__), undefined, { timeout: 10000 });
   await page.evaluate((source) => {
     const script = document.createElement('script');
@@ -139,7 +139,7 @@ try {
 
   const report = {
     generatedAt: new Date().toISOString(),
-    url: 'http://127.0.0.1:8800/game/index.html?lang=ko-KR',
+    url: 'http://127.0.0.1:8801/game/index.html?lang=ko-KR',
     axeVersion,
     standard: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'],
     states

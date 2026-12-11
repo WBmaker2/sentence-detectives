@@ -29,6 +29,12 @@
 - 오프라인 사용을 위해 PWA 매니페스트와 service worker를 넣고, 교사·보호자 가이드와 배포 문서를 작성했습니다.
 - 자동 검증 결과: `ga validate` 8/8 PASS, 규칙 33/33, 저장 11/11, 힌트 9/9, 에이전트 5/5, `i18n` PASS, `env` PASS(96 tasks), informed 전체 장 3/3.
 - 1024 가로에서는 사건 파일 280px 옆 패널과 압축된 문장 보드를 함께 보여 주고, 200% 확대에서는 세로 보드로 바꿔 판결 버튼까지 닿게 했습니다. UI 스모크로 힌트·극장·저장 이어하기·수첩 수업·2장·엔딩을 확인했습니다.
-- CI용 `node tools/ci.mjs`를 넣었고 모든 자동 단계가 통과했습니다. 배포는 `docs/DEPLOY.md`에 절차만 준비했고 실제 URL은 아직 없습니다.
+- CI용 `node tools/ci.mjs`를 넣었고 모든 자동 단계가 통과했습니다.
+- GitHub Pages에 실제로 배포했습니다. 한국어는 https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR, 영어는 https://wbmaker2.github.io/sentence-detectives/game/?lang=en 에서 열 수 있습니다. 루트 주소는 https://wbmaker2.github.io/sentence-detectives/ 입니다.
 - 교사 검수, 아이 블라인드 플레이, 독립 아트 리뷰, 요구사항 리뷰, 학습 증거는 실제로 진행하지 않았습니다. `qa/teacher-review.md`, `qa/playtest/`, `qa/art-review.md`, `qa/review.json`, `qa/ground-truth.template.json`에 NOT_RUN 상태로 남겼습니다.
-- `ga verify --only spec`은 6 built·8 not assessed, `groundTruth`는 NOT_RUN, `ga playtest` difficulty·dominance는 이번 패스에서 끝까지 실행하지 않았습니다. 실패 이유는 `qa/README.md`에 적었습니다.
+- `ga verify --only spec`은 6 built·8 not assessed, `groundTruth`는 NOT_RUN입니다. `ga playtest` difficulty·dominance는 실제로 실행해 `qa/playtest-report.md`에 결과를 남겼습니다.
+- 교사·아이·독립 리뷰를 실행할 수 있는 검증 패킷을 `qa/verification-kit/`에 만들었습니다. 여기에는 교사용 사건표, 아이 관찰지, 독립 리뷰·아트 리뷰 양식, 접근성 절차, 배포 체크리스트가 들어갑니다.
+- 한글 받침 검사를 추가해 사건 8의 ‘편지’ 받침 데이터를 바로잡았습니다. 정답 문장은 “고양이는 편지를 읽지 않았다.”가 됩니다.
+- axe-core로 8개 화면을 검사해 WCAG 위반 0을 확인했습니다. 언어 전환 버튼의 접근성 이름도 보이는 글자를 포함하도록 고쳤습니다.
+- 아트에 편집장·목격자·우체국장 실루엣을 넣고, 카드·종이·나무·도장·종 소리 변주를 보강했습니다.
+- `game/main.js`의 SVG stage/문장 보드/수업/결과 연출을 `game/stage-view.js`로 분리했습니다. 분리 후에도 `ga validate` 8/8, `i18n` PASS, 규칙 33/33, UI 스모크가 통과합니다.

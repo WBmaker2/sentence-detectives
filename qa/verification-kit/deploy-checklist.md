@@ -10,10 +10,10 @@
 
 ## 배포
 
-- 저장소:
-- Pages URL:
-- 한국어 URL: `?lang=ko-KR`
-- 영어 URL: `?lang=en`
+- 저장소: https://github.com/WBmaker2/sentence-detectives
+- Pages URL: https://wbmaker2.github.io/sentence-detectives/
+- 한국어 URL: https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR
+- 영어 URL: https://wbmaker2.github.io/sentence-detectives/game/?lang=en
 - QR: `qa/deploy-qr.png`
 
 ## 배포 후

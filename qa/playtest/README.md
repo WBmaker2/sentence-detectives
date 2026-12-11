@@ -8,6 +8,8 @@
 - 진행일: —
 - 참여 아동: —
 
+실행 패킷: `qa/verification-kit/child-session.md`
+
 ## 진행 방법
 
 1. 보호자·교사의 동의를 받습니다.

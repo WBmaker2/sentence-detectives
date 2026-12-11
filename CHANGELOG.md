@@ -11,6 +11,8 @@
 - Release scaffolding: PWA manifest + service worker, CI workflow, `docs/TEACHER_GUIDE.md`, `docs/DEPLOY.md`, QA evidence files and `production/` checkpoints.
 - Automated evidence: `ga validate` 8/8; rule checks 33/33; save 11/11; hint 9/9; agent 5/5; `i18n` PASS; `env` PASS; informed full chapter 3/3.
 - Human evidence remains pending: teacher review, child playtest, independent art review, requirements review, ground-truth learning evidence and the full difficulty/dominance sweep.
+- Deployed to GitHub Pages: https://wbmaker2.github.io/sentence-detectives/ (Korean and English links in README).
+- Added the human verification kit, Korean noun-final checks, axe-core audit (0 violations), distinct chapter-2 characters, SFX variants and the `game/stage-view.js` split.
 
 ## 1.0.0 — 2026-12-11
 

@@ -80,13 +80,19 @@
 
   function play(name) {
     if (!enabled || !init()) return;
-    if (name === 'paper') noiseBurst({ duration: 0.09, frequency: 2600, q: 0.7, volume: 0.12 });
-    else if (name === 'wood') {
-      tone({ frequency: 620, duration: 0.07, volume: 0.09, type: 'triangle', slide: -180 });
-      noiseBurst({ duration: 0.035, frequency: 1700, volume: 0.05 });
+    const variant = Math.random();
+    if (name === 'paper') {
+      noiseBurst({ duration: 0.09 + variant * 0.04, frequency: 2400 + variant * 500, q: 0.7, volume: 0.11 });
+    } else if (name === 'wood') {
+      tone({ frequency: 590 + variant * 70, duration: 0.07, volume: 0.09, type: 'triangle', slide: -180 });
+      noiseBurst({ duration: 0.035, frequency: 1600 + variant * 250, volume: 0.05 });
     } else if (name === 'place') {
-      tone({ frequency: 420, duration: 0.08, volume: 0.1, type: 'triangle', slide: -90 });
-      noiseBurst({ duration: 0.05, frequency: 2100, volume: 0.08 });
+      tone({ frequency: 400 + variant * 55, duration: 0.08, volume: 0.1, type: 'triangle', slide: -90 });
+      noiseBurst({ duration: 0.05, frequency: 2000 + variant * 300, volume: 0.08 });
+      if (variant > 0.66) tone({ frequency: 760, duration: 0.06, volume: 0.035, when: 0.03 });
+    } else if (name === 'bell') {
+      tone({ frequency: 1180, duration: 0.7, volume: 0.045 });
+      tone({ frequency: 1760, duration: 0.6, volume: 0.03, when: 0.03 });
     } else if (name === 'stamp') {
       tone({ frequency: 150, duration: 0.22, volume: 0.16, type: 'sine', slide: -70 });
       noiseBurst({ duration: 0.08, frequency: 700, volume: 0.12, type: 'lowpass' });

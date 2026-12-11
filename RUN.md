@@ -1,5 +1,10 @@
 # RUN — 문장 탐정단
 
+## Public build
+
+- https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR
+- https://wbmaker2.github.io/sentence-detectives/game/?lang=en
+
 ## Start
 
 From the project folder:

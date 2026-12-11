@@ -2525,7 +2525,9 @@
         rewards: [],
         retractions: 0,
         strict: false,
-        harness: false,
+        // Harness losses default on in the headless rules. The browser turns
+        // them off for a normal player and keeps them on for an automated page.
+        harness: true,
         stepLimit: 380,
         maxAttempts: 3,
         askAllowed: true,

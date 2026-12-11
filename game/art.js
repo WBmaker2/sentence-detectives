@@ -360,6 +360,34 @@
     </g>`;
   }
 
+  function editor(x, y, opts = {}) {
+    const scale = opts.scale || 1;
+    return shopkeeper(x, y, opts) + `<g transform="translate(${x} ${y}) scale(${scale})">
+      <path d="M19 -160 L35 -190" stroke="${C.ink}" stroke-width="4" stroke-linecap="round"/>
+      <path d="M32 -184 L39 -194 L43 -187 Z" fill="${C.mustard}" stroke="${C.ink}" stroke-width="2"/>
+      <path d="M-18 -66 Q-8 -70 2 -64 Q12 -58 4 -50 Q-6 -44 -16 -50 Z" fill="${C.ink}" opacity="0.35"/>
+      <rect x="-24" y="-58" width="16" height="10" rx="2" fill="${C.paper4}" stroke="${C.ink}" stroke-width="1.6"/>
+    </g>`;
+  }
+
+  function postman(x, y, opts = {}) {
+    const scale = opts.scale || 1;
+    return shopkeeper(x, y, opts) + `<g transform="translate(${x} ${y}) scale(${scale})">
+      <path d="M-34 -176 Q-32 -206 0 -206 Q32 -206 34 -176 Q18 -184 0 -184 Q-18 -184 -34 -176 Z" fill="${C.teal}" stroke="${C.ink}" stroke-width="3"/>
+      <path d="M-42 -178 L42 -178" stroke="${C.ink}" stroke-width="3" stroke-linecap="round"/>
+      <rect x="26" y="-54" width="40" height="34" rx="5" fill="${C.teal2}" stroke="${C.ink}" stroke-width="2.6"/>
+      <path d="M34 -42 L58 -42 M34 -32 L54 -32" stroke="${C.ink}" stroke-width="1.6" opacity="0.5"/>
+    </g>`;
+  }
+
+  function witness(x, y, opts = {}) {
+    const scale = opts.scale || 1;
+    return teacher(x, y, opts) + `<g transform="translate(${x} ${y}) scale(${scale})">
+      <path d="M32 -18 Q48 -10 52 12 Q40 26 24 18 Z" fill="${C.mustard2}" stroke="${C.ink}" stroke-width="2.6"/>
+      <path d="M38 0 Q44 8 40 18" fill="none" stroke="${C.ink}" stroke-width="2" opacity="0.5"/>
+    </g>`;
+  }
+
   function oldTree(x, y, s = 1) {
     return `<g transform="translate(${x} ${y}) scale(${s})" stroke="${C.ink}" stroke-width="3" stroke-linejoin="round">
       ${shadow(0, 2, 70, 12, 0.2)}
@@ -668,7 +696,7 @@
       ${feather(1120, 610, 0.95, 16)}
       ${cat(820, 566, { scale: 0.92, pose: 'sit' })}
       ${magpie(1180, 250, { scale: 0.86, pose: 'perch' })}
-      ${shopkeeper(300, 530, { scale: 0.94 })}
+      ${editor(300, 530, { scale: 0.94 })}
       ${hana(230, 620, { scale: 0.92 })}
     </g>`;
   }
@@ -696,7 +724,7 @@
       </g>
       ${minjun(740, 570, { scale: 1.0 })}
       ${seoyeon(930, 570, { scale: 1.0 })}
-      ${teacher(320, 540, { scale: 0.95 })}
+      ${witness(320, 540, { scale: 0.95 })}
       ${hana(230, 625, { scale: 0.92 })}
       ${magpie(1400, 250, { scale: 0.7, pose: 'perch' })}
       ${rain(80, 80, 1440, 380, 22, 0.18)}
@@ -740,7 +768,7 @@
       </g>
       ${cat(850, 566, { scale: 0.9, pose: 'sit' })}
       ${magpie(760, 500, { scale: 0.82, pose: 'perch' })}
-      ${shopkeeper(310, 530, { scale: 0.93 })}
+      ${postman(310, 530, { scale: 0.93 })}
       ${hana(230, 625, { scale: 0.92 })}
       ${stampIcon(1400, 300, 0.8)}
     </g>`;
@@ -1193,6 +1221,9 @@
     lost,
     hana,
     cat,
+    editor,
+    postman,
+    witness,
     magpie,
     townBase,
     rain

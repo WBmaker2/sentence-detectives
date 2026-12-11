@@ -94,12 +94,15 @@ writeFileSync(join(OUT, 'README.md'), `# 검증 패킷 — 문장 탐정단
 
 이 폴더는 **사람이 실제 검증을 실행할 수 있게** 만든 준비물입니다. 검증 결과는 포함하지 않습니다.
 
+현재 배포: https://wbmaker2.github.io/sentence-detectives/
+
 ## 순서
 
 1. \`teacher-packet.md\` — 현직 국어 교사가 8개 사건을 검수하고 \`qa/teacher-review.md\`에 서명합니다.
 2. \`child-session.md\` — 보호자 동의 후 아이 3~5명을 관찰하고 \`qa/playtest/YYYY-MM-DD.md\`에 기록합니다.
 3. \`independent-review.md\` — 빌더와 분리된 세션에서 \`requirements.json\` R1~R14를 판정합니다.
 4. \`art-review-packet.md\` — 별도 아트 리뷰어가 \`design/art-bible.md\`와 화면을 비교합니다.
+5. \`checkpoint-request.md\` — 대표가 스타일 체크포인트에서 승인/수정을 결정합니다.
 5. \`a11y-session.md\` — VoiceOver/TalkBack 200% 확대를 사람이 확인합니다.
 6. \`deploy-checklist.md\` — 실제 URL과 기기를 확인합니다.
 
@@ -304,10 +307,10 @@ writeFileSync(join(OUT, 'deploy-checklist.md'), `# 배포 체크리스트
 
 ## 배포
 
-- 저장소:
-- Pages URL:
-- 한국어 URL: \`?lang=ko-KR\`
-- 영어 URL: \`?lang=en\`
+- 저장소: https://github.com/WBmaker2/sentence-detectives
+- Pages URL: https://wbmaker2.github.io/sentence-detectives/
+- 한국어 URL: https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR
+- 영어 URL: https://wbmaker2.github.io/sentence-detectives/game/?lang=en
 - QR: \`qa/deploy-qr.png\`
 
 ## 배포 후
@@ -359,8 +362,9 @@ writeFileSync(join(OUT, 'status.json'), JSON.stringify({
   artReview: 'NOT_RUN',
   a11yManual: 'NOT_RUN',
   groundTruth: 'NOT_RUN',
-  playtest: 'NOT_RUN',
-  deployment: 'PENDING',
+  playtest: 'FAIL (difficulty) — see qa/playtest-report.md',
+  deployment: 'DEPLOYED',
+  deploymentUrl: 'https://wbmaker2.github.io/sentence-detectives/',
   note: 'Generated packets only. No human verdict is included.'
 }, null, 2) + '\n');
 

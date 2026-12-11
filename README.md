@@ -2,6 +2,13 @@
 
 조사가 사라진 말랑 마을에서, 장면의 단서를 읽고 올바른 조사·어미 카드를 놓아 문장을 복원하는 종이 인형극 추리 게임입니다. 대상은 초등 3~4학년, 한 판은 10~14분입니다.
 
+## 플레이
+
+- 한국어: https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR
+- English: https://wbmaker2.github.io/sentence-detectives/game/?lang=en
+- 시작 페이지: https://wbmaker2.github.io/sentence-detectives/
+- QR: `qa/deploy-qr.png`
+
 ## 실행
 
 ```sh
@@ -22,7 +29,8 @@ python3 -m http.server 8765
 - 배포: `docs/DEPLOY.md`
 - 실행·조작: `RUN.md`
 - 업데이트 내역: `docs/UPDATELOG.md` · `CHANGELOG.md`
-- QA: `qa/README.md`, `qa/rule-checks.md`, `qa/save-checks.md`, `qa/a11y.md`
+- QA: `qa/README.md`, `qa/rule-checks.md`, `qa/save-checks.md`, `qa/a11y.md`, `qa/playtest-report.md`
+- 검증 패킷: `qa/verification-kit/`
 - 에이전트 환경: `env-card.md`, `qa/agent-evidence.md`
 
 ## 이번 빌드에 들어간 것
@@ -53,7 +61,7 @@ ga verify . --only env
 ga arena . --policies agents/informed.mjs --n 3 --split heldout
 ```
 
-현재 자동 결과: `ga validate` 8/8, 규칙 33/33, 저장 10/10, 힌트 9/9, 에이전트 5/5, `i18n` PASS, `env` PASS(96 tasks), informed 3/3. 사람 검증(교사·아이·아트·요구사항)과 `groundTruth`는 아직 NOT_RUN이며 `qa/README.md`에 그대로 적었습니다.
+현재 자동 결과: `ga validate` 8/8, 규칙 33/33, 한글 10/10, 저장 11/11, 힌트 9/9, 에이전트 5/5, axe 0 violations, `i18n` PASS, `env` PASS(96 tasks), informed 3/3. 사람 검증(교사·아이·아트·요구사항)과 `groundTruth`는 아직 NOT_RUN이며 `qa/README.md`에 그대로 적었습니다.
 
 ## 라이선스와 자산
 

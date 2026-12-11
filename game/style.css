@@ -718,3 +718,6 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .app.compact .p-actions { margin-top: 6px; }
 .app.compact .p-actions .paper-button { min-height: 48px; font-size: 17px; }
 .app.compact .portrait-board > .portrait-paper > .p-board-hint:last-child { display: none; }
+
+/* Three-frame finale cases use the HTML board for readable wrapping. */
+.app.compact.complex .main { grid-template-rows: minmax(0, 0.48fr) minmax(0, 0.52fr); }

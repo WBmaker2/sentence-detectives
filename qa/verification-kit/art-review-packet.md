@@ -19,10 +19,10 @@
 - `qa/ui/view-1920x1080.png`
 - `qa/ui/view-640x400-zoom.png`
 - `qa/ui/view-768x1024.png`
-- `qa/art/r04/s1001-t000-desktop.jpg` — title, rainy town and shop sign
-- `qa/art/r04/s1001-t010-desktop.jpg` — case 1 stage and case file
-- `qa/art/r04/s1001-t030-desktop.jpg` — case 2 sentence board and clue drawer
-- `qa/art/r04/s1001-t327-desktop.jpg` — chapter 2 ending from the same run
+- `qa/art/r07/s1001-t000-desktop.jpg` — title, rainy town and shop sign
+- `qa/art/r07/s1001-t010-desktop.jpg` — case 1 stage and case file
+- `qa/art/r07/s1001-t030-desktop.jpg` — case 2 sentence board and clue drawer
+- `qa/art/r07/s1001-t327-desktop.jpg` — chapter 2 ending from the same run
 
 ## 판정
 

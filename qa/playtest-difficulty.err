@@ -1,3 +1,3 @@
 [ga] difficulty started
 [ga] browser started: chromium
-[ga] difficulty FAIL in 60881 ms: measured difficulty does not follow the plan (ρ = 0.00 < 0.66 for 6 beats)
+[ga] difficulty FAIL in 59435 ms: only 2 beats were reached often enough to measure (≥ 10 entries each); the first beat loses 44% of careless games (survival must be ≥ 85%)

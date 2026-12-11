@@ -1,5 +1,13 @@
 {
   "devDependencies": {
     "axe-core": "^4.14.1"
+  },
+  "name": "sentence-detectives",
+  "version": "1.1.0",
+  "private": true,
+  "description": "문장 탐정단 — 초등 3~4학년 조사·문장 추리 게임",
+  "scripts": {
+    "verify": "node tools/ci.mjs",
+    "prepare-review": "node tools/prepare-verification.mjs"
   }
 }

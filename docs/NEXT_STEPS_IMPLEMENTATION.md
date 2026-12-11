@@ -35,14 +35,14 @@
 
 | 영역 | 산출물 | 우선순위 | 상태 |
 |---|---|---|---|
-| A. 검증 패킷 | `qa/verification-kit/*` | P0 | 예정 |
-| B. playtest 실행 | `qa/playtest-report.md` | P0 | 예정 |
-| C. 학습 증거 수집 도구 | `qa/ground-truth.template.json`, `qa/ground-truth-ablation.md` | P1 | 예정 |
-| D. 배포 | GitHub Pages URL, `.nojekyll`, root redirect | P1 | 예정 |
-| E. 접근성 | `qa/a11y-axe.json`, `qa/a11y.md` 갱신 | P1 | 예정 |
-| F. 아트·오디오 | 새 캐릭터·SFX 변주 | P2 | 예정 |
-| G. 코드 분리 | `game/stage-view.js` | P2 | 예정 |
-| H. 문서·기록 | UPDATELOG, CHANGELOG, README, RUN | P0 | 예정 |
+| A. 검증 패킷 | `qa/verification-kit/*` | P0 | 완료 |
+| B. playtest 실행 | `qa/playtest-report.md` | P0 | difficulty FAIL, dominance 기록 중 |
+| C. 학습 증거 수집 도구 | `qa/ground-truth.template.json`, `qa/ground-truth-ablation.md` | P1 | 도구·절제 완료, 사람 기록 대기 |
+| D. 배포 | GitHub Pages URL, `.nojekyll`, root redirect | P1 | 완료 — https://wbmaker2.github.io/sentence-detectives/ |
+| E. 접근성 | `qa/a11y-axe.json`, `qa/a11y.md` 갱신 | P1 | axe 0 violations, 수동 대기 |
+| F. 아트·오디오 | 새 캐릭터·SFX 변주 | P2 | 완료 |
+| G. 코드 분리 | `game/stage-view.js` | P2 | 완료 (293줄 분리) |
+| H. 문서·기록 | UPDATELOG, CHANGELOG, README, RUN | P0 | 갱신 중 |
 
 ---
 
@@ -137,13 +137,27 @@ ga playtest . --json --only dominance --policy-concurrency 4
 
 ## 9. 완료 기준
 
-- [ ] 검증 패킷 6종 생성
+- [x] 검증 패킷 9종 생성
 - [ ] playtest 실행 결과 기록 (PASS 또는 NOT_RUN/FAIL 사유)
-- [ ] ground-truth 수집 도구 + 절제 결과
-- [ ] 실제 배포 URL 확인
-- [ ] axe 결과 + critical/serious 수정
-- [ ] 아트·오디오 개선
-- [ ] stage-view 분리 후 모든 green 게이트 유지
-- [ ] UPDATELOG·CHANGELOG 갱신
+- [x] ground-truth 수집 도구 + 절제 결과
+- [x] 실제 배포 URL 확인 — https://wbmaker2.github.io/sentence-detectives/
+- [x] axe 결과 + critical/serious 수정 — 0 violations
+- [x] 아트·오디오 개선
+- [x] stage-view 분리 후 모든 green 게이트 유지
+- [x] UPDATELOG·CHANGELOG 갱신
 
 사람 검증(교사·아이·독립 리뷰)은 이 문서의 완료 기준이 아니라, **패킷이 준비되고 실제 기록이 들어오면** 완료된다.
+
+---
+
+## 10. 구현 기록 (2026-12-11)
+
+- 검증 패킷: `qa/verification-kit/` 9개 문서. 교사·아이·독립 리뷰·아트·스타일·접근성·배포·playtest 런북을 포함합니다.
+- 사건 데이터 검사: `qa/korean-checks.mjs` 추가. 사건 8의 ‘편지’ 받침 오류를 발견해 `편의`가 아니라 `편지를`로 바로잡았습니다.
+- 접근성: axe-core 4.14.1, 8개 화면, WCAG 2.0/2.1 A·AA 위반 0 (`qa/a11y-axe.json`). 언어 버튼의 접근성 이름도 보이는 글자를 포함하도록 수정했습니다.
+- 배포: GitHub Pages https://wbmaker2.github.io/sentence-detectives/ (루트 리다이렉트 + `game/`).
+- 아트: 편집장·목격자·우체국장 실루엣, 카드·종이·나무·도장·종 SFX 변주.
+- 코드 분리: `game/stage-view.js` (293줄)로 SVG stage·문장 보드·수업·결과 연출을 분리. `main.js`는 상태·이벤트·조립을 담당합니다.
+- 학습 증거: `tools/ground-truth-report.mjs`는 실제 사람 증거가 없으면 `qa/ground-truth.json`을 쓰지 않습니다. 내부 절제는 `qa/ground-truth-ablation.md`에 실제 수치로 기록했습니다.
+- playtest: difficulty는 FAIL, dominance는 실행 결과를 `qa/playtest-report.md`에 기록합니다.
+- 남은 사람 검증: 교사 검수, 아이 블라인드 플레이, 독립 요구사항·아트 리뷰, VoiceOver/TalkBack, 실제 기기 확인.

@@ -1,10 +1,10 @@
 {
   "version": 1,
   "game": "sentence-detectives",
-  "gameVersion": "1.0.0",
-  "at": "2026-12-11T02:55:00.182Z",
+  "gameVersion": "1.1.0",
+  "at": "2026-12-11T05:22:31.836Z",
   "scope": "subset",
-  "status": "NOT_RUN",
+  "status": "FAIL",
   "suites": {
     "groundTruth": {
       "status": "NOT_RUN",
@@ -76,12 +76,18 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5",
+  "buildDigest": "sha256:6eac229c241141ba0e3e13b55c115dd0275c60b3f4fa60bf6224b3b8ae329677",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:fa7fe0e8d5542014c41d472cb7db3e41fd30c3c4ab071f87892a929915a0aca5"
+    "buildDigest": "sha256:b383bed53c0297a981cf3477506a788765693cd03193ca3e8848f12195cbc2de"
   },
+  "changedFiles": [
+    "game/main.js",
+    "game/rules.js"
+  ],
+  "infrastructureError": "playable build changed during verification: game/main.js, game/rules.js",
+  "initialBuildDigest": "sha256:b383bed53c0297a981cf3477506a788765693cd03193ca3e8848f12195cbc2de",
   "reportFile": "qa/subsets/groundTruth/verification.json",
   "savedFullReport": null
 }

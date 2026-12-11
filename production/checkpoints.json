@@ -9,7 +9,8 @@
       "status": "pending",
       "evidence": "production/evidence/target-set.json",
       "ownerWords": null,
-      "decidedAt": null
+      "decidedAt": null,
+      "requestPacket": "qa/verification-kit/checkpoint-request.md"
     },
     {
       "id": "greybox-01",
@@ -17,7 +18,10 @@
       "status": "pending",
       "evidence": "qa/shots/path.json",
       "ownerWords": null,
-      "decidedAt": null
+      "decidedAt": null,
+      "requestPacket": "qa/verification-kit/checkpoint-request.md"
     }
-  ]
+  ],
+  "requestedAt": "2026-12-11",
+  "requestPacket": "qa/verification-kit/checkpoint-request.md"
 }

@@ -25,6 +25,8 @@
 
 자세한 자동 결과와 남은 NOT_RUN은 `qa/README.md`에 있습니다. 사람 검증 결과를 지어내지 않았습니다.
 
+다음 단계의 실행 계획과 결과는 `docs/NEXT_STEPS_IMPLEMENTATION.md`, 검증 패킷은 `qa/verification-kit/`에 있습니다.
+
 ---
 
 ## 0. 이 문서의 상태

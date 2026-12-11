@@ -6,6 +6,7 @@
 | 리뷰 라운드 | — |
 | 리뷰어 | (빌더와 다른 사람) |
 | 비교 자료 | `design/art-bible.md`, `design/palette.json` |
+| 실행 패킷 | `qa/verification-kit/art-review-packet.md`, `checkpoint-request.md` |
 
 > 빌더가 자기 아트를 승인하지 않습니다. 실제 리뷰어가 화면을 보고 판정한 뒤 이 파일을 채웁니다.
 

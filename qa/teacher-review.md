@@ -6,6 +6,7 @@
 | 검토일 | (실제 검수일을 적습니다) |
 | 검토자 | (이름·소속·역할) |
 | 검토 대상 | 1장 사건 1~5, 2장 사건 6~8, `design/knowledge.json` |
+| 실행 패킷 | `qa/verification-kit/teacher-packet.md` |
 
 > 이 파일은 검수 결과를 대신 채우는 용도가 아닙니다. 실제 교사가 확인한 뒤 이름·날짜·발언과 함께 적습니다. 검수 전에는 “교사 검수 완료”라고 표시하지 않습니다.
 
@@ -57,5 +58,6 @@
 
 - `node tools/build-cases.mjs --check` — 사건 JSON과 런타임 일치
 - `node qa/rule-checks.mjs` — 규칙 33/33
+- `node qa/korean-checks.mjs` — 한글 받침·이형태 10/10
 - `ga validate .` — 8/8
 - `ga verify . --only i18n` — PASS
