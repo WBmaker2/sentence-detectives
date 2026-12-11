@@ -1,5 +1,5 @@
 // Offline app shell. Bump CACHE_VERSION when any shell file changes.
-const CACHE_VERSION = 'sd-v1';
+const CACHE_VERSION = 'sd-v2';
 const SHELL = [
   './',
   './index.html',

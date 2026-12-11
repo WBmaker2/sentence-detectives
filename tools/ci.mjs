@@ -5,6 +5,7 @@ import { spawnSync } from 'node:child_process';
 const steps = [
   ['node', ['tools/build-cases.mjs', '--check']],
   ['node', ['qa/rule-checks.mjs']],
+  ['node', ['qa/korean-checks.mjs']],
   ['node', ['qa/save-checks.mjs']],
   ['node', ['qa/hint-checks.mjs']],
   ['node', ['qa/agent-checks.mjs']],

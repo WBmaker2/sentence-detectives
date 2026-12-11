@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "game": "sentence-detectives",
+ "gameVersion": "1.1.0",
+ "at": "2026-12-11T05:10:44.139Z",
+ "status": "FAIL",
+ "suites": {
+  "difficulty": {
+   "status": "FAIL",
+   "summary": "measured difficulty does not follow the plan (ρ = 0.00 < 0.66 for 6 beats)",
+   "details": {
+    "rho": 0,
+    "need": 0.66,
+    "rows": [
+     {
+      "id": "case-01-fish",
+      "kind": "teach",
+      "intended": 1,
+      "entered": 18,
+      "measured": 0
+     },
+     {
+      "id": "case-02-umbrella",
+      "kind": "practise",
+      "intended": 2,
+      "entered": 13,
+      "measured": 0
+     },
+     {
+      "id": "case-03-picnic",
+      "kind": "practise",
+      "intended": 3,
+      "entered": 10,
+      "measured": 0
+     },
+     {
+      "id": "case-04-promise",
+      "kind": "practise",
+      "intended": 4,
+      "entered": 20,
+      "measured": 0
+     },
+     {
+      "id": "teach-k6",
+      "kind": "teach",
+      "intended": 2,
+      "entered": 10,
+      "measured": 0
+     },
+     {
+      "id": "case-05-library",
+      "kind": "test",
+      "intended": 5,
+      "entered": 10,
+      "measured": 0
+     },
+     {
+      "id": "case-06-newspaper",
+      "kind": "practise",
+      "intended": 3,
+      "entered": 7,
+      "measured": 0
+     },
+     {
+      "id": "case-07-call",
+      "kind": "practise",
+      "intended": 4,
+      "entered": 6,
+      "measured": 0
+     },
+     {
+      "id": "case-08-letter",
+      "kind": "test",
+      "intended": 5,
+      "entered": 5,
+      "measured": 0
+     }
+    ],
+    "problems": [
+     "measured difficulty does not follow the plan (ρ = 0.00 < 0.66 for 6 beats)"
+    ]
+   }
+  }
+ }
+}

@@ -1377,7 +1377,7 @@
         "letter": {
           "ko": "편지",
           "key": "noun.letter",
-          "final": "consonant"
+          "final": "vowel"
         },
         "rain": {
           "ko": "비",

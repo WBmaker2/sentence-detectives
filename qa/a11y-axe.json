@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-11T05:11:12.442Z",
+  "url": "http://127.0.0.1:8800/game/index.html?lang=ko-KR",
+  "axeVersion": "4.14.1",
+  "standard": [
+    "wcag2a",
+    "wcag2aa",
+    "wcag21a",
+    "wcag21aa"
+  ],
+  "states": [
+    {
+      "state": "title",
+      "violations": [],
+      "passes": 16,
+      "incomplete": 2
+    },
+    {
+      "state": "sign",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 2
+    },
+    {
+      "state": "investigate",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 2
+    },
+    {
+      "state": "gallery",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 2
+    },
+    {
+      "state": "notebook-hint",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 2
+    },
+    {
+      "state": "lesson",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 2
+    },
+    {
+      "state": "map-chapter2",
+      "violations": [],
+      "passes": 20,
+      "incomplete": 2
+    },
+    {
+      "state": "ending",
+      "violations": [],
+      "passes": 19,
+      "incomplete": 2
+    }
+  ]
+}

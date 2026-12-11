@@ -290,7 +290,7 @@
     refs.titleSaveNote.hidden = !note;
     refs.titleSaveNote.textContent = note;
     refs.titleLang.textContent = lang() === 'ko-KR' ? 'English' : '한국어';
-    refs.titleLang.setAttribute('aria-label', t('aria.language'));
+    refs.titleLang.setAttribute('aria-label', t('aria.language') + ' · ' + refs.titleLang.textContent);
     refs.titleSound.textContent = '♪';
     refs.titleSound.classList.toggle('muted', !settings.sound);
     refs.titleSound.setAttribute('aria-pressed', String(settings.sound));
@@ -635,7 +635,7 @@
       return `<i class="${done ? 'done' : next ? 'next' : ''}" aria-hidden="true"></i>`;
     }).join('');
     refs.langBtn.textContent = lang() === 'ko-KR' ? 'EN' : '한';
-    refs.langBtn.setAttribute('aria-label', t('aria.language'));
+    refs.langBtn.setAttribute('aria-label', t('aria.language') + ' · ' + refs.langBtn.textContent);
     updateSoundButtons();
   }
 

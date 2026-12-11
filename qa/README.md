@@ -8,6 +8,7 @@
 |---|---|---|
 | 사건 JSON ↔ 런타임 | `node tools/build-cases.mjs --check` | ✓ 8개 사건 일치 |
 | 규칙 K1–K6·이형태·1·2장 | `node qa/rule-checks.mjs` | ✓ 33/33 |
+| 한글 받침·이형태 데이터 | `node qa/korean-checks.mjs` | ✓ 10/10 |
 | save v2·마이그레이션 | `node qa/save-checks.mjs` | ✓ 11/11 |
 | 힌트 정답 누출 | `node qa/hint-checks.mjs` | ✓ 9/9 |
 | 에이전트 task·보상 | `node qa/agent-checks.mjs` | ✓ 5/5 |
