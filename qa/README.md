@@ -50,7 +50,7 @@
 | `ga verify --only spec` | 6 built, 8 not assessed | 상태 요구사항 6개는 built. 시각·플레이 8개는 빌더와 분리된 리뷰어 verdict가 없습니다. |
 | `ga verify --only groundTruth` | NOT_RUN | 소유자 5회차 플레이·전이 증거가 없습니다. 내부 절제는 informed 0.9, misconception 0으로 `qa/ground-truth-ablation.md`에 기록했습니다. |
 | `ga playtest` difficulty | **FAIL** | rho −0.66 < 0.66, 6 beats 측정. 2장이 1장보다 쉽게 측정됨. 첫 beat 생존율은 89%로 기준 통과. 실제 출력은 `qa/playtest-report.md`. |
-| `ga playtest` dominance | **NOT_RUN (partial)** | 20분 동안 mono sweep가 끝나지 않아 중단. partial JSON 없음. `qa/playtest-report.md`. |
+| `ga playtest` dominance | **NOT_RUN (partial)** | 약 24분 동안 `mono:select-relation` 3/40 episodes만 완료되어 중단. partial JSON은 `qa/playtest-dominance.json`. |
 
 ## 사람 검증 (실제로 해야 함)
 

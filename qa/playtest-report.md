@@ -52,8 +52,17 @@ measured difficulty does not follow the plan (ρ = -0.66 < 0.66 for 6 beats);
 상태: **NOT_RUN (partial)**
 
 - `ga playtest . --json --only dominance --policy-concurrency 4`를 실행했습니다.
-- 20분이 지나도 mono sweep가 끝나지 않아 중단했습니다. partial JSON은 0 bytes로 남아 유효한 결과가 없습니다.
-- “dominant strategy 없음”이라고 주장하지 않습니다. 완료된 sweep이 없기 때문입니다.
+- 약 24분 동안 `mono:select-relation` 3/40 episodes만 완료되어 중단했습니다.
+- 중단 시점의 실제 요약:
+
+```text
+mono:select-relation: 3/40 episodes completed
+(seed 3003: page.evaluate: Target page, context or browser has been closed)
+```
+
+- 마지막 오류는 게임 규칙 오류가 아니라 **측정 중단을 위해 브라우저를 닫은 결과**입니다.
+- 완료된 sweep이 아니므로 “dominant strategy 없음”이라고 주장하지 않습니다.
+- partial JSON은 `qa/playtest-dominance.json`에 남겼습니다.
 
 ## 해석 금지
 

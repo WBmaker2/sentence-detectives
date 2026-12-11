@@ -1,0 +1,249 @@
+{
+ "version": 1,
+ "game": "sentence-detectives",
+ "gameVersion": "1.1.0",
+ "at": "2026-12-11T06:01:58.439Z",
+ "status": "NOT_RUN",
+ "suites": {
+  "dominance": {
+   "status": "NOT_RUN",
+   "summary": "mono:select-relation: 3/40 episodes completed (seed 3003: page.evaluate: Target page, context or browser has been closed)",
+   "details": {
+    "corpus": [
+     {
+      "key": "mono:select-relation",
+      "policy": "mono",
+      "requested": 40,
+      "completed": 3,
+      "seed0": 3000,
+      "errors": [
+       {
+        "seed": 3003,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3004,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3005,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3006,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3007,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3008,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3009,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3010,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3011,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3012,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3013,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3014,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3015,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3016,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3017,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3018,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3019,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3020,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3021,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3022,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3023,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3024,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3025,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3026,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3027,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3028,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3029,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3030,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3031,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3032,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3033,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3034,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3035,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3036,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3037,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3038,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       },
+       {
+        "seed": 3039,
+        "error": "page.evaluate: Target page, context or browser has been closed",
+        "pageErrors": [],
+        "url": "http://127.0.0.1:55368/game/index.html?seed=3000&fast=1"
+       }
+      ],
+      "invalid": []
+     }
+    ]
+   }
+  }
+ }
+}

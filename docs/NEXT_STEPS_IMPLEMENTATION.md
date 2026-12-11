@@ -36,7 +36,7 @@
 | 영역 | 산출물 | 우선순위 | 상태 |
 |---|---|---|---|
 | A. 검증 패킷 | `qa/verification-kit/*` | P0 | 완료 |
-| B. playtest 실행 | `qa/playtest-report.md` | P0 | difficulty FAIL, dominance NOT_RUN (20분 중단) |
+| B. playtest 실행 | `qa/playtest-report.md` | P0 | difficulty FAIL, dominance NOT_RUN (3/40, 24분 중단) |
 | C. 학습 증거 수집 도구 | `qa/ground-truth.template.json`, `qa/ground-truth-ablation.md` | P1 | 도구·절제 완료, 사람 기록 대기 |
 | D. 배포 | GitHub Pages URL, `.nojekyll`, root redirect | P1 | 완료 — https://wbmaker2.github.io/sentence-detectives/ |
 | E. 접근성 | `qa/a11y-axe.json`, `qa/a11y.md` 갱신 | P1 | axe 0 violations, 수동 대기 |

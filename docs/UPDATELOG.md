@@ -36,7 +36,7 @@
 - 교사·아이·독립 리뷰를 실행할 수 있는 검증 패킷을 `qa/verification-kit/`에 만들었습니다. 여기에는 교사용 사건표, 아이 관찰지, 독립 리뷰·아트 리뷰 양식, 접근성 절차, 배포 체크리스트가 들어갑니다.
 - `ga session review`·`ga session art-review`로 독립 리뷰 세션 티켓을 준비했습니다. 실제 verdict는 리뷰어가 작성해야 하며, 아직 `qa/review.json`에 없습니다.
 - `ga playtest` difficulty를 실제로 실행했습니다. 결과는 FAIL(ρ −0.66)이며, 첫 beat 생존율 89%와 2장이 1장보다 쉽게 측정된 이유를 `qa/playtest-report.md`에 기록했습니다.
-- dominance mono sweep는 20분이 지나도 끝나지 않아 중단했고, 유효한 partial 결과가 없어 NOT_RUN으로 기록했습니다. “dominant strategy 없음”이라고 주장하지 않습니다.
+- dominance mono sweep는 약 24분 동안 `mono:select-relation` 3/40 episodes만 완료되어 중단했습니다. partial JSON을 `qa/playtest-dominance.json`에 남겼고, “dominant strategy 없음”이라고 주장하지 않습니다.
 - 한글 받침 검사를 추가해 사건 8의 ‘편지’ 받침 데이터를 바로잡았습니다. 정답 문장은 “고양이는 편지를 읽지 않았다.”가 됩니다.
 - axe-core로 8개 화면을 검사해 WCAG 위반 0을 확인했습니다. 언어 전환 버튼의 접근성 이름도 보이는 글자를 포함하도록 고쳤습니다.
 - 아트에 편집장·목격자·우체국장 실루엣을 넣고, 카드·종이·나무·도장·종 소리 변주를 보강했습니다.
