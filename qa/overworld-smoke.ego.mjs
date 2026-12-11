@@ -172,7 +172,8 @@ try {
   await page.waitForTimeout(300);
   await page.click('#lang-btn');
   await page.waitForFunction(() => document.documentElement.lang === 'en' && window.SDOverworld.debug().open, undefined, { timeout: 15000 });
-  await page.waitForTimeout(500);
+  await page.waitForFunction(() => (document.getElementById('town-chapter')?.textContent || '').includes('Chapter 2'), undefined, { timeout: 12000 });
+  await page.waitForTimeout(200);
   const englishTown = await page.evaluate(() => ({
     chapter: document.getElementById('town-chapter').textContent,
     hint: document.getElementById('town-hint').textContent,

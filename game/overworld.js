@@ -282,11 +282,13 @@
     const nearestKey = nearestNow
       ? nearestNow.kind + ':' + (nearestNow.kind === 'ambient' ? nearestNow.npc.kind : nearestNow.loc.caseId) + ':' + (nearestNow.target || '')
       : '';
-    const sig = [state.chapter, state.activeId, state.lessonGate ? 1 : 0, nearestKey, state.dialogue ? 1 : 0].join('|');
+    // Include a translated string so a late locale load refreshes the HUD.
+    const chapterText = state.t(state.chapter === 2 ? 'town.chapter2' : 'town.chapter1');
+    const sig = [chapterText, state.activeId, state.lessonGate ? 1 : 0, nearestKey, state.dialogue ? 1 : 0].join('|');
     if (sig === state.hudSig) return;
     state.hudSig = sig;
     const active = state.casesById[state.activeId];
-    refs.chapter.textContent = state.t(state.chapter === 2 ? 'town.chapter2' : 'town.chapter1');
+    refs.chapter.textContent = chapterText;
     refs.objective.textContent = state.lessonGate
       ? state.t('lesson.title')
       : active
