@@ -25,7 +25,7 @@
 | 스타일 팩 | `ga art-check . --only style` | ✓ PASS (프로젝트 아트) |
 | 시각 캡처 | `ga art-shots . --round 7` | ✓ `qa/art/r07/`, 텍스트 겹침 0 |
 | 전체 CI | `node tools/ci.mjs` | ✓ 모든 자동 단계 통과 |
-| PWA 오프라인 | `ego-browser` 오프라인 재로딩 | ✓ `qa/pwa-checks.md` |
+| PWA 오프라인 | `ego-browser` 오프라인 재로딩 | ✓ 로컬·배포 1.2.0 (`sd-v7`, `qa/pwa-checks.md`) |
 | UI 스모크 (1.1.0 기준) | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) — 1.2.0은 오버월드 스모크로 재확인 |
 | 오버월드 스모크 | `ego-browser nodejs < qa/overworld-smoke.ego.mjs` | ✓ 이동·대화·수첩 수업 관문·사건 입장·2장 마을·영어 (`qa/overworld-smoke.json`) |
 

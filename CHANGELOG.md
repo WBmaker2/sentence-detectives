@@ -8,7 +8,7 @@
 - Town is view-only: `game/rules.js`, saves, rules and the agent environment are unchanged. Chapter 1 and chapter 2 towns have separate maps; case 5 reuses the library at night.
 - Added `game/overworld.js`, town i18n keys, responsive town layout, footstep/bell audio, reduced-motion alternatives and the update-log history (1.0.0 → 1.2.0).
 - Automated evidence: `ga validate` 8/8, rules 33/33, Korean 10/10, save 11/11, hints 9/9, agent 5/5, `i18n` PASS, `env` PASS, axe 0 violations across 10 screens, overworld smoke PASS.
-- Human evidence unchanged and still pending.
+- Human evidence unchanged and still pending. Deployed to GitHub Pages and re-verified the overworld smoke, axe (10 screens) and PWA offline cache `sd-v7` on the public URL.
 
 ## 1.1.0 — 2026-12-11
 
