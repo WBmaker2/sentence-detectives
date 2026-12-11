@@ -17,6 +17,12 @@ ga playtest . --json --only dominance --policy-concurrency 4
 
 결과는 `qa/playtest-report.md`에 실제 출력으로 적습니다.
 
+## 이번 실행 결과
+
+- difficulty: FAIL, qa/playtest-report.md
+- dominance: qa/playtest-report.md의 실제 결과/중단 사유
+- 표본이 부족하거나 mono 스윕이 끝나지 않으면 NOT_RUN으로 남깁니다.
+
 ## 해석 금지
 
 - 표본이 부족한데 “난이도가 검증되었다”고 쓰지 않습니다.

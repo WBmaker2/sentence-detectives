@@ -13,37 +13,39 @@ ga playtest . --json --only dominance --policy-concurrency 4
 상태: **FAIL**
 
 ```text
-only 2 beats were reached often enough to measure (≥ 10 entries each);
-the first beat loses 44% of careless games (survival must be ≥ 85%)
+measured difficulty does not follow the plan (ρ = -0.66 < 0.66 for 6 beats);
+"case-03-picnic" is planned 2+ bands harder than "case-01-fish" but measures easier;
+"case-04-promise" is planned 2+ bands harder than "case-01-fish" but measures easier;
+"case-05-library" is planned 2+ bands harder than "case-01-fish" but measures easier
 ```
 
-| 사건 | kind | intended | entered | measured |
+| 사건 | kind | intended | entered | measured (사망률) |
 |---|---|---:|---:|---:|
-| case-01-fish | teach | 1 | 18 | 0.44 |
-| case-02-umbrella | practise | 2 | 10 | 0.80 |
-| case-03-picnic | practise | 3 | 2 | 0 |
-| case-04-promise | practise | 4 | 3 | 0.33 |
-| teach-k6 | teach | 2 | 1 | 0 |
-| case-05-library | test | 5 | 1 | 1 |
-| case-06-newspaper | practise | 3 | 0 | — |
-| case-07-call | practise | 4 | 0 | — |
-| case-08-letter | test | 5 | 0 | — |
+| case-01-fish | teach | 1 | 18 | 0.11 |
+| case-02-umbrella | practise | 2 | 13 | 0 |
+| case-03-picnic | practise | 3 | 10 | 0 |
+| case-04-promise | practise | 4 | 20 | 0 |
+| teach-k6 | teach | 2 | 10 | 0 |
+| case-05-library | test | 5 | 10 | 0 |
+| case-06-newspaper | practise | 3 | 7 | 0.14 |
+| case-07-call | practise | 4 | 5 | 0 |
+| case-08-letter | test | 5 | 5 | 0 |
 
-- rho = 0, 필요 0.9
-- 첫 beat 생존율이 56%로, 하네스 기준 85%에 못 미칩니다.
-- 2장 사건은 표본이 0이라 측정되지 않았습니다.
+- rho = −0.66, 필요 0.66
+- 첫 beat 생존율은 89%로 기준 85%를 넘었습니다.
+- 그러나 2장 사건이 1장보다 더 쉽게 측정되는 등, 계획한 난이도 순서와 실제 careless 사망률이 맞지 않습니다.
 
 ### 해석
 
-이 결과는 규칙 오류가 아니라 **엄격 평가 모드의 첫 사건이 careless 정책에 너무 가혹하다**는 신호입니다. 일반 플레이어 모드는 게임 오버가 없지만, 하네스의 strict task는 3회 실패로 끝납니다.
+이것은 규칙 오류가 아니라 **careless 정책의 사망 지점이 의도한 난이도 곡선과 다르다**는 측정 결과입니다. 이 게임은 “문장을 맞히면 끝”이 아니라 단서·카드·판결이 얽힌 서사 퍼즐이라, 단순 사망률을 난이도 순서로 쓰기 어렵습니다.
 
-다음 조정 후보:
+다음 후보:
 
-1. env 난이도별 판결 기회를 D1 8회, D2 5회, D3 2회로 늘린다.
-2. 첫 사건의 카드 수/단서 수를 줄이는 대신, 정답 연출 보상을 유지한다.
-3. careless 정책의 첫 beat 생존율이 85%를 넘는지 다시 측정한다.
+1. `design/levels.json`의 intendedDifficulty를 실제 측정에 맞게 다시 매긴다. (단, 교사 검수와 함께)
+2. careless 정책이 아니라 “단서를 다 본 뒤 실수하는” 별도 cohort를 쓴다. (`ga.json` difficulty cohorts)
+3. 2장 사건의 난이도를 낮추거나 1장 사건의 단서 수를 늘린다.
 
-이번 단계에서는 1번을 적용하지 않았습니다. D1 판결 기회를 늘리면 `ga verify --only env`의 random 20~80% window가 깨질 수 있기 때문입니다. 난이도 조정은 env window와 함께 재측정해야 합니다.
+이번 단계에서는 intendedDifficulty를 임의로 바꾸지 않았습니다. 교사 검수 없이 난이도 표를 사후 조정하면 학습 순서를 훼손할 수 있기 때문입니다.
 
 ## dominance
 

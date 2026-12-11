@@ -25,6 +25,7 @@
 | 스타일 팩 | `ga art-check . --only style` | ✓ PASS (프로젝트 아트) |
 | 시각 캡처 | `ga art-shots . --round 7` | ✓ `qa/art/r07/`, 텍스트 겹침 0 |
 | 전체 CI | `node tools/ci.mjs` | ✓ 모든 자동 단계 통과 |
+| PWA 오프라인 | `ego-browser` 오프라인 재로딩 | ✓ `qa/pwa-checks.md` |
 | UI 스모크 | `node qa/ui-smoke.cjs` | ✓ 힌트·극장·저장·수업·2장·엔딩 (`qa/ui/`) |
 
 `ga validate`의 최종 출력:
@@ -48,7 +49,7 @@
 |---|---|---|
 | `ga verify --only spec` | 6 built, 8 not assessed | 상태 요구사항 6개는 built. 시각·플레이 8개는 빌더와 분리된 리뷰어 verdict가 없습니다. |
 | `ga verify --only groundTruth` | NOT_RUN | 소유자 5회차 플레이, 규칙 절제, 게임 밖 전이 증거가 아직 없습니다. |
-| `ga playtest` difficulty | **FAIL** | 첫 beat careless 생존율 56% (기준 85%), 10개 이상 측정된 beat 2개. 실제 출력은 `qa/playtest-report.md`. |
+| `ga playtest` difficulty | **FAIL** | rho −0.66 < 0.66, 6 beats 측정. 2장이 1장보다 쉽게 측정됨. 첫 beat 생존율은 89%로 기준 통과. 실제 출력은 `qa/playtest-report.md`. |
 | `ga playtest` dominance | 실행 중/기록 예정 | mono 스윕 결과를 실제 출력으로 남깁니다. |
 
 ## 사람 검증 (실제로 해야 함)
@@ -57,8 +58,8 @@
 |---|---|---|
 | 교사 검수 | `qa/teacher-review.md` | NOT_RUN |
 | 아이 블라인드 플레이 | `qa/playtest/` | NOT_RUN |
-| 독립 아트 리뷰 | `qa/art-review.md` | NOT_RUN |
-| 요구사항 리뷰 | `qa/review.json` | verdict 없음 |
+| 독립 아트 리뷰 | `qa/art-review.md` | 세션 준비 `qa/sessions/art-review-...`, NOT_RUN |
+| 요구사항 리뷰 | `qa/review.json` | 세션 준비 `qa/sessions/review-...`, verdict 없음 |
 | 스타일 체크포인트 | `production/checkpoints.json` | PENDING |
 | 학습 증거 | `qa/ground-truth.template.json` | 없음 (실제 기록 전 템플릿만) |
 

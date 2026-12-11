@@ -2,7 +2,7 @@
   "version": 1,
   "game": "sentence-detectives",
   "gameVersion": "1.1.0",
-  "at": "2026-12-11T05:14:29.433Z",
+  "at": "2026-12-11T05:36:26.329Z",
   "scope": "subset",
   "status": "PASS",
   "suites": {
@@ -317,6 +317,124 @@
                 "blocked": [],
                 "lang": "en",
                 "file": "qa/subsets/i18n/shots/i18n/1001-informed-desktop-en-327.jpg"
+              }
+            ],
+            "languageSwitch": null,
+            "errors": []
+          },
+          "1001/idle/desktop/ko-KR": {
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "dpr": 1
+            },
+            "shots": [
+              {
+                "step": 0,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-ko-KR-0.jpg"
+              },
+              {
+                "step": 8,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-ko-KR-8.jpg"
+              },
+              {
+                "step": 100,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-ko-KR-100.jpg"
+              },
+              {
+                "step": 200,
+                "phase": "case-01-fish",
+                "status": "lost",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "ko-KR",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-ko-KR-200.jpg"
+              }
+            ],
+            "languageSwitch": null,
+            "errors": []
+          },
+          "1001/idle/desktop/en": {
+            "viewport": {
+              "width": 1280,
+              "height": 800,
+              "dpr": 1
+            },
+            "shots": [
+              {
+                "step": 0,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-en-0.jpg"
+              },
+              {
+                "step": 8,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-en-8.jpg"
+              },
+              {
+                "step": 100,
+                "phase": "case-01-fish",
+                "status": "playing",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-en-100.jpg"
+              },
+              {
+                "step": 200,
+                "phase": "case-01-fish",
+                "status": "lost",
+                "cjk": 0,
+                "overlaps": [],
+                "occlusions": [],
+                "clipped": [],
+                "blocked": [],
+                "lang": "en",
+                "file": "qa/subsets/i18n/shots/i18n/1001-idle-desktop-en-200.jpg"
               }
             ],
             "languageSwitch": null,
@@ -671,11 +789,11 @@
     }
   },
   "profile": "default",
-  "buildDigest": "sha256:783c70df0cc0f4a257c85b13d95d26dfd759d3129c410a17f1ad1f9613576f0b",
+  "buildDigest": "sha256:f9c3ab9f5f4eccc034976b94095149272838b62701ae6870a1367434ebd10fa9",
   "evidenceSet": {
     "id": "browser",
     "version": 2,
-    "buildDigest": "sha256:783c70df0cc0f4a257c85b13d95d26dfd759d3129c410a17f1ad1f9613576f0b"
+    "buildDigest": "sha256:f9c3ab9f5f4eccc034976b94095149272838b62701ae6870a1367434ebd10fa9"
   },
   "reportFile": "qa/subsets/i18n/verification.json",
   "savedFullReport": null

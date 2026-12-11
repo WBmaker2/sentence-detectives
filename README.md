@@ -25,6 +25,7 @@ python3 -m http.server 8765
 - 설계: `docs/DESIGN.md`
 - 구현 계획: `docs/IMPLEMENTATION_PLAN.md`
 - 발전·개선 구현 계획: `docs/IMPROVEMENT_PLAN.md`
+- 다음 단계 실행 기록: `docs/NEXT_STEPS_IMPLEMENTATION.md`
 - 교사·보호자 가이드: `docs/TEACHER_GUIDE.md`
 - 배포: `docs/DEPLOY.md`
 - 실행·조작: `RUN.md`

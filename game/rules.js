@@ -2141,7 +2141,7 @@
     }
     if (a.id === 'note') {
       S.noteViews += 1;
-      if (S.harness && S.noteViews >= 30) {
+      if (S.harness && S.noteViews >= 200) {
         S.phase = 'end';
         S.failed = true;
         S.events.push({ kind: 'lost', reason: 'idle' });

@@ -76,17 +76,23 @@ function shots() {
 }
 const MISCONCEPTION_KO = {
   K1: '문장의 첫 명사가 항상 주어라고 생각한다.',
-  K2: '을/를을 주제 표시처럼 아무 명사에 붙여도 된다고 생각한다.',
-  K3: '에게와 을/를을 받는 사람 뒤에 아무거나 써도 된다고 생각한다.',
+  K2: '‘을/를’을 주제 표시처럼 아무 명사에 붙여도 된다고 생각한다.',
+  K3: '‘에게’와 ‘을/를’을 받는 사람 뒤에 아무거나 써도 된다고 생각한다.',
   K4: '문맥만 맞으면 현재형으로도 지난 일을 말할 수 있다고 생각한다.',
   K5: '연결어미는 아무거나 써도 뜻이 같다고 생각한다.',
-  K6: '은/는과 이/가를 바꿔 써도 같은 문장이라고 생각한다.'
+  K6: '‘은/는’과 ‘이/가’를 바꿔 써도 같은 문장이라고 생각한다.'
 };
 function knowledgeRows() {
   return knowledge.rules.map((rule) => `| ${rule.id} · ${t('rule.' + rule.id + '.name')} (${t('rule.' + rule.id + '.short')}) | ${t('rule.' + rule.id + '.tip')} | ${rule.section} | ${MISCONCEPTION_KO[rule.id] || rule.misconception} |`).join('\n');
 }
 
 const generatedAt = new Date().toISOString().slice(0, 10);
+const sessionRoot = join(ROOT, 'qa/sessions');
+const sessions = existsSync(sessionRoot) ? readdirSync(sessionRoot).sort() : [];
+const reviewSession = sessions.filter((name) => name.startsWith('review-')).at(-1) || '';
+const artSession = sessions.filter((name) => name.startsWith('art-review-')).at(-1) || '';
+const reviewTicket = reviewSession ? `qa/sessions/${reviewSession}/session.json` : '';
+const artTicket = artSession ? `qa/sessions/${artSession}/session.json` : '';
 
 writeFileSync(join(OUT, 'README.md'), `# 검증 패킷 — 문장 탐정단
 
@@ -96,6 +102,12 @@ writeFileSync(join(OUT, 'README.md'), `# 검증 패킷 — 문장 탐정단
 
 현재 배포: https://wbmaker2.github.io/sentence-detectives/
 
+실제 결과: qa/README.md, qa/playtest-report.md, qa/a11y-axe.json.
+
+준비된 독립 세션:
+- 요구사항 리뷰: \`${reviewTicket || '없음'}\`
+- 아트 리뷰: \`${artTicket || '없음'}\`
+
 ## 순서
 
 1. \`teacher-packet.md\` — 현직 국어 교사가 8개 사건을 검수하고 \`qa/teacher-review.md\`에 서명합니다.
@@ -103,8 +115,8 @@ writeFileSync(join(OUT, 'README.md'), `# 검증 패킷 — 문장 탐정단
 3. \`independent-review.md\` — 빌더와 분리된 세션에서 \`requirements.json\` R1~R14를 판정합니다.
 4. \`art-review-packet.md\` — 별도 아트 리뷰어가 \`design/art-bible.md\`와 화면을 비교합니다.
 5. \`checkpoint-request.md\` — 대표가 스타일 체크포인트에서 승인/수정을 결정합니다.
-5. \`a11y-session.md\` — VoiceOver/TalkBack 200% 확대를 사람이 확인합니다.
-6. \`deploy-checklist.md\` — 실제 URL과 기기를 확인합니다.
+6. \`a11y-session.md\` — VoiceOver/TalkBack 200% 확대를 사람이 확인합니다.
+7. \`deploy-checklist.md\` — 실제 URL과 기기를 확인합니다.
 
 ## 원칙
 
@@ -211,7 +223,15 @@ ga session review . --host manual
 - evidence: 실제 화면 경로 또는 상태 스크립트 결과
 - note: 리뷰어 발언
 
-결과는 \`qa/review.json\`에 저장합니다. 리뷰어 이름과 buildDigest가 없으면 통과로 보지 않습니다.
+준비된 세션 티켓: \`${reviewTicket || '없음'}\`
+
+리뷰어가 verdict를 쓴 뒤:
+
+\`\`\`sh
+ga session review . --finish ${reviewTicket || 'qa/sessions/<review>/session.json'}
+\`\`\`
+
+결과는 \`qa/review.json\`에 저장됩니다. 리뷰어 이름과 buildDigest가 없으면 통과로 보지 않습니다.
 
 ## 현재 자동 기준선
 
@@ -250,6 +270,14 @@ ${shots()}
 
 \`\`\`sh
 ga session art-review . --host manual
+\`\`\`
+
+준비된 세션 티켓: \`${artTicket || '없음'}\`
+
+리뷰어가 verdict를 쓴 뒤:
+
+\`\`\`sh
+ga session art-review . --finish ${artTicket || 'qa/sessions/<art-review>/session.json'}
 \`\`\`
 
 C 이하가 하나라도 있으면 출시 전 수정합니다. 결과는 \`qa/art-review.json\`에 저장합니다.
@@ -347,6 +375,12 @@ ga playtest . --json --only dominance --policy-concurrency 4
 - 실패 시 마지막 phase와 step
 
 결과는 \`qa/playtest-report.md\`에 실제 출력으로 적습니다.
+
+## 이번 실행 결과
+
+- difficulty: FAIL, qa/playtest-report.md
+- dominance: qa/playtest-report.md의 실제 결과/중단 사유
+- 표본이 부족하거나 mono 스윕이 끝나지 않으면 NOT_RUN으로 남깁니다.
 
 ## 해석 금지
 

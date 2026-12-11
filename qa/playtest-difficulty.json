@@ -2,83 +2,85 @@
  "version": 1,
  "game": "sentence-detectives",
  "gameVersion": "1.1.0",
- "at": "2026-12-11T05:24:48.791Z",
+ "at": "2026-12-11T05:37:56.976Z",
  "status": "FAIL",
  "suites": {
   "difficulty": {
    "status": "FAIL",
-   "summary": "only 2 beats were reached often enough to measure (≥ 10 entries each); the first beat loses 44% of careless games (survival must be ≥ 85%)",
+   "summary": "measured difficulty does not follow the plan (ρ = -0.66 < 0.66 for 6 beats); \"case-03-picnic\" is planned 2+ bands harder than \"case-01-fish\" but measures easier; \"case-04-promise\" is planned 2+ bands harder than \"case-01-fish\" but measures easier; \"case-05-library\" is planned 2+ bands harder than \"case-01-fish\" but measures easier",
    "details": {
-    "rho": 0,
-    "need": 0.9,
+    "rho": -0.6642111641550715,
+    "need": 0.66,
     "rows": [
      {
       "id": "case-01-fish",
       "kind": "teach",
       "intended": 1,
       "entered": 18,
-      "measured": 0.4444444444444444
+      "measured": 0.1111111111111111
      },
      {
       "id": "case-02-umbrella",
       "kind": "practise",
       "intended": 2,
-      "entered": 10,
-      "measured": 0.8
+      "entered": 13,
+      "measured": 0
      },
      {
       "id": "case-03-picnic",
       "kind": "practise",
       "intended": 3,
-      "entered": 2,
+      "entered": 10,
       "measured": 0
      },
      {
       "id": "case-04-promise",
       "kind": "practise",
       "intended": 4,
-      "entered": 3,
-      "measured": 0.3333333333333333
+      "entered": 20,
+      "measured": 0
      },
      {
       "id": "teach-k6",
       "kind": "teach",
       "intended": 2,
-      "entered": 1,
+      "entered": 10,
       "measured": 0
      },
      {
       "id": "case-05-library",
       "kind": "test",
       "intended": 5,
-      "entered": 1,
-      "measured": 1
+      "entered": 10,
+      "measured": 0
      },
      {
       "id": "case-06-newspaper",
       "kind": "practise",
       "intended": 3,
-      "entered": 0,
-      "measured": null
+      "entered": 7,
+      "measured": 0.14285714285714285
      },
      {
       "id": "case-07-call",
       "kind": "practise",
       "intended": 4,
-      "entered": 0,
-      "measured": null
+      "entered": 5,
+      "measured": 0
      },
      {
       "id": "case-08-letter",
       "kind": "test",
       "intended": 5,
-      "entered": 0,
-      "measured": null
+      "entered": 5,
+      "measured": 0
      }
     ],
     "problems": [
-     "only 2 beats were reached often enough to measure (≥ 10 entries each)",
-     "the first beat loses 44% of careless games (survival must be ≥ 85%)"
+     "measured difficulty does not follow the plan (ρ = -0.66 < 0.66 for 6 beats)",
+     "\"case-03-picnic\" is planned 2+ bands harder than \"case-01-fish\" but measures easier",
+     "\"case-04-promise\" is planned 2+ bands harder than \"case-01-fish\" but measures easier",
+     "\"case-05-library\" is planned 2+ bands harder than \"case-01-fish\" but measures easier"
     ]
    }
   }
