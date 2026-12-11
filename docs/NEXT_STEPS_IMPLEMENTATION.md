@@ -160,4 +160,5 @@ ga playtest . --json --only dominance --policy-concurrency 4
 - 코드 분리: `game/stage-view.js` (293줄)로 SVG stage·문장 보드·수업·결과 연출을 분리. `main.js`는 상태·이벤트·조립을 담당합니다.
 - 학습 증거: `tools/ground-truth-report.mjs`는 실제 사람 증거가 없으면 `qa/ground-truth.json`을 쓰지 않습니다. 내부 절제는 `qa/ground-truth-ablation.md`에 실제 수치로 기록했습니다.
 - playtest: difficulty는 FAIL, dominance는 실행 결과를 `qa/playtest-report.md`에 기록합니다.
+- 실제 참가자용 블라인드 팩과 세션 패킷을 만들었습니다. 전문가 휴리스틱 첫 플레이에서 간판 문구·압축 모드 버튼·상단 표시를 수정했습니다.
 - 남은 사람 검증: 교사 검수, 아이 블라인드 플레이, 독립 요구사항·아트 리뷰, VoiceOver/TalkBack, 실제 기기 확인.

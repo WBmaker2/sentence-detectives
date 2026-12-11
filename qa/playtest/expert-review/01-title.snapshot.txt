@@ -1,4 +1,4 @@
-[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(65): 1 managed, 0 untracked — p1* "문장 탐정단"]
 root
   svg_root "붕어빵 [ ] 맛있다 둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
     text "붕어빵 [ ] 맛있다"

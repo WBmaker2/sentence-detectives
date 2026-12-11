@@ -1,11 +1,13 @@
 // ego-browser + axe-core accessibility audit.
 // Run: ego-browser nodejs < tools/a11y-audit.ego.mjs
-// Requires a local server at http://127.0.0.1:8801 and `npm install` (axe-core).
+// Requires `npm install` (axe-core) and network access to the deployed URL.
 const ROOT = '/Volumes/ External Drive 256G/Dev2/opencode/sentence-detectives';
 const fs = await import('node:fs/promises');
 const axeSource = await fs.readFile(ROOT + '/node_modules/axe-core/axe.min.js', 'utf8');
 const task = await taskSpace('sentence detectives axe audit');
 const page = task.page('p1');
+await page.cdp('Network.enable');
+await page.cdp('Network.setCacheDisabled', { cacheDisabled: true });
 const states = [];
 let axeVersion = '';
 
@@ -30,9 +32,10 @@ async function audit(label) {
 }
 
 try {
-  await page.goto('http://127.0.0.1:8801/game/index.html?lang=ko-KR');
-  // Clear the PWA shell cache so the audit always tests the current source.
+  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
+  // Clear the PWA shell cache and local save so the audit always tests a fresh run.
   await page.evaluate(async () => {
+    localStorage.clear();
     const regs = await navigator.serviceWorker.getRegistrations();
     for (const reg of regs) await reg.unregister();
     if ('caches' in window) {
@@ -40,7 +43,7 @@ try {
       await Promise.all(keys.map((key) => caches.delete(key)));
     }
   });
-  await page.goto('http://127.0.0.1:8801/game/index.html?lang=ko-KR');
+  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
   await page.waitForFunction(() => Boolean(window.__GA__), undefined, { timeout: 10000 });
   await page.evaluate((source) => {
     const script = document.createElement('script');
@@ -139,7 +142,7 @@ try {
 
   const report = {
     generatedAt: new Date().toISOString(),
-    url: 'http://127.0.0.1:8801/game/index.html?lang=ko-KR',
+    url: 'https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR',
     axeVersion,
     standard: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa'],
     states

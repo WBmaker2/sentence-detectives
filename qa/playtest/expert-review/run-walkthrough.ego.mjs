@@ -4,6 +4,9 @@ const OUT = ROOT + '/qa/playtest/expert-review';
 const fs = await import('node:fs/promises');
 const task = await taskSpace('sentence detectives expert walkthrough');
 const page = task.page('p1');
+await page.cdp('Emulation.setDeviceMetricsOverride', { width: 1280, height: 800, deviceScaleFactor: 1, mobile: false });
+await page.cdp('Network.enable');
+await page.cdp('Network.setCacheDisabled', { cacheDisabled: true });
 const timeline = [];
 const started = Date.now();
 let step = 'boot';
@@ -19,7 +22,7 @@ async function snap(label) {
   await fs.writeFile(`${OUT}/${label}.snapshot.txt`, text);
 }
 try {
-  await page.goto('http://127.0.0.1:8803/game/index.html?lang=ko-KR');
+  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
   await page.waitForFunction(() => Boolean(window.__GA__), undefined, { timeout: 20000 });
   await page.evaluate(async () => {
     localStorage.clear();
@@ -30,7 +33,7 @@ try {
       await Promise.all(keys.map((key) => caches.delete(key)));
     }
   });
-  await page.goto('http://127.0.0.1:8803/game/index.html?lang=ko-KR');
+  await page.goto('https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR');
   await page.waitForFunction(() => Boolean(window.__GA__), undefined, { timeout: 20000 });
   await page.waitForTimeout(600);
   await mark('01-title');
@@ -98,7 +101,7 @@ try {
     solved: window.__GA__.state().solved,
     progress: window.__GA__.progress()
   }));
-  await fs.writeFile(`${OUT}/timeline.json`, JSON.stringify({ source: 'expert-heuristic', build: 'deployed 1.1.0', url: 'http://127.0.0.1:8803/game/index.html?lang=ko-KR', timeline, final: state }, null, 2) + '\n');
+  await fs.writeFile(`${OUT}/timeline.json`, JSON.stringify({ source: 'expert-heuristic', build: 'deployed 1.1.0', url: 'https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR', timeline, final: state }, null, 2) + '\n');
   console.log('PASS', JSON.stringify(state));
 } catch (error) {
   await fs.writeFile(`${OUT}/timeline.json`, JSON.stringify({ source: 'expert-heuristic', step, error: String(error), timeline }, null, 2) + '\n');

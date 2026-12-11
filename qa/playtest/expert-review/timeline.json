@@ -1,56 +1,56 @@
 {
   "source": "expert-heuristic",
   "build": "deployed 1.1.0",
-  "url": "http://127.0.0.1:8803/game/index.html?lang=ko-KR",
+  "url": "https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR",
   "timeline": [
     {
       "label": "01-title",
-      "atMs": 1090,
+      "atMs": 1722,
       "screenshot": "qa/playtest/expert-review/01-01-title.png"
     },
     {
       "label": "02-sign",
-      "atMs": 1579,
+      "atMs": 2223,
       "screenshot": "qa/playtest/expert-review/02-02-sign.png"
     },
     {
       "label": "03-intro",
-      "atMs": 1999,
+      "atMs": 2677,
       "screenshot": "qa/playtest/expert-review/03-03-intro.png"
     },
     {
       "label": "04-case1",
-      "atMs": 2433,
+      "atMs": 3121,
       "screenshot": "qa/playtest/expert-review/04-04-case1.png"
     },
     {
       "label": "05-clues",
-      "atMs": 3153,
+      "atMs": 3844,
       "screenshot": "qa/playtest/expert-review/05-05-clues.png"
     },
     {
       "label": "06-sentence",
-      "atMs": 3642,
+      "atMs": 4344,
       "screenshot": "qa/playtest/expert-review/06-06-sentence.png"
     },
     {
       "label": "07-replay",
-      "atMs": 4575,
+      "atMs": 5288,
       "screenshot": "qa/playtest/expert-review/07-07-replay.png"
     },
     {
       "label": "08-verdict",
-      "atMs": 4725,
+      "atMs": 5454,
       "screenshot": "qa/playtest/expert-review/08-08-verdict.png"
     },
     {
       "label": "09-result",
-      "atMs": 5342,
+      "atMs": 6093,
       "screenshot": "qa/playtest/expert-review/09-09-result.png"
     },
     {
       "label": "10-map",
-      "atMs": 5787,
+      "atMs": 6519,
       "screenshot": "qa/playtest/expert-review/10-10-map.png"
     }
   ],

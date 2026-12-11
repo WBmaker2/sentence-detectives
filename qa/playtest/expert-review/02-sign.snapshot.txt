@@ -1,4 +1,4 @@
-[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(62): 1 managed, 0 untracked — p1* "문장 탐정단"]
+[p1 "문장 탐정단" | space "sentence detectives expert walkthrough"(65): 1 managed, 0 untracked — p1* "문장 탐정단"]
 root
   container
     text "⌕"
@@ -10,6 +10,7 @@ root
     container
       button "문장 수첩 열기" [ref=6, loc=css:button[aria-label="문장 수첩 열기"]]
         text "▤"
+        text "문장 수첩"
       button "종이 인형극 극장" [ref=7, loc=css:button[aria-label="종이 인형극 극장"]]
         text "◫"
       button "소리 켜짐" [ref=8, loc=role:button[name="소리 켜짐"]]
@@ -27,6 +28,8 @@ root
         text "□"
         text "맛있다"
         text "1장 · 말랑 마을"
+        text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
+        text "가 / 은"
         text "가"
         text "은"
     container "사건 파일과 단서"
@@ -36,13 +39,3 @@ root
       paragraph
         text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
       text "0/8 구역 복원"
-    container "문장"
-      heading
-        text "붕어빵 [ ] 맛있다"
-      paragraph
-        text "둘 다 맞는 문장이에요. 하나를 골라 간판을 바꿔 보세요."
-      container
-        button "가를 놓아 간판을 고친다" [ref=13, loc=css:button[aria-label="가를 놓아 간판을 고친다"]]
-          text "가"
-        button "은을 놓아 간판을 고친다" [ref=14, loc=css:button[aria-label="은을 놓아 간판을 고친다"]]
-          text "은"
