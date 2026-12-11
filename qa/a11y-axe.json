@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-11T14:54:33.120Z",
-  "url": "http://127.0.0.1:8804/game/?lang=ko-KR",
+  "generatedAt": "2026-12-11T15:00:48.408Z",
+  "url": "https://wbmaker2.github.io/sentence-detectives/game/?lang=ko-KR",
   "axeVersion": "4.14.1",
   "standard": [
     "wcag2a",
@@ -18,7 +18,7 @@
     {
       "state": "updates",
       "violations": [],
-      "passes": 22,
+      "passes": 21,
       "incomplete": 2
     },
     {
